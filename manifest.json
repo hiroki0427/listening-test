@@ -1,0 +1,1458 @@
+{
+ "version": "0a3b6f04fd",
+ "created_at": "2026-12-03 23:53",
+ "groups": {
+  "1": [
+   "p001",
+   "p002",
+   "p003",
+   "p004",
+   "p005",
+   "p006",
+   "p019",
+   "p020",
+   "p021",
+   "p022",
+   "p023",
+   "p024"
+  ],
+  "2": [
+   "p013",
+   "p014",
+   "p015",
+   "p016",
+   "p017",
+   "p018",
+   "p031",
+   "p032",
+   "p033",
+   "p034",
+   "p035",
+   "p036"
+  ],
+  "3": [
+   "p025",
+   "p026",
+   "p027",
+   "p028",
+   "p029",
+   "p030",
+   "p043",
+   "p044",
+   "p045",
+   "p046",
+   "p047",
+   "p048"
+  ],
+  "4": [
+   "p037",
+   "p038",
+   "p039",
+   "p040",
+   "p041",
+   "p042",
+   "p055",
+   "p056",
+   "p057",
+   "p058",
+   "p059",
+   "p060"
+  ],
+  "5": [
+   "p049",
+   "p050",
+   "p051",
+   "p052",
+   "p053",
+   "p054",
+   "p067",
+   "p068",
+   "p069",
+   "p070",
+   "p071",
+   "p072"
+  ],
+  "6": [
+   "p061",
+   "p062",
+   "p063",
+   "p064",
+   "p065",
+   "p066",
+   "p079",
+   "p080",
+   "p081",
+   "p082",
+   "p083",
+   "p084"
+  ],
+  "7": [
+   "p073",
+   "p074",
+   "p075",
+   "p076",
+   "p077",
+   "p078",
+   "p091",
+   "p092",
+   "p093",
+   "p094",
+   "p095",
+   "p096"
+  ],
+  "8": [
+   "p085",
+   "p086",
+   "p087",
+   "p088",
+   "p089",
+   "p090",
+   "p103",
+   "p104",
+   "p105",
+   "p106",
+   "p107",
+   "p108"
+  ],
+  "9": [
+   "p097",
+   "p098",
+   "p099",
+   "p100",
+   "p101",
+   "p102",
+   "p007",
+   "p008",
+   "p009",
+   "p010",
+   "p011",
+   "p012"
+  ]
+ },
+ "pages": {
+  "p001": {
+   "word": "bright",
+   "ref": "stimuli/970be2a058d7.wav",
+   "stimuli": [
+    "stimuli/29214fb482f8.wav",
+    "stimuli/d2f633316cd8.wav",
+    "stimuli/ce7daea1ad4f.wav",
+    "stimuli/e8f7dc41b6cb.wav",
+    "stimuli/56ee792365f7.wav",
+    "stimuli/9374c6238776.wav"
+   ]
+  },
+  "p002": {
+   "word": "harsh",
+   "ref": "stimuli/970be2a058d7.wav",
+   "stimuli": [
+    "stimuli/7a5e1db5bb25.wav",
+    "stimuli/7279e268fcc0.wav",
+    "stimuli/b7360ee76241.wav",
+    "stimuli/e7991006bb74.wav",
+    "stimuli/9390f8ad2a2e.wav",
+    "stimuli/9374c6238776.wav"
+   ]
+  },
+  "p003": {
+   "word": "round",
+   "ref": "stimuli/970be2a058d7.wav",
+   "stimuli": [
+    "stimuli/aff04a067f2c.wav",
+    "stimuli/82745985238a.wav",
+    "stimuli/56b97741df85.wav",
+    "stimuli/1bc0bfab74fa.wav",
+    "stimuli/6f1ee900c22f.wav",
+    "stimuli/9374c6238776.wav"
+   ]
+  },
+  "p004": {
+   "word": "brilliant",
+   "ref": "stimuli/970be2a058d7.wav",
+   "stimuli": [
+    "stimuli/48595716b456.wav",
+    "stimuli/419d982fd3d5.wav",
+    "stimuli/6d4a337c3b05.wav",
+    "stimuli/3d8ca92e4203.wav",
+    "stimuli/0f50611625fe.wav",
+    "stimuli/9374c6238776.wav"
+   ]
+  },
+  "p005": {
+   "word": "rough",
+   "ref": "stimuli/970be2a058d7.wav",
+   "stimuli": [
+    "stimuli/e8a6df9e7921.wav",
+    "stimuli/0d7a74a6243e.wav",
+    "stimuli/2ca914dfce19.wav",
+    "stimuli/b8758108e02d.wav",
+    "stimuli/fcd79427ea7b.wav",
+    "stimuli/9374c6238776.wav"
+   ]
+  },
+  "p006": {
+   "word": "soft",
+   "ref": "stimuli/970be2a058d7.wav",
+   "stimuli": [
+    "stimuli/227cbdb6062c.wav",
+    "stimuli/daca3d172768.wav",
+    "stimuli/7106b537e5df.wav",
+    "stimuli/5316503331da.wav",
+    "stimuli/d18527ca045c.wav",
+    "stimuli/9374c6238776.wav"
+   ]
+  },
+  "p007": {
+   "word": "bright",
+   "ref": "stimuli/44b42a4cba9d.wav",
+   "stimuli": [
+    "stimuli/482edec30c31.wav",
+    "stimuli/a9caa019f83c.wav",
+    "stimuli/8aca2ea93b3d.wav",
+    "stimuli/fcc8202d09cf.wav",
+    "stimuli/24f705a31d80.wav",
+    "stimuli/1125dea8c29e.wav"
+   ]
+  },
+  "p008": {
+   "word": "harsh",
+   "ref": "stimuli/44b42a4cba9d.wav",
+   "stimuli": [
+    "stimuli/dfabe37d6980.wav",
+    "stimuli/275dc9649b0c.wav",
+    "stimuli/e572595d7b1b.wav",
+    "stimuli/d3655d66e9fe.wav",
+    "stimuli/8c681ee3cf9f.wav",
+    "stimuli/1125dea8c29e.wav"
+   ]
+  },
+  "p009": {
+   "word": "round",
+   "ref": "stimuli/44b42a4cba9d.wav",
+   "stimuli": [
+    "stimuli/3387e1f8152e.wav",
+    "stimuli/9b6dc1c50965.wav",
+    "stimuli/7bf8e937f9e2.wav",
+    "stimuli/79079cd11235.wav",
+    "stimuli/13f16ffb68dd.wav",
+    "stimuli/1125dea8c29e.wav"
+   ]
+  },
+  "p010": {
+   "word": "brilliant",
+   "ref": "stimuli/44b42a4cba9d.wav",
+   "stimuli": [
+    "stimuli/0a868230a659.wav",
+    "stimuli/09afaf2eb27b.wav",
+    "stimuli/23f80600fe3f.wav",
+    "stimuli/1201028615d8.wav",
+    "stimuli/f1e65601862d.wav",
+    "stimuli/1125dea8c29e.wav"
+   ]
+  },
+  "p011": {
+   "word": "rough",
+   "ref": "stimuli/44b42a4cba9d.wav",
+   "stimuli": [
+    "stimuli/55722bf7d76b.wav",
+    "stimuli/ccdfd753e292.wav",
+    "stimuli/c98bfbf92638.wav",
+    "stimuli/9b3ad1593789.wav",
+    "stimuli/e38ea1032ba8.wav",
+    "stimuli/1125dea8c29e.wav"
+   ]
+  },
+  "p012": {
+   "word": "soft",
+   "ref": "stimuli/44b42a4cba9d.wav",
+   "stimuli": [
+    "stimuli/607c5dd10fa4.wav",
+    "stimuli/a50870231b69.wav",
+    "stimuli/9c04b0fed0d2.wav",
+    "stimuli/b4e92cfeb171.wav",
+    "stimuli/69b3cb2b8d1d.wav",
+    "stimuli/1125dea8c29e.wav"
+   ]
+  },
+  "p013": {
+   "word": "bright",
+   "ref": "stimuli/b82b99b209fe.wav",
+   "stimuli": [
+    "stimuli/5768fc584a7f.wav",
+    "stimuli/a5887fc72f12.wav",
+    "stimuli/0b6ee4878479.wav",
+    "stimuli/427faf5a8ddb.wav",
+    "stimuli/7e4ac5f55425.wav",
+    "stimuli/82c2d3b9f2fd.wav"
+   ]
+  },
+  "p014": {
+   "word": "harsh",
+   "ref": "stimuli/b82b99b209fe.wav",
+   "stimuli": [
+    "stimuli/67aeb053d676.wav",
+    "stimuli/15491c5c349f.wav",
+    "stimuli/29342636e06b.wav",
+    "stimuli/41bb3cfab5bd.wav",
+    "stimuli/1e3f18831635.wav",
+    "stimuli/82c2d3b9f2fd.wav"
+   ]
+  },
+  "p015": {
+   "word": "round",
+   "ref": "stimuli/b82b99b209fe.wav",
+   "stimuli": [
+    "stimuli/9f14f42a9b98.wav",
+    "stimuli/b5433c773108.wav",
+    "stimuli/bd3424965467.wav",
+    "stimuli/e2e07ce517d3.wav",
+    "stimuli/195030fe7b24.wav",
+    "stimuli/82c2d3b9f2fd.wav"
+   ]
+  },
+  "p016": {
+   "word": "brilliant",
+   "ref": "stimuli/b82b99b209fe.wav",
+   "stimuli": [
+    "stimuli/14de550386a5.wav",
+    "stimuli/464489924324.wav",
+    "stimuli/a5940da6c1c0.wav",
+    "stimuli/c38e56a01c4f.wav",
+    "stimuli/049d3dca144b.wav",
+    "stimuli/82c2d3b9f2fd.wav"
+   ]
+  },
+  "p017": {
+   "word": "rough",
+   "ref": "stimuli/b82b99b209fe.wav",
+   "stimuli": [
+    "stimuli/afed1f4039f9.wav",
+    "stimuli/db017d93a56b.wav",
+    "stimuli/ed7708e08ad4.wav",
+    "stimuli/a4141d247e74.wav",
+    "stimuli/8f76b524b814.wav",
+    "stimuli/82c2d3b9f2fd.wav"
+   ]
+  },
+  "p018": {
+   "word": "soft",
+   "ref": "stimuli/b82b99b209fe.wav",
+   "stimuli": [
+    "stimuli/fbc9a8f6cda5.wav",
+    "stimuli/c499214fca25.wav",
+    "stimuli/82b57727987e.wav",
+    "stimuli/d84f2dd2d9ae.wav",
+    "stimuli/e2c989bf83a9.wav",
+    "stimuli/82c2d3b9f2fd.wav"
+   ]
+  },
+  "p019": {
+   "word": "bright",
+   "ref": "stimuli/53b38dfa7ad9.wav",
+   "stimuli": [
+    "stimuli/e321416be86e.wav",
+    "stimuli/84478a872535.wav",
+    "stimuli/0cf4d1e1d919.wav",
+    "stimuli/394ecaf9752c.wav",
+    "stimuli/2ad490b03b0c.wav",
+    "stimuli/daf9560ed980.wav"
+   ]
+  },
+  "p020": {
+   "word": "harsh",
+   "ref": "stimuli/53b38dfa7ad9.wav",
+   "stimuli": [
+    "stimuli/339296221cf6.wav",
+    "stimuli/26e52ce1f6d8.wav",
+    "stimuli/d4ee0c481b0a.wav",
+    "stimuli/8ecbc6448aab.wav",
+    "stimuli/c8b2ecaa50df.wav",
+    "stimuli/daf9560ed980.wav"
+   ]
+  },
+  "p021": {
+   "word": "round",
+   "ref": "stimuli/53b38dfa7ad9.wav",
+   "stimuli": [
+    "stimuli/12ce857f5899.wav",
+    "stimuli/a46e3cb93f04.wav",
+    "stimuli/f597b55199dd.wav",
+    "stimuli/0f35f8da3457.wav",
+    "stimuli/956ff3751a23.wav",
+    "stimuli/daf9560ed980.wav"
+   ]
+  },
+  "p022": {
+   "word": "brilliant",
+   "ref": "stimuli/53b38dfa7ad9.wav",
+   "stimuli": [
+    "stimuli/7ec1487f4177.wav",
+    "stimuli/1bedec14e1d2.wav",
+    "stimuli/e121c4876be6.wav",
+    "stimuli/60f8e0c3a7f2.wav",
+    "stimuli/aa4ab9e8b591.wav",
+    "stimuli/daf9560ed980.wav"
+   ]
+  },
+  "p023": {
+   "word": "rough",
+   "ref": "stimuli/53b38dfa7ad9.wav",
+   "stimuli": [
+    "stimuli/59a48bc58eb7.wav",
+    "stimuli/30973659a269.wav",
+    "stimuli/c408c38aaaa2.wav",
+    "stimuli/39f76c0f57fa.wav",
+    "stimuli/ac2c1550c918.wav",
+    "stimuli/daf9560ed980.wav"
+   ]
+  },
+  "p024": {
+   "word": "soft",
+   "ref": "stimuli/53b38dfa7ad9.wav",
+   "stimuli": [
+    "stimuli/1bca88a667f5.wav",
+    "stimuli/fdc6a5ee0817.wav",
+    "stimuli/cf929b51b35c.wav",
+    "stimuli/7a6f4da85556.wav",
+    "stimuli/49402a97aeb2.wav",
+    "stimuli/daf9560ed980.wav"
+   ]
+  },
+  "p025": {
+   "word": "bright",
+   "ref": "stimuli/ad998a1a70ca.wav",
+   "stimuli": [
+    "stimuli/24ff20921f94.wav",
+    "stimuli/47494bd9f301.wav",
+    "stimuli/d85e6e7ceb50.wav",
+    "stimuli/913c87cdd3ae.wav",
+    "stimuli/ce159f819cc3.wav",
+    "stimuli/3f98c1703ccd.wav"
+   ]
+  },
+  "p026": {
+   "word": "harsh",
+   "ref": "stimuli/ad998a1a70ca.wav",
+   "stimuli": [
+    "stimuli/733c9238fd3e.wav",
+    "stimuli/141048392ca5.wav",
+    "stimuli/010c269396af.wav",
+    "stimuli/d628a5a71a23.wav",
+    "stimuli/9bb3a9bcb88b.wav",
+    "stimuli/3f98c1703ccd.wav"
+   ]
+  },
+  "p027": {
+   "word": "round",
+   "ref": "stimuli/ad998a1a70ca.wav",
+   "stimuli": [
+    "stimuli/4122b9d5f794.wav",
+    "stimuli/543be17ad5ef.wav",
+    "stimuli/c526d7c6f3bc.wav",
+    "stimuli/c430fb6b3d18.wav",
+    "stimuli/a375398f2dc9.wav",
+    "stimuli/3f98c1703ccd.wav"
+   ]
+  },
+  "p028": {
+   "word": "brilliant",
+   "ref": "stimuli/ad998a1a70ca.wav",
+   "stimuli": [
+    "stimuli/f9a03b5ec37a.wav",
+    "stimuli/0fccb8f4d0dd.wav",
+    "stimuli/07de4be44977.wav",
+    "stimuli/e11e91f057b9.wav",
+    "stimuli/59caec6b1ca6.wav",
+    "stimuli/3f98c1703ccd.wav"
+   ]
+  },
+  "p029": {
+   "word": "rough",
+   "ref": "stimuli/ad998a1a70ca.wav",
+   "stimuli": [
+    "stimuli/b0b5a8da0d2d.wav",
+    "stimuli/323adc11c2a8.wav",
+    "stimuli/a9bbc3dc4447.wav",
+    "stimuli/2bf9f5de3917.wav",
+    "stimuli/b0f3c2fa8447.wav",
+    "stimuli/3f98c1703ccd.wav"
+   ]
+  },
+  "p030": {
+   "word": "soft",
+   "ref": "stimuli/ad998a1a70ca.wav",
+   "stimuli": [
+    "stimuli/2165f10fc247.wav",
+    "stimuli/24d0b11edeec.wav",
+    "stimuli/3ed71afb00d4.wav",
+    "stimuli/df5754e62e55.wav",
+    "stimuli/6b455cbbd6aa.wav",
+    "stimuli/3f98c1703ccd.wav"
+   ]
+  },
+  "p031": {
+   "word": "bright",
+   "ref": "stimuli/048c29b31b93.wav",
+   "stimuli": [
+    "stimuli/baf041927929.wav",
+    "stimuli/e5ff67dc1dcc.wav",
+    "stimuli/960911e7e81e.wav",
+    "stimuli/f42cbec92923.wav",
+    "stimuli/a922ab541b39.wav",
+    "stimuli/49743ab072d7.wav"
+   ]
+  },
+  "p032": {
+   "word": "harsh",
+   "ref": "stimuli/048c29b31b93.wav",
+   "stimuli": [
+    "stimuli/d1fbde916ad4.wav",
+    "stimuli/ba63d8f7f5f6.wav",
+    "stimuli/414d4e9a38c5.wav",
+    "stimuli/992fbc3d9c31.wav",
+    "stimuli/3300e86ca50f.wav",
+    "stimuli/49743ab072d7.wav"
+   ]
+  },
+  "p033": {
+   "word": "round",
+   "ref": "stimuli/048c29b31b93.wav",
+   "stimuli": [
+    "stimuli/be87d6ae02cd.wav",
+    "stimuli/d624095846ba.wav",
+    "stimuli/5f3a58b8d4d0.wav",
+    "stimuli/07b2ae593d69.wav",
+    "stimuli/d35b89fd6f3c.wav",
+    "stimuli/49743ab072d7.wav"
+   ]
+  },
+  "p034": {
+   "word": "brilliant",
+   "ref": "stimuli/048c29b31b93.wav",
+   "stimuli": [
+    "stimuli/92fe5230d1b7.wav",
+    "stimuli/bf098814629a.wav",
+    "stimuli/7c043dd1f713.wav",
+    "stimuli/3fa7aae55812.wav",
+    "stimuli/e29c3f31edad.wav",
+    "stimuli/49743ab072d7.wav"
+   ]
+  },
+  "p035": {
+   "word": "rough",
+   "ref": "stimuli/048c29b31b93.wav",
+   "stimuli": [
+    "stimuli/74669a606227.wav",
+    "stimuli/b4a504ebf947.wav",
+    "stimuli/6bbf464b7daf.wav",
+    "stimuli/91a5cc53b6f9.wav",
+    "stimuli/f4d673dfee00.wav",
+    "stimuli/49743ab072d7.wav"
+   ]
+  },
+  "p036": {
+   "word": "soft",
+   "ref": "stimuli/048c29b31b93.wav",
+   "stimuli": [
+    "stimuli/10d7c78fedf7.wav",
+    "stimuli/027ef3f2e166.wav",
+    "stimuli/a6b813812a05.wav",
+    "stimuli/e76b1aeb9ab8.wav",
+    "stimuli/3cda1b6ba7d7.wav",
+    "stimuli/49743ab072d7.wav"
+   ]
+  },
+  "p037": {
+   "word": "bright",
+   "ref": "stimuli/84dd01546bed.wav",
+   "stimuli": [
+    "stimuli/dc12897855da.wav",
+    "stimuli/c5aa7f5dbb86.wav",
+    "stimuli/9cfddcb6dc96.wav",
+    "stimuli/366e2fbec60e.wav",
+    "stimuli/ca25e0ec7cb6.wav",
+    "stimuli/7149fff1619e.wav"
+   ]
+  },
+  "p038": {
+   "word": "harsh",
+   "ref": "stimuli/84dd01546bed.wav",
+   "stimuli": [
+    "stimuli/12bbf1671506.wav",
+    "stimuli/8f5bc93ab045.wav",
+    "stimuli/324162d1d94c.wav",
+    "stimuli/c9305336bb6f.wav",
+    "stimuli/c757f4eb4341.wav",
+    "stimuli/7149fff1619e.wav"
+   ]
+  },
+  "p039": {
+   "word": "round",
+   "ref": "stimuli/84dd01546bed.wav",
+   "stimuli": [
+    "stimuli/c117d73d96eb.wav",
+    "stimuli/3ef58bba50c3.wav",
+    "stimuli/9b264be62ce4.wav",
+    "stimuli/0f2141b22f9e.wav",
+    "stimuli/a2b962e6f8c5.wav",
+    "stimuli/7149fff1619e.wav"
+   ]
+  },
+  "p040": {
+   "word": "brilliant",
+   "ref": "stimuli/84dd01546bed.wav",
+   "stimuli": [
+    "stimuli/f781b5bceceb.wav",
+    "stimuli/96d650131257.wav",
+    "stimuli/301131748584.wav",
+    "stimuli/05047120d2a6.wav",
+    "stimuli/a9f24a81a328.wav",
+    "stimuli/7149fff1619e.wav"
+   ]
+  },
+  "p041": {
+   "word": "rough",
+   "ref": "stimuli/84dd01546bed.wav",
+   "stimuli": [
+    "stimuli/7aaab1cd4d75.wav",
+    "stimuli/003a6c296657.wav",
+    "stimuli/217ccd2cf576.wav",
+    "stimuli/99d2dd0b814d.wav",
+    "stimuli/4b25f5626330.wav",
+    "stimuli/7149fff1619e.wav"
+   ]
+  },
+  "p042": {
+   "word": "soft",
+   "ref": "stimuli/84dd01546bed.wav",
+   "stimuli": [
+    "stimuli/8fef3d9f26bb.wav",
+    "stimuli/e2bfa0a699d3.wav",
+    "stimuli/c9c04cc903cf.wav",
+    "stimuli/3122656e92f0.wav",
+    "stimuli/07f666e7d5cd.wav",
+    "stimuli/7149fff1619e.wav"
+   ]
+  },
+  "p043": {
+   "word": "bright",
+   "ref": "stimuli/4fab911fe064.wav",
+   "stimuli": [
+    "stimuli/d09dc572e0b5.wav",
+    "stimuli/21ecb283df16.wav",
+    "stimuli/20d00b69ebd0.wav",
+    "stimuli/e5981971384b.wav",
+    "stimuli/0f1d79242616.wav",
+    "stimuli/df6180b5f774.wav"
+   ]
+  },
+  "p044": {
+   "word": "harsh",
+   "ref": "stimuli/4fab911fe064.wav",
+   "stimuli": [
+    "stimuli/93a6688ac646.wav",
+    "stimuli/bc092928294d.wav",
+    "stimuli/2d5859de62c7.wav",
+    "stimuli/7e0b84e551b4.wav",
+    "stimuli/3ca786242f1b.wav",
+    "stimuli/df6180b5f774.wav"
+   ]
+  },
+  "p045": {
+   "word": "round",
+   "ref": "stimuli/4fab911fe064.wav",
+   "stimuli": [
+    "stimuli/5b8127917469.wav",
+    "stimuli/f6acc540d2b4.wav",
+    "stimuli/eadf249ca263.wav",
+    "stimuli/49485f3494da.wav",
+    "stimuli/408bdde0ac92.wav",
+    "stimuli/df6180b5f774.wav"
+   ]
+  },
+  "p046": {
+   "word": "brilliant",
+   "ref": "stimuli/4fab911fe064.wav",
+   "stimuli": [
+    "stimuli/f723e17de1ae.wav",
+    "stimuli/f4e58ecf055f.wav",
+    "stimuli/0a549e10766b.wav",
+    "stimuli/f556c27d86a3.wav",
+    "stimuli/7455c7f7b535.wav",
+    "stimuli/df6180b5f774.wav"
+   ]
+  },
+  "p047": {
+   "word": "rough",
+   "ref": "stimuli/4fab911fe064.wav",
+   "stimuli": [
+    "stimuli/3f38ca6e8afa.wav",
+    "stimuli/0f5bf8c6b629.wav",
+    "stimuli/ed22c42e38ae.wav",
+    "stimuli/1c8d8b049985.wav",
+    "stimuli/4a87b0672b82.wav",
+    "stimuli/df6180b5f774.wav"
+   ]
+  },
+  "p048": {
+   "word": "soft",
+   "ref": "stimuli/4fab911fe064.wav",
+   "stimuli": [
+    "stimuli/6762c28196d6.wav",
+    "stimuli/81712bc8cc7a.wav",
+    "stimuli/8f43fd2ae52d.wav",
+    "stimuli/e4128b16747b.wav",
+    "stimuli/3bd5d0dd7ada.wav",
+    "stimuli/df6180b5f774.wav"
+   ]
+  },
+  "p049": {
+   "word": "bright",
+   "ref": "stimuli/9c0e1210fad1.wav",
+   "stimuli": [
+    "stimuli/f5e4d38f9fce.wav",
+    "stimuli/8f2e3cef3d9d.wav",
+    "stimuli/72c9239232c7.wav",
+    "stimuli/83c1eac1a0bc.wav",
+    "stimuli/be6730f614cb.wav",
+    "stimuli/2c3637a86138.wav"
+   ]
+  },
+  "p050": {
+   "word": "harsh",
+   "ref": "stimuli/9c0e1210fad1.wav",
+   "stimuli": [
+    "stimuli/1fd1ce1cd471.wav",
+    "stimuli/96e5ce07582a.wav",
+    "stimuli/e710e1e23ee7.wav",
+    "stimuli/02fc23896a61.wav",
+    "stimuli/081973df02f0.wav",
+    "stimuli/2c3637a86138.wav"
+   ]
+  },
+  "p051": {
+   "word": "round",
+   "ref": "stimuli/9c0e1210fad1.wav",
+   "stimuli": [
+    "stimuli/0890969863a1.wav",
+    "stimuli/fab1492f15b1.wav",
+    "stimuli/f9bc913ea079.wav",
+    "stimuli/408159e6249c.wav",
+    "stimuli/49ec0667ac3d.wav",
+    "stimuli/2c3637a86138.wav"
+   ]
+  },
+  "p052": {
+   "word": "brilliant",
+   "ref": "stimuli/9c0e1210fad1.wav",
+   "stimuli": [
+    "stimuli/b0119bf8129a.wav",
+    "stimuli/5ff04fda8cec.wav",
+    "stimuli/cd751a7da885.wav",
+    "stimuli/e61fc4d7c1e8.wav",
+    "stimuli/88d5d6edaf93.wav",
+    "stimuli/2c3637a86138.wav"
+   ]
+  },
+  "p053": {
+   "word": "rough",
+   "ref": "stimuli/9c0e1210fad1.wav",
+   "stimuli": [
+    "stimuli/4a3077b74988.wav",
+    "stimuli/bac87cdd235f.wav",
+    "stimuli/c9855c45d1ef.wav",
+    "stimuli/a5934c45d1ff.wav",
+    "stimuli/f22505651209.wav",
+    "stimuli/2c3637a86138.wav"
+   ]
+  },
+  "p054": {
+   "word": "soft",
+   "ref": "stimuli/9c0e1210fad1.wav",
+   "stimuli": [
+    "stimuli/7eb907f7bfaa.wav",
+    "stimuli/17d7d41067d3.wav",
+    "stimuli/73a8486445a9.wav",
+    "stimuli/de036fe7bca8.wav",
+    "stimuli/776f9783926e.wav",
+    "stimuli/2c3637a86138.wav"
+   ]
+  },
+  "p055": {
+   "word": "bright",
+   "ref": "stimuli/1f809cbe6225.wav",
+   "stimuli": [
+    "stimuli/9268e92714f2.wav",
+    "stimuli/58b10f055571.wav",
+    "stimuli/3c4922fb14f7.wav",
+    "stimuli/146d050ad5cc.wav",
+    "stimuli/bbe37c49ec74.wav",
+    "stimuli/136e0e62c619.wav"
+   ]
+  },
+  "p056": {
+   "word": "harsh",
+   "ref": "stimuli/1f809cbe6225.wav",
+   "stimuli": [
+    "stimuli/e1c4ed6cc465.wav",
+    "stimuli/0540b3333f14.wav",
+    "stimuli/be0dae3fe0cf.wav",
+    "stimuli/97bd57d6ac3d.wav",
+    "stimuli/9c217aea87ec.wav",
+    "stimuli/136e0e62c619.wav"
+   ]
+  },
+  "p057": {
+   "word": "round",
+   "ref": "stimuli/1f809cbe6225.wav",
+   "stimuli": [
+    "stimuli/d949f19430c8.wav",
+    "stimuli/392e2f0f9574.wav",
+    "stimuli/8f061fdb145c.wav",
+    "stimuli/ae8bbc2da341.wav",
+    "stimuli/d60b42ea9152.wav",
+    "stimuli/136e0e62c619.wav"
+   ]
+  },
+  "p058": {
+   "word": "brilliant",
+   "ref": "stimuli/1f809cbe6225.wav",
+   "stimuli": [
+    "stimuli/4b0d34f065e5.wav",
+    "stimuli/aa58e0c5dfb2.wav",
+    "stimuli/4ba3542b2326.wav",
+    "stimuli/5d7f9057c021.wav",
+    "stimuli/4f0a276290d4.wav",
+    "stimuli/136e0e62c619.wav"
+   ]
+  },
+  "p059": {
+   "word": "rough",
+   "ref": "stimuli/1f809cbe6225.wav",
+   "stimuli": [
+    "stimuli/2e9589b358fd.wav",
+    "stimuli/803d9c950558.wav",
+    "stimuli/3529b5ff214f.wav",
+    "stimuli/be1618a90925.wav",
+    "stimuli/3c635a5a5ae6.wav",
+    "stimuli/136e0e62c619.wav"
+   ]
+  },
+  "p060": {
+   "word": "soft",
+   "ref": "stimuli/1f809cbe6225.wav",
+   "stimuli": [
+    "stimuli/83560763cc09.wav",
+    "stimuli/57538fad38db.wav",
+    "stimuli/98e7b4c9a1b4.wav",
+    "stimuli/7a6dcbbbd057.wav",
+    "stimuli/94e63865684d.wav",
+    "stimuli/136e0e62c619.wav"
+   ]
+  },
+  "p061": {
+   "word": "bright",
+   "ref": "stimuli/442b1110baad.wav",
+   "stimuli": [
+    "stimuli/94f81219808d.wav",
+    "stimuli/60d24207b37c.wav",
+    "stimuli/968982e9a0b9.wav",
+    "stimuli/97ba9bf29f26.wav",
+    "stimuli/06491b9ff6e6.wav",
+    "stimuli/66b41ec19730.wav"
+   ]
+  },
+  "p062": {
+   "word": "harsh",
+   "ref": "stimuli/442b1110baad.wav",
+   "stimuli": [
+    "stimuli/1b3cb2d05f37.wav",
+    "stimuli/ea1a89d820cb.wav",
+    "stimuli/393366ed9151.wav",
+    "stimuli/c555a89ca40c.wav",
+    "stimuli/2b73d310ff2e.wav",
+    "stimuli/66b41ec19730.wav"
+   ]
+  },
+  "p063": {
+   "word": "round",
+   "ref": "stimuli/442b1110baad.wav",
+   "stimuli": [
+    "stimuli/805bb1e87a20.wav",
+    "stimuli/f182967cb910.wav",
+    "stimuli/bdb2984a67aa.wav",
+    "stimuli/69dd777e447f.wav",
+    "stimuli/19e477cf1b30.wav",
+    "stimuli/66b41ec19730.wav"
+   ]
+  },
+  "p064": {
+   "word": "brilliant",
+   "ref": "stimuli/442b1110baad.wav",
+   "stimuli": [
+    "stimuli/3809acc80054.wav",
+    "stimuli/4f4643194e42.wav",
+    "stimuli/3736b02c2aa7.wav",
+    "stimuli/0b37adbae585.wav",
+    "stimuli/30a817ddd38d.wav",
+    "stimuli/66b41ec19730.wav"
+   ]
+  },
+  "p065": {
+   "word": "rough",
+   "ref": "stimuli/442b1110baad.wav",
+   "stimuli": [
+    "stimuli/fd4186c0b3d0.wav",
+    "stimuli/e686b2c33974.wav",
+    "stimuli/998ba284bdfe.wav",
+    "stimuli/5b8df5417d73.wav",
+    "stimuli/ccc19c47c99b.wav",
+    "stimuli/66b41ec19730.wav"
+   ]
+  },
+  "p066": {
+   "word": "soft",
+   "ref": "stimuli/442b1110baad.wav",
+   "stimuli": [
+    "stimuli/24865205edf2.wav",
+    "stimuli/58dc630d766c.wav",
+    "stimuli/c89909711600.wav",
+    "stimuli/eb862c365615.wav",
+    "stimuli/48e945984775.wav",
+    "stimuli/66b41ec19730.wav"
+   ]
+  },
+  "p067": {
+   "word": "bright",
+   "ref": "stimuli/e252f4304268.wav",
+   "stimuli": [
+    "stimuli/ad5e668b7dd3.wav",
+    "stimuli/126a5912b69f.wav",
+    "stimuli/a0b88025849c.wav",
+    "stimuli/e9a6458125ff.wav",
+    "stimuli/58f2509d6be8.wav",
+    "stimuli/0d2297bd8359.wav"
+   ]
+  },
+  "p068": {
+   "word": "harsh",
+   "ref": "stimuli/e252f4304268.wav",
+   "stimuli": [
+    "stimuli/75f96ef02feb.wav",
+    "stimuli/ef1fdb9afe84.wav",
+    "stimuli/47590aba530e.wav",
+    "stimuli/08f7491c914d.wav",
+    "stimuli/f56a7cfe99ef.wav",
+    "stimuli/0d2297bd8359.wav"
+   ]
+  },
+  "p069": {
+   "word": "round",
+   "ref": "stimuli/e252f4304268.wav",
+   "stimuli": [
+    "stimuli/94f0eacc73c2.wav",
+    "stimuli/dc4545b015b9.wav",
+    "stimuli/c512ef18b073.wav",
+    "stimuli/ef050ae66e29.wav",
+    "stimuli/dafe68d5fc13.wav",
+    "stimuli/0d2297bd8359.wav"
+   ]
+  },
+  "p070": {
+   "word": "brilliant",
+   "ref": "stimuli/e252f4304268.wav",
+   "stimuli": [
+    "stimuli/3b52cbda2d13.wav",
+    "stimuli/17cf30b4b6d9.wav",
+    "stimuli/1a7550d78c20.wav",
+    "stimuli/55ef0b0ce7c2.wav",
+    "stimuli/1564990116eb.wav",
+    "stimuli/0d2297bd8359.wav"
+   ]
+  },
+  "p071": {
+   "word": "rough",
+   "ref": "stimuli/e252f4304268.wav",
+   "stimuli": [
+    "stimuli/b52d8bef50f9.wav",
+    "stimuli/74b0e20fe9b7.wav",
+    "stimuli/c637a23e2ee8.wav",
+    "stimuli/c1c5454c3414.wav",
+    "stimuli/edbab347fc3e.wav",
+    "stimuli/0d2297bd8359.wav"
+   ]
+  },
+  "p072": {
+   "word": "soft",
+   "ref": "stimuli/e252f4304268.wav",
+   "stimuli": [
+    "stimuli/445986e956f5.wav",
+    "stimuli/4831fbb18954.wav",
+    "stimuli/ec979fe22ac3.wav",
+    "stimuli/9716d3e1f212.wav",
+    "stimuli/77b15519673b.wav",
+    "stimuli/0d2297bd8359.wav"
+   ]
+  },
+  "p073": {
+   "word": "bright",
+   "ref": "stimuli/23eceadcd8b5.wav",
+   "stimuli": [
+    "stimuli/f0477e340737.wav",
+    "stimuli/c582507f53e5.wav",
+    "stimuli/7f649adb59c1.wav",
+    "stimuli/1d237836a5ce.wav",
+    "stimuli/2fdc12ac65ee.wav",
+    "stimuli/0a3d2fba6fb1.wav"
+   ]
+  },
+  "p074": {
+   "word": "harsh",
+   "ref": "stimuli/23eceadcd8b5.wav",
+   "stimuli": [
+    "stimuli/5b6c5e8bb566.wav",
+    "stimuli/7c9d1a5b74c3.wav",
+    "stimuli/4174fcccb680.wav",
+    "stimuli/60c9d8605f88.wav",
+    "stimuli/7c520184c050.wav",
+    "stimuli/0a3d2fba6fb1.wav"
+   ]
+  },
+  "p075": {
+   "word": "round",
+   "ref": "stimuli/23eceadcd8b5.wav",
+   "stimuli": [
+    "stimuli/e81c8e7d8849.wav",
+    "stimuli/59492ebb31a8.wav",
+    "stimuli/370288c43f65.wav",
+    "stimuli/80837c538510.wav",
+    "stimuli/9d9bef1d38dd.wav",
+    "stimuli/0a3d2fba6fb1.wav"
+   ]
+  },
+  "p076": {
+   "word": "brilliant",
+   "ref": "stimuli/23eceadcd8b5.wav",
+   "stimuli": [
+    "stimuli/cba5f2e244c4.wav",
+    "stimuli/c10c09fceb56.wav",
+    "stimuli/2955457b630e.wav",
+    "stimuli/91be81aa9920.wav",
+    "stimuli/9745c392fe9d.wav",
+    "stimuli/0a3d2fba6fb1.wav"
+   ]
+  },
+  "p077": {
+   "word": "rough",
+   "ref": "stimuli/23eceadcd8b5.wav",
+   "stimuli": [
+    "stimuli/6d87ebd8fd03.wav",
+    "stimuli/51ff0a6778ca.wav",
+    "stimuli/38d0daf71dac.wav",
+    "stimuli/ea078d3e618d.wav",
+    "stimuli/b8757e3edd62.wav",
+    "stimuli/0a3d2fba6fb1.wav"
+   ]
+  },
+  "p078": {
+   "word": "soft",
+   "ref": "stimuli/23eceadcd8b5.wav",
+   "stimuli": [
+    "stimuli/24ead28f64aa.wav",
+    "stimuli/be4ab223d88b.wav",
+    "stimuli/73c05bf49463.wav",
+    "stimuli/9f2201f583af.wav",
+    "stimuli/2f155ba7982e.wav",
+    "stimuli/0a3d2fba6fb1.wav"
+   ]
+  },
+  "p079": {
+   "word": "bright",
+   "ref": "stimuli/6ca3cfdc9de9.wav",
+   "stimuli": [
+    "stimuli/cf1e312778d2.wav",
+    "stimuli/3965d05728d9.wav",
+    "stimuli/3a885cca5936.wav",
+    "stimuli/bf73113ad080.wav",
+    "stimuli/4e77e8e3740b.wav",
+    "stimuli/c02c713f4eb1.wav"
+   ]
+  },
+  "p080": {
+   "word": "harsh",
+   "ref": "stimuli/6ca3cfdc9de9.wav",
+   "stimuli": [
+    "stimuli/9f503052e4bc.wav",
+    "stimuli/432159dea809.wav",
+    "stimuli/1a4ee7b173c6.wav",
+    "stimuli/9cb23a55a863.wav",
+    "stimuli/c0e37a8fde3f.wav",
+    "stimuli/c02c713f4eb1.wav"
+   ]
+  },
+  "p081": {
+   "word": "round",
+   "ref": "stimuli/6ca3cfdc9de9.wav",
+   "stimuli": [
+    "stimuli/c7e655f822fd.wav",
+    "stimuli/0a6d4a231547.wav",
+    "stimuli/9da7073098fb.wav",
+    "stimuli/3217df37724a.wav",
+    "stimuli/7376b3ec9179.wav",
+    "stimuli/c02c713f4eb1.wav"
+   ]
+  },
+  "p082": {
+   "word": "brilliant",
+   "ref": "stimuli/6ca3cfdc9de9.wav",
+   "stimuli": [
+    "stimuli/2f1098f52e8f.wav",
+    "stimuli/cb26b211e081.wav",
+    "stimuli/0821433a570e.wav",
+    "stimuli/d2de8c95f3d2.wav",
+    "stimuli/4b75fa06d203.wav",
+    "stimuli/c02c713f4eb1.wav"
+   ]
+  },
+  "p083": {
+   "word": "rough",
+   "ref": "stimuli/6ca3cfdc9de9.wav",
+   "stimuli": [
+    "stimuli/bd81c8cd29fb.wav",
+    "stimuli/9a259c8af433.wav",
+    "stimuli/35f5652b69fd.wav",
+    "stimuli/3ebe35b6cec6.wav",
+    "stimuli/a899d402aab6.wav",
+    "stimuli/c02c713f4eb1.wav"
+   ]
+  },
+  "p084": {
+   "word": "soft",
+   "ref": "stimuli/6ca3cfdc9de9.wav",
+   "stimuli": [
+    "stimuli/681bf2631823.wav",
+    "stimuli/43e1cfb63258.wav",
+    "stimuli/04792e718f7b.wav",
+    "stimuli/cbe756395310.wav",
+    "stimuli/4395c10b3fde.wav",
+    "stimuli/c02c713f4eb1.wav"
+   ]
+  },
+  "p085": {
+   "word": "bright",
+   "ref": "stimuli/95d93cc0825d.wav",
+   "stimuli": [
+    "stimuli/a5182373503a.wav",
+    "stimuli/b7029407137b.wav",
+    "stimuli/a8c0b9138ffc.wav",
+    "stimuli/34e84a0e3d45.wav",
+    "stimuli/699b6f64413c.wav",
+    "stimuli/51aa035d5739.wav"
+   ]
+  },
+  "p086": {
+   "word": "harsh",
+   "ref": "stimuli/95d93cc0825d.wav",
+   "stimuli": [
+    "stimuli/b8b86dc291d6.wav",
+    "stimuli/22d3258cb886.wav",
+    "stimuli/b4258e4eba1f.wav",
+    "stimuli/38ffee29c640.wav",
+    "stimuli/9871123d7a4b.wav",
+    "stimuli/51aa035d5739.wav"
+   ]
+  },
+  "p087": {
+   "word": "round",
+   "ref": "stimuli/95d93cc0825d.wav",
+   "stimuli": [
+    "stimuli/57ccfebbc318.wav",
+    "stimuli/82968012d07a.wav",
+    "stimuli/750c207c2bb6.wav",
+    "stimuli/94e9edb22e60.wav",
+    "stimuli/a59aa0e74b54.wav",
+    "stimuli/51aa035d5739.wav"
+   ]
+  },
+  "p088": {
+   "word": "brilliant",
+   "ref": "stimuli/95d93cc0825d.wav",
+   "stimuli": [
+    "stimuli/987f39c8d0c8.wav",
+    "stimuli/6db380ae9b1d.wav",
+    "stimuli/409ced512a33.wav",
+    "stimuli/8853c5c678df.wav",
+    "stimuli/6775060de66f.wav",
+    "stimuli/51aa035d5739.wav"
+   ]
+  },
+  "p089": {
+   "word": "rough",
+   "ref": "stimuli/95d93cc0825d.wav",
+   "stimuli": [
+    "stimuli/4609753742f7.wav",
+    "stimuli/ed55a334f739.wav",
+    "stimuli/b4d7dc29beb5.wav",
+    "stimuli/2e32cd28dc7b.wav",
+    "stimuli/ad6c55411c8d.wav",
+    "stimuli/51aa035d5739.wav"
+   ]
+  },
+  "p090": {
+   "word": "soft",
+   "ref": "stimuli/95d93cc0825d.wav",
+   "stimuli": [
+    "stimuli/7b7cce62ee5a.wav",
+    "stimuli/8afbf57cc0a2.wav",
+    "stimuli/27c86f69c905.wav",
+    "stimuli/fdf4312d6bea.wav",
+    "stimuli/bd244bccf971.wav",
+    "stimuli/51aa035d5739.wav"
+   ]
+  },
+  "p091": {
+   "word": "bright",
+   "ref": "stimuli/0a17df812c21.wav",
+   "stimuli": [
+    "stimuli/afa3813fe4ef.wav",
+    "stimuli/d6f83ece83d4.wav",
+    "stimuli/bdb2fed8d237.wav",
+    "stimuli/5ba3ab0da57c.wav",
+    "stimuli/e5cc1e5d2229.wav",
+    "stimuli/6f081b18ae6f.wav"
+   ]
+  },
+  "p092": {
+   "word": "harsh",
+   "ref": "stimuli/0a17df812c21.wav",
+   "stimuli": [
+    "stimuli/7bea069f4d4e.wav",
+    "stimuli/47ffe3ab1993.wav",
+    "stimuli/87594893ac42.wav",
+    "stimuli/181c79020905.wav",
+    "stimuli/d64ab243cff0.wav",
+    "stimuli/6f081b18ae6f.wav"
+   ]
+  },
+  "p093": {
+   "word": "round",
+   "ref": "stimuli/0a17df812c21.wav",
+   "stimuli": [
+    "stimuli/3987518d7e0f.wav",
+    "stimuli/82976f75407b.wav",
+    "stimuli/e4c6451f3dc1.wav",
+    "stimuli/75b36bc9281e.wav",
+    "stimuli/b2e973909836.wav",
+    "stimuli/6f081b18ae6f.wav"
+   ]
+  },
+  "p094": {
+   "word": "brilliant",
+   "ref": "stimuli/0a17df812c21.wav",
+   "stimuli": [
+    "stimuli/acb2cdec3a9a.wav",
+    "stimuli/00051155353e.wav",
+    "stimuli/bf2eac6d8b4a.wav",
+    "stimuli/2350f31f82d6.wav",
+    "stimuli/9320469c0ac5.wav",
+    "stimuli/6f081b18ae6f.wav"
+   ]
+  },
+  "p095": {
+   "word": "rough",
+   "ref": "stimuli/0a17df812c21.wav",
+   "stimuli": [
+    "stimuli/9fc1572f609a.wav",
+    "stimuli/d7c3a59b826c.wav",
+    "stimuli/457c74c04a62.wav",
+    "stimuli/e1bab4097d6b.wav",
+    "stimuli/681bf09cb1f3.wav",
+    "stimuli/6f081b18ae6f.wav"
+   ]
+  },
+  "p096": {
+   "word": "soft",
+   "ref": "stimuli/0a17df812c21.wav",
+   "stimuli": [
+    "stimuli/a165a936927a.wav",
+    "stimuli/5a6972ceb905.wav",
+    "stimuli/2182b0a1e54e.wav",
+    "stimuli/31623faa5e2a.wav",
+    "stimuli/5b55f07db8b0.wav",
+    "stimuli/6f081b18ae6f.wav"
+   ]
+  },
+  "p097": {
+   "word": "bright",
+   "ref": "stimuli/b1c8e135f307.wav",
+   "stimuli": [
+    "stimuli/6726ce5216c1.wav",
+    "stimuli/ec2760a14c2b.wav",
+    "stimuli/b0c1c327ece0.wav",
+    "stimuli/c8a234323529.wav",
+    "stimuli/a1225acc93a1.wav",
+    "stimuli/14fdf23c2670.wav"
+   ]
+  },
+  "p098": {
+   "word": "harsh",
+   "ref": "stimuli/b1c8e135f307.wav",
+   "stimuli": [
+    "stimuli/294e2e9582fd.wav",
+    "stimuli/b1f4da7ee0eb.wav",
+    "stimuli/157e1c14b27d.wav",
+    "stimuli/309d22d63f75.wav",
+    "stimuli/e62797488132.wav",
+    "stimuli/14fdf23c2670.wav"
+   ]
+  },
+  "p099": {
+   "word": "round",
+   "ref": "stimuli/b1c8e135f307.wav",
+   "stimuli": [
+    "stimuli/6db76c683b48.wav",
+    "stimuli/79de454aa4eb.wav",
+    "stimuli/f247d1ee1c37.wav",
+    "stimuli/577509bda2d1.wav",
+    "stimuli/ebd9894eeb29.wav",
+    "stimuli/14fdf23c2670.wav"
+   ]
+  },
+  "p100": {
+   "word": "brilliant",
+   "ref": "stimuli/b1c8e135f307.wav",
+   "stimuli": [
+    "stimuli/31a615d7a151.wav",
+    "stimuli/55607f075eb9.wav",
+    "stimuli/5915c6d44632.wav",
+    "stimuli/4afffe080bdf.wav",
+    "stimuli/725655821072.wav",
+    "stimuli/14fdf23c2670.wav"
+   ]
+  },
+  "p101": {
+   "word": "rough",
+   "ref": "stimuli/b1c8e135f307.wav",
+   "stimuli": [
+    "stimuli/a2078eab908d.wav",
+    "stimuli/eef29e65d895.wav",
+    "stimuli/5f421cdba6a5.wav",
+    "stimuli/7b02b8211ba7.wav",
+    "stimuli/b196816e632a.wav",
+    "stimuli/14fdf23c2670.wav"
+   ]
+  },
+  "p102": {
+   "word": "soft",
+   "ref": "stimuli/b1c8e135f307.wav",
+   "stimuli": [
+    "stimuli/f6b5da511e72.wav",
+    "stimuli/c3e225f5f6e4.wav",
+    "stimuli/b1a48f6c2e1a.wav",
+    "stimuli/b6b4470388f5.wav",
+    "stimuli/2bdf2442a375.wav",
+    "stimuli/14fdf23c2670.wav"
+   ]
+  },
+  "p103": {
+   "word": "bright",
+   "ref": "stimuli/53ec4ba94406.wav",
+   "stimuli": [
+    "stimuli/f7bc88d38578.wav",
+    "stimuli/180ea1c323e1.wav",
+    "stimuli/91c16b3a5809.wav",
+    "stimuli/3853eb573f01.wav",
+    "stimuli/976b1da04a7e.wav",
+    "stimuli/872ffe01cfe3.wav"
+   ]
+  },
+  "p104": {
+   "word": "harsh",
+   "ref": "stimuli/53ec4ba94406.wav",
+   "stimuli": [
+    "stimuli/eeb7dcfc77c3.wav",
+    "stimuli/846aab72d758.wav",
+    "stimuli/bbe1f11d1574.wav",
+    "stimuli/49ef567227b2.wav",
+    "stimuli/97ad193684cc.wav",
+    "stimuli/872ffe01cfe3.wav"
+   ]
+  },
+  "p105": {
+   "word": "round",
+   "ref": "stimuli/53ec4ba94406.wav",
+   "stimuli": [
+    "stimuli/ea5a2c7ff944.wav",
+    "stimuli/d43bac6211a9.wav",
+    "stimuli/4432d44dfc12.wav",
+    "stimuli/b164beedff3c.wav",
+    "stimuli/c3cb0a2cf9d4.wav",
+    "stimuli/872ffe01cfe3.wav"
+   ]
+  },
+  "p106": {
+   "word": "brilliant",
+   "ref": "stimuli/53ec4ba94406.wav",
+   "stimuli": [
+    "stimuli/6e76388475db.wav",
+    "stimuli/f48cd7642a4c.wav",
+    "stimuli/3238ef3de8ed.wav",
+    "stimuli/1b66e82de476.wav",
+    "stimuli/a5644093eaa5.wav",
+    "stimuli/872ffe01cfe3.wav"
+   ]
+  },
+  "p107": {
+   "word": "rough",
+   "ref": "stimuli/53ec4ba94406.wav",
+   "stimuli": [
+    "stimuli/1617908eb4c1.wav",
+    "stimuli/b945f743a65e.wav",
+    "stimuli/714427a10a67.wav",
+    "stimuli/fbe9a0d0ca32.wav",
+    "stimuli/b36a7f54536f.wav",
+    "stimuli/872ffe01cfe3.wav"
+   ]
+  },
+  "p108": {
+   "word": "soft",
+   "ref": "stimuli/53ec4ba94406.wav",
+   "stimuli": [
+    "stimuli/ef9904eba293.wav",
+    "stimuli/609217e14aaa.wav",
+    "stimuli/738d346a60a3.wav",
+    "stimuli/07f554dc996f.wav",
+    "stimuli/db22b6bd432d.wav",
+    "stimuli/872ffe01cfe3.wav"
+   ]
+  }
+ },
+ "practice": [
+  {
+   "word": "dark",
+   "ref": "stimuli/62f1967f84d1.wav",
+   "stimuli": [
+    "stimuli/9f600ba098b2.wav",
+    "stimuli/112df180f43e.wav",
+    "stimuli/fe24b6354f8e.wav",
+    "stimuli/3abf3784e834.wav",
+    "stimuli/832423155974.wav",
+    "stimuli/d7dfec4e73a1.wav"
+   ]
+  },
+  {
+   "word": "warm",
+   "ref": "stimuli/29a72719d8f6.wav",
+   "stimuli": [
+    "stimuli/99fa2f7f2fe6.wav",
+    "stimuli/e08f3ad195c8.wav",
+    "stimuli/7fae354ea9c5.wav",
+    "stimuli/57a600e62dd2.wav",
+    "stimuli/1ca13141b58e.wav",
+    "stimuli/1247850a999b.wav"
+   ]
+  }
+ ],
+ "calibration": "stimuli/62f1967f84d1.wav",
+ "n_stimuli_per_page": 6
+}
