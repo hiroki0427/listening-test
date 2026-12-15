@@ -48,3 +48,10 @@ table.mushra td.val { width: 48px; font-variant-numeric: tabular-nums; font-weig
 .survey input[type=text], .survey input[type=number], .survey textarea { font: inherit; padding: 4px 6px; width: 100%; max-width: 520px; }
 .foot { max-width: 980px; margin: 0 auto; padding: 8px 20px 24px; color: var(--muted); font-size: 0.75rem; }
 @media (max-width: 760px) { .scale label { width: 28px; } .ends { width: 196px; } }
+/* 2026-12-15:同意の欄(折り返しても枠が重ならないように)、基準の音のボタンを画面の上に残す、説明をもう一度読む */
+label.box.agree { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; }
+label.box.agree input { flex: none; width: 18px; height: 18px; margin: 0.3em 0 0; }
+.ref.sticky { position: sticky; top: 0; z-index: 5; background: #fff; margin: 6px 0 10px; padding: 8px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+details.help { margin: 4px 0; font-size: 0.95rem; }
+details.help summary { cursor: pointer; color: var(--accent); }
+details.help[open] { border: 1px solid var(--line); border-radius: 8px; padding: 6px 14px 10px; }

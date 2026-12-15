@@ -11,6 +11,12 @@
 //   0〜100 のスライダーで。R とその音を最後まで再生するまで動かせない。スライダーを一度は動かすまで回答にならない
 // B・比べる音の並びとページの順は人ごと・ページごとに無作為
 // 割り振り:URL の ?g=1〜15 があればそれ、無ければ送り先に順番を聞き、聞けなければ無作為
+// 2026-12-15(試しの指摘への対応。docs/changes.md):
+//   - 「最後まで」= 聞こえる部分の最後(ピークから AUDIBLE_DB を最後に下回るところ)まで。4秒の終わりの無音を待たずに ✓ が付き、
+//     そのあとで止めても聴いたことに数える(無音の間に A を押すと聴き直しになっていた)
+//   - ページが裏に回ってブラウザが音の仕組み(AudioContext)を止めても、再生を押したときに再開する(別のページから戻ると音が出なかった)
+//   - 基準の音(A・R)の再生ボタンは画面の上に残す(style.css の .ref.sticky)。評価のページで説明をもう一度読める
+//   - 画面の文:「音A」「音B1」「参照音R」「音1」と書く。改行を入れる
 
 const Core = (() => {
   function mulberry32(seed) {
@@ -107,8 +113,27 @@ const Core = (() => {
     return Array.from(s);
   }
 
+  // 聞こえる部分の最後(秒):どのチャンネルでも、ピークから db(dB)を最後に上回るサンプルの終わり。
+  // 音の終わりの無音(NSynth の4秒の終わり。valid の刺激で −60 dB 以下が中央値 0.77 秒)を「聴き終わり」に含めないため
+  const AUDIBLE_DB = -60;
+  function audibleEnd(channels, sampleRate, db) {
+    const d = db === undefined ? AUDIBLE_DB : db;
+    let peak = 0, n = 0;
+    for (const ch of channels) {
+      n = Math.max(n, ch.length);
+      for (let i = 0; i < ch.length; i++) { const a = Math.abs(ch[i]); if (a > peak) peak = a; }
+    }
+    if (peak === 0) return 0;
+    const th = peak * Math.pow(10, d / 20);
+    let last = -1;
+    for (const ch of channels) {
+      for (let i = ch.length - 1; i > last; i--) { if (Math.abs(ch[i]) > th) { last = i; break; } }
+    }
+    return (last + 1) / sampleRate;
+  }
+
   function label(page, j) {
-    return page.kind === "main" ? "B" + (j + 1) : String(j + 1);
+    return page.kind === "main" ? "音B" + (j + 1) : "音" + (j + 1);
   }
 
   // ページの状態 st:{refDone, bDone:{file: bool}, ratings:{file: {dir} か {score}}, check}
@@ -124,7 +149,7 @@ const Core = (() => {
       if (!st.bDone[x.file]) m.push(label(page, j) + " を最後まで再生");
       else if (r[field] === undefined) m.push(label(page, j) + " の回答");
     });
-    if (!st.refDone) m.unshift((page.kind === "main" ? "A" : "参照 R") + " を最後まで再生");
+    if (!st.refDone) m.unshift((page.kind === "main" ? "音A" : "参照音R") + " を最後まで再生");
     if (page.check && (st.check === null || st.check === undefined)) m.push("確認のための問い");
     return m;
   }
@@ -148,7 +173,7 @@ const Core = (() => {
   }
 
   return { mulberry32, hashSeed, shuffle, shuffleNoAdjacent, parseGroup, buildSchedule, hcSchedule, headphoneResult,
-           allPages, filesToLoad, label, canRate, missing, pageComplete, pageRecord, fmtVal, HC_STIMULI };
+           allPages, filesToLoad, label, canRate, missing, pageComplete, pageRecord, fmtVal, HC_STIMULI, AUDIBLE_DB, audibleEnd };
 })();
 
 if (typeof module !== "undefined" && module.exports) module.exports = Core;
@@ -163,10 +188,11 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
     const nowIso = () => new Date().toISOString();
 
     // ---------------------------------------------------------------- 音
+    const AC = window.AudioContext || window.webkitAudioContext;
     const Player = {
-      ctx: null, buffers: new Map(), cur: null,
+      ctx: null, buffers: new Map(), ends: new Map(), cur: null,
       init() {
-        if (!this.ctx) this.ctx = new (window.AudioContext || window.webkitAudioContext)();
+        if (!this.ctx) this.ctx = new AC();
         return this.ctx.resume ? this.ctx.resume() : Promise.resolve();
       },
       async load(url) {
@@ -178,32 +204,71 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
           const p = this.ctx.decodeAudioData(ab, res, rej);
           if (p && p.then) p.then(res, rej);
         });
+        const chans = [];
+        for (let c = 0; c < buf.numberOfChannels; c++) chans.push(buf.getChannelData(c));
+        this.ends.set(url, Core.audibleEnd(chans, buf.sampleRate));
         this.buffers.set(url, buf);
       },
-      // 再生を始める。別の音が鳴っていれば止める(止めた音は「最後まで」に数えない)。onEnd(最後まで鳴ったか)
-      play(url, onEnd) {
+      // 再生を始める。別の音が鳴っていれば止める。
+      // onHeard():聞こえる部分の最後(ends)まで鳴った時点で1回。onEnd(heard):鳴り終わったとき・止めたときに1回。
+      // heard は聞こえる部分の最後まで鳴ったか(そこより前で止めた音は「最後まで」に数えない)
+      play(url, onEnd, onHeard) {
         this.stop();
-        const src = this.ctx.createBufferSource();
-        src.buffer = this.buffers.get(url);
-        src.connect(this.ctx.destination);
-        const tok = { src, stopped: false, url };
-        src.onended = () => {
-          if (this.cur === tok) this.cur = null;
-          if (onEnd) onEnd(!tok.stopped);
-        };
+        const tok = { src: null, stopped: false, ended: false, heard: false, url, t0: null, timer: null, onEnd };
+        tok.markHeard = () => { if (!tok.heard) { tok.heard = true; if (onHeard) onHeard(); } };
         this.cur = tok;
-        src.start();
+        const start = () => {
+          if (tok.stopped) return;                     // 再開を待つ間に止められた
+          const ctx = this.ctx;
+          const src = ctx.createBufferSource();
+          src.buffer = this.buffers.get(url);
+          src.connect(ctx.destination);
+          tok.src = src;
+          src.onended = () => {
+            clearTimeout(tok.timer);
+            if (this.cur === tok) this.cur = null;
+            if (!tok.stopped) tok.markHeard();
+            this._finish(tok);
+          };
+          tok.t0 = ctx.currentTime;
+          src.start();
+          const endAt = this.ends.get(url);
+          const check = () => {                        // 音の時計(currentTime)で、聞こえる部分の最後まで鳴ったかを見る
+            if (tok.stopped || tok.heard || endAt === undefined) return;
+            const left = endAt - (ctx.currentTime - tok.t0);
+            if (left <= 0) tok.markHeard(); else tok.timer = setTimeout(check, Math.max(20, left * 1000));
+          };
+          check();
+        };
+        // ページが裏に回ると、ブラウザが音の仕組みを止めることがある(iPhone・Android など)。押したときに再開してから鳴らす
+        if (this.ctx.state === "closed") this.ctx = new AC();   // 読み込んだ音(AudioBuffer)は新しい ctx でも使える
+        if (this.ctx.state !== "running" && this.ctx.resume) this.ctx.resume().then(start, start);
+        else start();
         return tok;
+      },
+      _finish(tok) {
+        if (tok.ended) return;
+        tok.ended = true;
+        if (tok.onEnd) tok.onEnd(tok.heard);
       },
       stop() {
         if (this.cur) {
           const t = this.cur;
           this.cur = null;
           t.stopped = true;
-          try { t.src.stop(); } catch (e) { /* 終わっている */ }
+          clearTimeout(t.timer);
+          const endAt = this.ends.get(t.url);
+          if (t.src && endAt !== undefined && this.ctx.currentTime - t.t0 >= endAt) t.markHeard();
+          if (t.src) { try { t.src.stop(); } catch (e) { this._finish(t); } }
+          else this._finish(t);                         // まだ鳴り始めていない(再開を待っている)
         }
       },
     };
+    // ページが裏に回ったら止める(戻ったときに鳴りかけの音が残らないように)。戻ったら音の仕組みの再開を試す
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) Player.stop();
+      else if (Player.ctx && Player.ctx.state !== "running" && Player.ctx.resume) Player.ctx.resume().catch(() => {});
+    });
 
     // ---------------------------------------------------------------- 状態
     const params = new URLSearchParams(location.search);
@@ -260,16 +325,19 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
     function renderIntro() {
       show(`
         <h1>${esc(CFG.studyTitle)}</h1>
-        <p>この実験では、シンセサイザーで作った短い音(各4秒)を聴き比べて、音色を評価していただきます。所要時間は約${esc(CFG.minutes)}分です。</p>
+        <p>この実験では、シンセサイザーで作った短い音(各4秒)を聴き比べて、音色を評価していただきます。<br>
+        所要時間は約${esc(CFG.minutes)}分です。</p>
         <ul>
-          <li><b>必ずヘッドホンを使用してください。</b>静かな場所で、パソコンからの参加をお願いします。</li>
-          <li>最初に音量を調整していただきます。調整した後は、途中で音量を変えないでください。</li>
-          <li>実験は2つのパートに分かれています。正解はありません。感じたままに答えてください。</li>
-          <li>意味の分からない英単語があれば、辞書などで調べてかまいません。</li>
-          <li>回答は研究の目的にだけ使います。名前やメールアドレスなど、個人を特定できる情報は集めません。</li>
+          <li><b>必ずヘッドホンを使用してください。</b><br>静かな場所で、パソコンからの参加をお願いします。</li>
+          <li><b>Chrome・Edge・Safari などのブラウザで開いてください。</b><br>LINE などのアプリの中で開いた場合は、ブラウザで開き直してください。</li>
+          <li>最初に音量を調整していただきます。<br>調整した後は、途中で音量を変えないでください。</li>
+          <li>実験は2つのパートに分かれています。<br>正解はありません。感じたままに答えてください。</li>
+          <li>意味の分からない英単語があれば、辞書などで調べてかまいません。<br>
+            そのときは、このページを閉じたり移動したりせず、別のタブやアプリで調べてください。</li>
+          <li>回答は研究の目的にだけ使います。<br>名前やメールアドレスなど、個人を特定できる情報は集めません。</li>
           <li>途中でやめたいときは、ページを閉じてください(その場合、回答は送られません)。</li>
         </ul>
-        <label class="box"><input type="checkbox" id="agree"> 上の説明を読み、実験への参加に同意します</label>
+        <label class="box agree"><input type="checkbox" id="agree"><span>上の説明を読み、実験への参加に同意します</span></label>
         <div class="nav"><button id="start" disabled>はじめる</button><span id="msg" class="muted small"></span></div>`);
       const agree = document.getElementById("agree"), start = document.getElementById("start");
       agree.onchange = () => { start.disabled = !agree.checked; };
@@ -304,7 +372,7 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
     function renderVolume() {
       show(`
         <h1>音量の調整</h1>
-        <p>ヘッドホンを着けて、コンピュータの音量を最大の 25% くらいにしてから、下のボタンで音を再生してください。
+        <p>ヘッドホンを着けて、コンピュータの音量を最大の 25% くらいにしてから、下のボタンで音を再生してください。<br>
         聴きやすい大きさになるように、コンピュータの音量を調整してください(何度でも再生できます)。</p>
         <p><b>調整した後は、実験の終わりまで音量を変えないでください。</b></p>
         <div class="ref"><button class="play" id="cal">▶ 再生</button></div>
@@ -367,10 +435,12 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
         btn.onclick = () => {
           app.querySelectorAll("button.play.playing").forEach((x) => x.classList.remove("playing"));
           btn.classList.add("playing");
-          Player.play(url, (full) => {
+          let marked = false;
+          const mark = () => { if (!marked) { marked = true; btn.classList.add("done"); onFull(); refresh(); } };
+          Player.play(url, (heard) => {
             btn.classList.remove("playing");
-            if (full) { btn.classList.add("done"); onFull(); refresh(); }
-          });
+            if (heard) mark();
+          }, mark);
         };
       };
       const refBtn = document.getElementById("ref");
@@ -415,18 +485,34 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
 
     function mainNotes() {
       return `<div class="box">
-          <p>B の中には、<b>A とまったく同じ音</b>が含まれていることがあります。A との違いが聞こえないときは <b>0</b> を選んでください。</p>
+          <p>音B1〜B7の中には、<b>音Aとまったく同じ音</b>が含まれていることがあります。<br>
+          音Aとの違いが聞こえないときは <b>0</b> を選んでください。</p>
           <p>形容詞は、<b>音の大きさではなく音色</b>についてお答えください。</p></div>`;
+    }
+
+    // パート1のやり方(説明の画面と、評価のページの「説明をもう一度読む」で同じものを出す)
+    function mainHowTo() {
+      return `
+        <p>各ページでは、まず基準の<b>音A</b>を聴いてください。<br>
+        続いて<b>音B1〜B7</b>の7つの音を聴き、それぞれ音Aと比べて答えてください。<br>
+        音Bごとに英単語が1つ示されます(同じ英単語が2回出ることもあります)。</p>
+        <ul><li>「音Aと比べて、音Bはどれだけ <b>〇〇</b> か」<br>−3(かなり逆)〜 0(変わらない)〜 +3(かなり 〇〇)</li></ul>
+        ${mainNotes()}
+        <ul>
+          <li>どの音も、最後まで再生すると答えられるようになります(ボタンに ✓ が付きます)。</li>
+          <li>音は何度でも聴き直せます。音Aの再生ボタンは、下に進んでも画面の上に出たままです。</li>
+          <li>意味の分からない英単語は、辞書などで調べてかまいません(このページは閉じずに、別のタブやアプリで)。</li>
+        </ul>`;
+    }
+
+    function helpBox(html) {
+      return `<details class="help"><summary>説明をもう一度読む</summary>${html}</details>`;
     }
 
     function renderMainInstructions() {
       show(`
         <h1>パート1:音色の変化</h1>
-        <p>各ページでは、まず基準の音 <b>A</b> を聴いてください。続いて <b>B1〜B7</b> の7つの音を聴き、それぞれ A と比べて答えてください。
-        B ごとに英単語が1つ示されます(同じ英単語が2回出ることもあります)。</p>
-        <ul><li>「A と比べて、B はどれだけ <b>〇〇</b> か」:−3(かなり逆)〜 0(変わらない)〜 +3(かなり 〇〇)</li></ul>
-        ${mainNotes()}
-        <p>どの音も、最後まで再生すると答えられるようになります。音は何度でも聴き直せます。意味の分からない英単語は、辞書などで調べてかまいません。</p>
+        ${mainHowTo()}
         <p>まず<b>練習を1ページ</b>行います(練習の回答は分析に使いません)。</p>
         <div class="nav"><button id="next">練習をはじめる</button></div>`);
       document.getElementById("next").onclick = () => renderPage("practiceMain", 0);
@@ -447,8 +533,8 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
       let rows = "";
       page.order.forEach((x, j) => {
         const w = esc(x.word);
-        rows += `<tr data-j="${j}"><td><button class="play" data-j="${j}">▶ B${j + 1}</button></td>
-          <td class="q">A と比べて、B${j + 1} はどれだけ <span class="word-s">${w}</span> か</td>
+        rows += `<tr data-j="${j}"><td><button class="play" data-j="${j}">▶ 音B${j + 1}</button></td>
+          <td class="q">音Aと比べて、音B${j + 1} はどれだけ <span class="word-s">${w}</span> か</td>
           <td>${scaleHtml("dir" + j, "かなり逆", "かなり " + w, true)}</td></tr>`;
       });
       if (page.check) {
@@ -457,7 +543,8 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
       }
       show(`
         ${header(kind, i, page)}
-        <div class="ref"><button class="play" id="ref">▶ 元の音 A</button><span class="muted small">まず A を最後まで聴いてください(何度でも聴けます)</span></div>
+        ${helpBox(mainHowTo())}
+        <div class="ref sticky"><button class="play" id="ref">▶ 音A(基準)</button><span class="muted small">まず音Aを最後まで聴いてください(何度でも聴けます)</span></div>
         <table class="rate">
           <tr><th>音</th><th>問い</th><th>答え(−3〜+3)</th></tr>
           ${rows}
@@ -488,20 +575,34 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
     }
 
     // ---------------------------------------------------------------- パート2(再現の近さ。MUSHRA の形)
+    const nMushra = () => (schedule.mushra.length ? schedule.mushra[0].order.length : 8);
+
     function mushraNotes() {
       return `<div class="box">
-          <p>比べる音の中には、<b>参照 R とまったく同じ音</b>が含まれています。参照 R と区別できない音には <b>100</b> を付けてください。</p>
-          <p>音の大きさではなく、<b>音色や質感がどれだけ近いか</b>で判断してください。比べる音どうしを聴き比べながら、点を付け直してかまいません。</p></div>`;
+          <p>音1〜音${nMushra()}の中には、<b>参照音Rとまったく同じ音</b>が含まれています。<br>
+          参照音Rと区別できない音には <b>100</b> を付けてください。</p>
+          <p>音の大きさではなく、<b>音色や質感がどれだけ近いか</b>で判断してください。<br>
+          音どうしを聴き比べながら、点を付け直してかまいません。</p></div>`;
+    }
+
+    // パート2のやり方(説明の画面と、評価のページの「説明をもう一度読む」で同じものを出す)
+    function mushraHowTo() {
+      return `
+        <p>各ページでは、まず<b>参照音R</b>(楽器の録音)を聴いてください。<br>
+        続いて<b>音1〜音${nMushra()}</b>を聴き、それぞれ<b>参照音Rにどれだけ近いか</b>をスライダーで答えてください。<br>
+        0(まったく違う)〜 100(参照音Rと区別できない)の間で選びます。</p>
+        ${mushraNotes()}
+        <ul>
+          <li>どの音も、最後まで再生するとスライダーを動かせるようになります(ボタンに ✓ が付きます)。</li>
+          <li>音は何度でも、どの順でも聴けます。参照音Rの再生ボタンは、下に進んでも画面の上に出たままです。</li>
+        </ul>`;
     }
 
     function renderMushraInstructions() {
       show(`
         <h1>パート2:元の録音との近さ</h1>
         <p>パート1は以上です。ここからは、やり方が変わります。</p>
-        <p>各ページでは、まず<b>参照 R</b>(楽器の録音)を聴いてください。続いて<b>比べる音 1〜${schedule.mushra.length ? schedule.mushra[0].order.length : 8}</b> を聴き、
-        それぞれ<b>参照 R にどれだけ近いか</b>を、スライダーで 0(まったく違う)〜 100(参照と区別できない)の間で答えてください。</p>
-        ${mushraNotes()}
-        <p>どの音も、最後まで再生するとスライダーを動かせるようになります。音は何度でも、どの順でも聴けます。</p>
+        ${mushraHowTo()}
         <p>まず<b>練習を1ページ</b>行います(練習の回答は分析に使いません)。</p>
         <div class="nav"><button id="next">練習をはじめる</button></div>`);
       document.getElementById("next").onclick = () => renderPage("practiceMushra", 0);
@@ -521,16 +622,17 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
       const t0 = Date.now();
       let rows = "";
       page.order.forEach((x, j) => {
-        rows += `<tr data-j="${j}"><td><button class="play" data-j="${j}">▶ ${j + 1}</button></td>
+        rows += `<tr data-j="${j}"><td><button class="play" data-j="${j}">▶ 音${j + 1}</button></td>
           <td class="slider"><input type="range" min="0" max="100" step="1" value="0" data-j="${j}" disabled>
             <div class="ends"><span>0 まったく違う</span><span>50</span><span>100 区別できない</span></div></td>
           <td class="val" id="val${j}">—</td></tr>`;
       });
       show(`
         ${header(kind, i, page)}
-        <div class="ref"><button class="play" id="ref">▶ 参照 R</button><span class="muted small">まず参照 R を最後まで聴いてください(何度でも聴けます)</span></div>
+        ${helpBox(mushraHowTo())}
+        <div class="ref sticky"><button class="play" id="ref">▶ 参照音R</button><span class="muted small">まず参照音Rを最後まで聴いてください(何度でも聴けます)</span></div>
         <table class="rate mushra">
-          <tr><th>音</th><th>参照 R にどれだけ近いか</th><th>点</th></tr>
+          <tr><th>音</th><th>参照音Rにどれだけ近いか</th><th>点</th></tr>
           ${rows}
         </table>
         <div class="nav"><button id="next" disabled>次へ</button><span id="hint" class="muted small"></span></div>`);
