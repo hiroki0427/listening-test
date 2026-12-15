@@ -7,8 +7,8 @@ window.LISTEN_CONFIG = {
   //   "end"      … そこで終える(原典の実装の推奨)。確認の結果だけを送る
   //   "continue" … 記録だけして続ける(分析で除くかを後で決める)
   headphoneFailAction: "end",
-  nGroups: 9,            // 輪の割り振りのグループの数(manifest.json の groups と同じ)
+  nGroups: 15,           // 割り振りの数(manifest.json の slots と同じ。3R-16:15人で90の型を1回ずつ)
   checkValue: -2,        // 確認問題で選んでもらう値(12-03 決定)
   studyTitle: "シンセサイザーの音色の聴き比べ",
-  minutes: 15,
+  minutes: 20,           // 説明に出す所要時間(パート1 6ページ・パート2 3ページの見込み。試しで測って直す)
 };

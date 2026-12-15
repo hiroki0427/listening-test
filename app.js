@@ -1,11 +1,16 @@
 "use strict";
-// 聴取実験のページ(2026-12-03 の設計。obsidian「2026-11-29_聴取実験の設計」の「12-03 の設計(現行)」、VAE_CLAP_3 の
-// docs/decisions.md 2026-12-03(2回目)・(3回目))。静的なページで、回答は Google Apps Script(gas/Code.gs)に送る。
-// 流れ:説明と同意 → 音量の調整 → ヘッドホンの確認(Woods et al. 2017)→ 説明 → 練習2ページ → 本番12ページ → アンケート → 送信
-// 1ページ:基準 A と B1〜B6(4条件の +Δz・代表の −Δz・隠れた基準。並びは人ごと・ページごとに無作為)。B ごとに2問
-//   (向き「A と比べて、どれだけ {語} か」と自然さの変化。どちらも −3〜+3)。A とその B を最後まで再生するまで答えられない
-// 本番の1ページ(無作為)に確認問題(「−2」を選ぶ)を入れる
-// 割り振り:URL の ?g=1〜9 があればそれ、無ければ送り先に順番を聞き、聞けなければ無作為
+// 聴取実験のページ(2026-12-11 の設計。obsidian「2026-11-29_聴取実験の設計」の「12-11 の設計」、docs/decisions.md 3R-16)。
+// 静的なページで、回答は Google Apps Script(gas/Code.gs)に送る。2026-12-03 の形から 2026-12-12 に作り直した。
+// 流れ:説明と同意 → 音量の調整 → ヘッドホンの確認(Woods et al. 2017)
+//   → パート1(設計の「後半」:語による変化)説明 → 練習1ページ → 本番6ページ
+//   → パート2(設計の「前半」:再現の近さ。MUSHRA の形)説明 → 練習1ページ → 本番3ページ → アンケート → 送信
+// パート1の1ページ:基準 A と B1〜B7。B ごとに語が1つ出て、「A と比べて、B はどれだけ {語} か」に −3〜+3 で答える。
+//   B の1本は A と同じ音(隠れた基準)で、その語は同じページの別の B にも出る。同じ語の2本は隣に並べない。
+//   A とその B を最後まで再生するまで答えられない。本番の1ページ(無作為)に確認問題(「−2」を選ぶ)を入れる
+// パート2の1ページ:参照 R(本物の録音)と、比べる音 1〜8(隠れた参照・アンカー・Stage1・5条件)。「参照にどれだけ近いか」を
+//   0〜100 のスライダーで。R とその音を最後まで再生するまで動かせない。スライダーを一度は動かすまで回答にならない
+// B・比べる音の並びとページの順は人ごと・ページごとに無作為
+// 割り振り:URL の ?g=1〜15 があればそれ、無ければ送り先に順番を聞き、聞けなければ無作為
 
 const Core = (() => {
   function mulberry32(seed) {
@@ -37,22 +42,43 @@ const Core = (() => {
     return a;
   }
 
+  // 並べ替えて、同じ key の2つが隣に来ない並びにする(来たら並べ直す)
+  function shuffleNoAdjacent(arr, rnd, key, tries) {
+    const n = tries === undefined ? 1000 : tries;
+    for (let t = 0; t < n; t++) {
+      const a = shuffle(arr, rnd);
+      let ok = true;
+      for (let i = 1; i < a.length; i++) if (key(a[i]) === key(a[i - 1])) { ok = false; break; }
+      if (ok) return a;
+    }
+    throw new Error("同じ語が隣に来ない並びが見つからない");
+  }
+
   function parseGroup(v, n) {
     if (v === null || v === undefined || v === "") return null;
     const g = Number(v);
     return Number.isInteger(g) && g >= 1 && g <= n ? g : null;
   }
 
-  // 1人分の予定:練習(manifest の順)と本番(グループのページを無作為な順に)。B の並びはページごとに無作為。
-  function buildSchedule(manifest, group, rnd) {
-    const ids = manifest.groups[String(group)];
-    if (!ids || !ids.length) throw new Error("グループ " + group + " のページが manifest に無い");
-    const mk = (p, id, practice) => ({ id, practice, word: p.word, ref: p.ref, order: shuffle(p.stimuli, rnd), check: false });
-    const practice = manifest.practice.map((p, i) => mk(p, "practice" + (i + 1), true));
-    const main = shuffle(ids, rnd).map((id) => mk(manifest.pages[id], id, false));
+  // 1人分の予定。パート1(main)の本番は割り振りの6ページを無作為な順に、パート2(mushra)の本番は3ページを無作為な順に。
+  // 練習は各パート1ページ。order:main は [{file, word}]、mushra は [{file}]
+  function buildSchedule(manifest, slot, rnd) {
+    const s = manifest.slots[String(slot)];
+    if (!s || !s.main || !s.main.length) throw new Error("割り振り " + slot + " が manifest に無い");
+    const mkMain = (p, id, practice) => ({
+      id, kind: "main", practice, ref: p.ref, check: false,
+      order: shuffleNoAdjacent(p.stimuli, rnd, (x) => x.word).map((x) => ({ file: x.file, word: x.word })),
+    });
+    const mkMushra = (p, id, practice) => ({
+      id, kind: "mushra", practice, ref: p.ref, check: false, order: shuffle(p.stimuli, rnd).map((f) => ({ file: f })),
+    });
+    const practiceMain = [mkMain(manifest.practice.main, "practice_main", true)];
+    const main = shuffle(s.main, rnd).map((id) => mkMain(manifest.main_pages[id], id, false));
+    const practiceMushra = [mkMushra(manifest.practice.mushra, "practice_mushra", true)];
+    const mushra = shuffle(s.mushra, rnd).map((id) => mkMushra(manifest.mushra_pages[id], id, false));
     const checkIndex = Math.floor(rnd() * main.length);
     main[checkIndex].check = true;
-    return { practice, main, checkIndex };
+    return { practiceMain, main, practiceMushra, mushra, checkIndex };
   }
 
   // ヘッドホンの確認の6試行(原典の6つの音を1回ずつ、無作為な順に)。correct はいちばん小さい音の位置(1〜3)
@@ -67,29 +93,38 @@ const Core = (() => {
     return { correct, n: trials.length, threshold: th, passed: correct >= th };
   }
 
+  function allPages(schedule) {
+    return schedule.practiceMain.concat(schedule.main, schedule.practiceMushra, schedule.mushra);
+  }
+
   function filesToLoad(schedule, manifest, hcTrials) {
     const s = new Set([manifest.calibration]);
-    for (const p of schedule.practice.concat(schedule.main)) {
+    for (const p of allPages(schedule)) {
       s.add(p.ref);
-      p.order.forEach((f) => s.add(f));
+      p.order.forEach((x) => s.add(x.file));
     }
     (hcTrials || []).forEach((t) => s.add(t.file));
     return Array.from(s);
   }
 
-  // ページの状態 st:{refDone, bDone:{file: bool}, ratings:{file: {dir, nat}}, check}
+  function label(page, j) {
+    return page.kind === "main" ? "B" + (j + 1) : String(j + 1);
+  }
+
+  // ページの状態 st:{refDone, bDone:{file: bool}, ratings:{file: {dir} か {score}}, check}
   function canRate(page, st, file) {
     return !!(st.refDone && st.bDone[file]);
   }
 
   function missing(page, st) {
     const m = [];
-    page.order.forEach((f, i) => {
-      const r = st.ratings[f] || {};
-      if (!st.bDone[f]) m.push("B" + (i + 1) + " を最後まで再生");
-      else if (r.dir === undefined || r.nat === undefined) m.push("B" + (i + 1) + " の回答");
+    const field = page.kind === "main" ? "dir" : "score";
+    page.order.forEach((x, j) => {
+      const r = st.ratings[x.file] || {};
+      if (!st.bDone[x.file]) m.push(label(page, j) + " を最後まで再生");
+      else if (r[field] === undefined) m.push(label(page, j) + " の回答");
     });
-    if (!st.refDone) m.unshift("A を最後まで再生");
+    if (!st.refDone) m.unshift((page.kind === "main" ? "A" : "参照 R") + " を最後まで再生");
     if (page.check && (st.check === null || st.check === undefined)) m.push("確認のための問い");
     return m;
   }
@@ -99,9 +134,11 @@ const Core = (() => {
   }
 
   function pageRecord(page, st, t0, t1) {
+    const ratings = page.order.map((x, j) => (page.kind === "main"
+      ? { pos: j + 1, file: x.file, word: x.word, dir: st.ratings[x.file].dir, plays: st.plays[x.file] || 0 }
+      : { pos: j + 1, file: x.file, score: st.ratings[x.file].score, plays: st.plays[x.file] || 0 }));
     return {
-      id: page.id, practice: page.practice, word: page.word, order: page.order.slice(), ref: page.ref,
-      ratings: page.order.map((f, i) => ({ pos: i + 1, file: f, dir: st.ratings[f].dir, nat: st.ratings[f].nat, plays: st.plays[f] || 0 })),
+      id: page.id, kind: page.kind, practice: page.practice, ref: page.ref, order: page.order.map((x) => x.file), ratings,
       ref_plays: st.refPlays || 0, check: page.check ? st.check : null, ms: t1 - t0,
     };
   }
@@ -110,8 +147,8 @@ const Core = (() => {
     return v > 0 ? "+" + v : v === 0 ? "0" : "−" + (-v);
   }
 
-  return { mulberry32, hashSeed, shuffle, parseGroup, buildSchedule, hcSchedule, headphoneResult, filesToLoad, canRate,
-           missing, pageComplete, pageRecord, fmtVal, HC_STIMULI };
+  return { mulberry32, hashSeed, shuffle, shuffleNoAdjacent, parseGroup, buildSchedule, hcSchedule, headphoneResult,
+           allPages, filesToLoad, label, canRate, missing, pageComplete, pageRecord, fmtVal, HC_STIMULI };
 })();
 
 if (typeof module !== "undefined" && module.exports) module.exports = Core;
@@ -119,8 +156,8 @@ if (typeof module !== "undefined" && module.exports) module.exports = Core;
 // ======================================================================== ここから下はブラウザだけ
 if (typeof window !== "undefined" && typeof document !== "undefined") {
   (function () {
-    const CFG = Object.assign({ endpoint: "", headphoneFailAction: "end", nGroups: 9, checkValue: -2,
-                                studyTitle: "音色の聴き比べ", minutes: 15 }, window.LISTEN_CONFIG || {});
+    const CFG = Object.assign({ endpoint: "", headphoneFailAction: "end", nGroups: 15, checkValue: -2,
+                                studyTitle: "音色の聴き比べ", minutes: 20 }, window.LISTEN_CONFIG || {});
     const app = document.getElementById("app");
     const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     const nowIso = () => new Date().toISOString();
@@ -173,7 +210,7 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
     const S = {
       pid: (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : "p" + Date.now().toString(36) + Math.random().toString(36).slice(2),
       status: "started", group: null, assigned_by: null, started_at: nowIso(), finished_at: null,
-      ua: navigator.userAgent, screen: [window.screen.width, window.screen.height], manifest_version: null,
+      ua: navigator.userAgent, screen: [window.screen.width, window.screen.height], manifest_version: null, design: null,
       sample_rate: null, volume_plays: 0, headphone: null, pages: [], survey: null, check_index: null, test_mode: params.has("test"),
     };
     let manifest = null, schedule = null, hcTrials = null, rnd = null;
@@ -223,11 +260,11 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
     function renderIntro() {
       show(`
         <h1>${esc(CFG.studyTitle)}</h1>
-        <p>この実験では、シンセサイザーで作った短い音(各4秒)を聴き比べて、音色の変化を評価していただきます。所要時間は約${esc(CFG.minutes)}分です。</p>
+        <p>この実験では、シンセサイザーで作った短い音(各4秒)を聴き比べて、音色を評価していただきます。所要時間は約${esc(CFG.minutes)}分です。</p>
         <ul>
           <li><b>必ずヘッドホンを使用してください。</b>静かな場所で、パソコンからの参加をお願いします。</li>
           <li>最初に音量を調整していただきます。調整した後は、途中で音量を変えないでください。</li>
-          <li>正解はありません。感じたままに答えてください。</li>
+          <li>実験は2つのパートに分かれています。正解はありません。感じたままに答えてください。</li>
           <li>意味の分からない英単語があれば、辞書などで調べてかまいません。</li>
           <li>回答は研究の目的にだけ使います。名前やメールアドレスなど、個人を特定できる情報は集めません。</li>
           <li>途中でやめたいときは、ページを閉じてください(その場合、回答は送られません)。</li>
@@ -246,6 +283,7 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
           const r = await fetch("manifest.json", { cache: "no-cache" });
           manifest = await r.json();
           S.manifest_version = manifest.version;
+          S.design = manifest.design || null;
           const [g, by] = await assignGroup();
           S.group = g; S.assigned_by = by;
           rnd = Core.mulberry32(Core.hashSeed(S.pid));
@@ -318,85 +356,13 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
         document.getElementById("sent").textContent = r.ok ? "結果を送信しました。このページを閉じてください。" : "このページを閉じてください。";
         return;
       }
-      renderInstructions();
+      renderMainInstructions();
     }
 
-    // ---------------------------------------------------------------- 画面:説明
-    function scaleDesc(word) {
-      return `<ul>
-        <li>問1「A と比べて、どれだけ <b>${esc(word)}</b> か」:−3(かなり逆)〜 0(変わらない)〜 +3(かなり ${esc(word)})</li>
-        <li>問2「A と比べて、音の自然さは」:−3(かなり不自然になった)〜 0(変わらない)〜 +3(かなり自然になった)</li></ul>`;
-    }
+    // ---------------------------------------------------------------- 共通:ページの再生と進み方
+    const TOTAL = () => schedule.main.length + schedule.mushra.length;
 
-    function renderInstructions() {
-      show(`
-        <h1>評価のしかた</h1>
-        <p>各ページでは、まず基準の音 <b>A</b> を聴いてください。続いて <b>B1〜B6</b> の6つの音を聴き、それぞれ A と比べて2つの問いに答えてください。
-        ページごとに1つの英単語が示されます(下の「〇〇」)。</p>
-        ${scaleDesc("〇〇")}
-        <div class="box">
-          <p>B の中には、<b>A とまったく同じ音</b>が含まれていることがあります。A との違いが聞こえないときは <b>0</b> を選んでください。</p>
-          <p>形容詞は、<b>音の大きさではなく音色</b>についてお答えください。</p>
-        </div>
-        <p>どの音も、最後まで再生すると答えられるようになります。音は何度でも聴き直せます。意味の分からない英単語は、辞書などで調べてかまいません。</p>
-        <p>まず<b>練習を${schedule.practice.length}ページ</b>行います(練習の回答は分析に使いません)。</p>
-        <div class="nav"><button id="next">練習をはじめる</button></div>`);
-      document.getElementById("next").onclick = () => renderPage("practice", 0);
-    }
-
-    // ---------------------------------------------------------------- 画面:評価のページ
-    const NAT_NOTE = "「自然さ」は、生の楽器らしさではありません。シンセサイザーの音として実際にありそうかどうかで判断してください。" +
-      "荒い音や歪んだ音でも、それ自体は不自然とみなさないでください。雑音、音割れ、途切れなどの破綻があれば、不自然と判断してください。";
-
-    function scaleHtml(name, left, right, disabled) {
-      let h = `<div class="scale${disabled ? " disabled" : ""}" data-name="${name}">`;
-      for (let v = -3; v <= 3; v++) {
-        h += `<label><input type="radio" name="${name}" value="${v}"${disabled ? " disabled" : ""}>${Core.fmtVal(v)}</label>`;
-      }
-      return h + `</div><div class="ends"><span>${left}</span><span>変わらない</span><span>${right}</span></div>`;
-    }
-
-    function renderPage(kind, i) {
-      const list = kind === "practice" ? schedule.practice : schedule.main;
-      const page = list[i];
-      const st = { refDone: false, refPlays: 0, bDone: {}, plays: {}, ratings: {}, check: null };
-      const t0 = Date.now();
-      const label = kind === "practice" ? `練習 ${i + 1} / ${list.length}` : `ページ ${i + 1} / ${list.length}`;
-      const pct = kind === "practice" ? 0 : Math.round((i / list.length) * 100);
-      const w = esc(page.word);
-      let rows = "";
-      page.order.forEach((f, j) => {
-        rows += `<tr data-f="${esc(f)}"><td><button class="play" data-f="${esc(f)}">▶ B${j + 1}</button></td>
-          <td>${scaleHtml("dir" + j, "かなり逆", "かなり " + w, true)}</td>
-          <td>${scaleHtml("nat" + j, "かなり不自然に", "かなり自然に", true)}</td></tr>`;
-      });
-      if (page.check) {
-        rows += `<tr class="check"><td class="q" colspan="2">確認のための問いです。この問いでは「${Core.fmtVal(CFG.checkValue)}」を選んでください。</td>
-          <td>${scaleHtml("check", "", "", false)}</td></tr>`;
-      }
-      show(`
-        <div class="head"><div><b>${label}</b></div><div class="muted small">A を聴いてから、B1〜B6 を A と比べてください</div></div>
-        <div class="progress"><div style="width:${pct}%"></div></div>
-        <p>語:<span class="word">${w}</span></p>
-        <div class="ref"><button class="play" id="ref">▶ 元の音 A</button><span class="muted small">まず A を最後まで聴いてください(何度でも聴けます)</span></div>
-        <table class="rate">
-          <tr><th>音</th><th>問1 A と比べて、どれだけ <b>${w}</b> か</th><th>問2 A と比べて、音の自然さは</th></tr>
-          ${rows}
-        </table>
-        <div class="box small">${NAT_NOTE}</div>
-        <div class="nav"><button id="next" disabled>次へ</button><span id="hint" class="muted small"></span></div>`);
-
-      const next = document.getElementById("next"), hint = document.getElementById("hint");
-      const refresh = () => {
-        page.order.forEach((f, j) => {
-          const ok = Core.canRate(page, st, f);
-          app.querySelectorAll(`input[name=dir${j}], input[name=nat${j}]`).forEach((x) => { x.disabled = !ok; });
-          app.querySelectorAll(`.scale[data-name=dir${j}], .scale[data-name=nat${j}]`).forEach((x) => x.classList.toggle("disabled", !ok));
-        });
-        const m = Core.missing(page, st);
-        next.disabled = m.length > 0;
-        hint.textContent = m.length ? "残り:" + m.slice(0, 3).join("、") + (m.length > 3 ? " ほか" : "") : "";
-      };
+    function wirePage(page, st, refresh) {
       const playBtn = (btn, url, onFull) => {
         btn.onclick = () => {
           app.querySelectorAll("button.play.playing").forEach((x) => x.classList.remove("playing"));
@@ -410,35 +376,191 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
       const refBtn = document.getElementById("ref");
       playBtn(refBtn, page.ref, () => { st.refDone = true; });
       refBtn.addEventListener("click", () => { st.refPlays++; });
-      app.querySelectorAll("tr[data-f] button.play").forEach((b) => {
-        const f = b.dataset.f;
+      app.querySelectorAll("tr[data-j] button.play").forEach((b) => {
+        const f = page.order[Number(b.dataset.j)].file;
         playBtn(b, f, () => { st.bDone[f] = true; });
         b.addEventListener("click", () => { st.plays[f] = (st.plays[f] || 0) + 1; });
       });
-      page.order.forEach((f, j) => {
-        app.querySelectorAll(`input[name=dir${j}]`).forEach((x) => { x.onchange = () => { (st.ratings[f] = st.ratings[f] || {}).dir = Number(x.value); refresh(); }; });
-        app.querySelectorAll(`input[name=nat${j}]`).forEach((x) => { x.onchange = () => { (st.ratings[f] = st.ratings[f] || {}).nat = Number(x.value); refresh(); }; });
+    }
+
+    function nextAfter(kind, i) {
+      const list = schedule[kind];
+      if (i + 1 < list.length) return () => renderPage(kind, i + 1);
+      return { practiceMain: renderMainStart, main: renderMushraInstructions, practiceMushra: renderMushraStart,
+               mushra: renderSurvey }[kind];
+    }
+
+    function renderPage(kind, i) {
+      const page = schedule[kind][i];
+      return page.kind === "main" ? renderMainPage(kind, i, page) : renderMushraPage(kind, i, page);
+    }
+
+    function header(kind, i, page) {
+      const list = schedule[kind];
+      const part = page.kind === "main" ? "パート1" : "パート2";
+      const label = page.practice ? `${part} 練習` : `${part} ページ ${i + 1} / ${list.length}`;
+      const done = page.practice ? (page.kind === "main" ? 0 : schedule.main.length) : (page.kind === "main" ? i : schedule.main.length + i);
+      return `<div class="head"><div><b>${label}</b></div><div class="muted small">全体の進み具合</div></div>
+        <div class="progress"><div style="width:${Math.round((done / TOTAL()) * 100)}%"></div></div>`;
+    }
+
+    // ---------------------------------------------------------------- パート1(語による変化)
+    function scaleHtml(name, left, right, disabled) {
+      let h = `<div class="scale${disabled ? " disabled" : ""}" data-name="${name}">`;
+      for (let v = -3; v <= 3; v++) {
+        h += `<label><input type="radio" name="${name}" value="${v}"${disabled ? " disabled" : ""}>${Core.fmtVal(v)}</label>`;
+      }
+      return h + `</div><div class="ends"><span>${left}</span><span>変わらない</span><span>${right}</span></div>`;
+    }
+
+    function mainNotes() {
+      return `<div class="box">
+          <p>B の中には、<b>A とまったく同じ音</b>が含まれていることがあります。A との違いが聞こえないときは <b>0</b> を選んでください。</p>
+          <p>形容詞は、<b>音の大きさではなく音色</b>についてお答えください。</p></div>`;
+    }
+
+    function renderMainInstructions() {
+      show(`
+        <h1>パート1:音色の変化</h1>
+        <p>各ページでは、まず基準の音 <b>A</b> を聴いてください。続いて <b>B1〜B7</b> の7つの音を聴き、それぞれ A と比べて答えてください。
+        B ごとに英単語が1つ示されます(同じ英単語が2回出ることもあります)。</p>
+        <ul><li>「A と比べて、B はどれだけ <b>〇〇</b> か」:−3(かなり逆)〜 0(変わらない)〜 +3(かなり 〇〇)</li></ul>
+        ${mainNotes()}
+        <p>どの音も、最後まで再生すると答えられるようになります。音は何度でも聴き直せます。意味の分からない英単語は、辞書などで調べてかまいません。</p>
+        <p>まず<b>練習を1ページ</b>行います(練習の回答は分析に使いません)。</p>
+        <div class="nav"><button id="next">練習をはじめる</button></div>`);
+      document.getElementById("next").onclick = () => renderPage("practiceMain", 0);
+    }
+
+    function renderMainStart() {
+      show(`
+        <h1>パート1 本番</h1>
+        <p>練習は以上です。ここから本番の${schedule.main.length}ページです。やり方は練習と同じです。</p>
+        ${mainNotes()}
+        <div class="nav"><button id="next">本番をはじめる</button></div>`);
+      document.getElementById("next").onclick = () => renderPage("main", 0);
+    }
+
+    function renderMainPage(kind, i, page) {
+      const st = { refDone: false, refPlays: 0, bDone: {}, plays: {}, ratings: {}, check: null };
+      const t0 = Date.now();
+      let rows = "";
+      page.order.forEach((x, j) => {
+        const w = esc(x.word);
+        rows += `<tr data-j="${j}"><td><button class="play" data-j="${j}">▶ B${j + 1}</button></td>
+          <td class="q">A と比べて、B${j + 1} はどれだけ <span class="word-s">${w}</span> か</td>
+          <td>${scaleHtml("dir" + j, "かなり逆", "かなり " + w, true)}</td></tr>`;
       });
-      app.querySelectorAll("input[name=check]").forEach((x) => { x.onchange = () => { st.check = Number(x.value); refresh(); }; });
+      if (page.check) {
+        rows += `<tr class="check"><td></td><td class="q">確認のための問いです。この問いでは「${Core.fmtVal(CFG.checkValue)}」を選んでください。</td>
+          <td>${scaleHtml("check", "", "", false)}</td></tr>`;
+      }
+      show(`
+        ${header(kind, i, page)}
+        <div class="ref"><button class="play" id="ref">▶ 元の音 A</button><span class="muted small">まず A を最後まで聴いてください(何度でも聴けます)</span></div>
+        <table class="rate">
+          <tr><th>音</th><th>問い</th><th>答え(−3〜+3)</th></tr>
+          ${rows}
+        </table>
+        <div class="nav"><button id="next" disabled>次へ</button><span id="hint" class="muted small"></span></div>`);
+      const next = document.getElementById("next"), hint = document.getElementById("hint");
+      const refresh = () => {
+        page.order.forEach((x, j) => {
+          const ok = Core.canRate(page, st, x.file);
+          app.querySelectorAll(`input[name=dir${j}]`).forEach((y) => { y.disabled = !ok; });
+          app.querySelectorAll(`.scale[data-name=dir${j}]`).forEach((y) => y.classList.toggle("disabled", !ok));
+        });
+        const m = Core.missing(page, st);
+        next.disabled = m.length > 0;
+        hint.textContent = m.length ? "残り:" + m.slice(0, 3).join("、") + (m.length > 3 ? " ほか" : "") : "";
+      };
+      wirePage(page, st, refresh);
+      page.order.forEach((x, j) => {
+        app.querySelectorAll(`input[name=dir${j}]`).forEach((y) => { y.onchange = () => { st.ratings[x.file] = { dir: Number(y.value) }; refresh(); }; });
+      });
+      app.querySelectorAll("input[name=check]").forEach((y) => { y.onchange = () => { st.check = Number(y.value); refresh(); }; });
       refresh();
       next.onclick = () => {
         if (!Core.pageComplete(page, st)) return;
         S.pages.push(Core.pageRecord(page, st, t0, Date.now()));
-        if (i + 1 < list.length) renderPage(kind, i + 1);
-        else if (kind === "practice") renderMainIntro();
-        else renderSurvey();
+        nextAfter(kind, i)();
       };
     }
 
-    function renderMainIntro() {
+    // ---------------------------------------------------------------- パート2(再現の近さ。MUSHRA の形)
+    function mushraNotes() {
+      return `<div class="box">
+          <p>比べる音の中には、<b>参照 R とまったく同じ音</b>が含まれています。参照 R と区別できない音には <b>100</b> を付けてください。</p>
+          <p>音の大きさではなく、<b>音色や質感がどれだけ近いか</b>で判断してください。比べる音どうしを聴き比べながら、点を付け直してかまいません。</p></div>`;
+    }
+
+    function renderMushraInstructions() {
       show(`
-        <h1>本番</h1>
-        <p>練習は以上です。ここから本番の${schedule.main.length}ページです。やり方は練習と同じです。</p>
-        ${scaleDesc("〇〇")}
-        <div class="box"><p>B の中には、A とまったく同じ音が含まれていることがあります。A との違いが聞こえないときは 0 を選んでください。</p>
-        <p>形容詞は、音の大きさではなく音色についてお答えください。</p></div>
+        <h1>パート2:元の録音との近さ</h1>
+        <p>パート1は以上です。ここからは、やり方が変わります。</p>
+        <p>各ページでは、まず<b>参照 R</b>(楽器の録音)を聴いてください。続いて<b>比べる音 1〜${schedule.mushra.length ? schedule.mushra[0].order.length : 8}</b> を聴き、
+        それぞれ<b>参照 R にどれだけ近いか</b>を、スライダーで 0(まったく違う)〜 100(参照と区別できない)の間で答えてください。</p>
+        ${mushraNotes()}
+        <p>どの音も、最後まで再生するとスライダーを動かせるようになります。音は何度でも、どの順でも聴けます。</p>
+        <p>まず<b>練習を1ページ</b>行います(練習の回答は分析に使いません)。</p>
+        <div class="nav"><button id="next">練習をはじめる</button></div>`);
+      document.getElementById("next").onclick = () => renderPage("practiceMushra", 0);
+    }
+
+    function renderMushraStart() {
+      show(`
+        <h1>パート2 本番</h1>
+        <p>練習は以上です。ここから本番の${schedule.mushra.length}ページです。やり方は練習と同じです。</p>
+        ${mushraNotes()}
         <div class="nav"><button id="next">本番をはじめる</button></div>`);
-      document.getElementById("next").onclick = () => renderPage("main", 0);
+      document.getElementById("next").onclick = () => renderPage("mushra", 0);
+    }
+
+    function renderMushraPage(kind, i, page) {
+      const st = { refDone: false, refPlays: 0, bDone: {}, plays: {}, ratings: {}, check: null };
+      const t0 = Date.now();
+      let rows = "";
+      page.order.forEach((x, j) => {
+        rows += `<tr data-j="${j}"><td><button class="play" data-j="${j}">▶ ${j + 1}</button></td>
+          <td class="slider"><input type="range" min="0" max="100" step="1" value="0" data-j="${j}" disabled>
+            <div class="ends"><span>0 まったく違う</span><span>50</span><span>100 区別できない</span></div></td>
+          <td class="val" id="val${j}">—</td></tr>`;
+      });
+      show(`
+        ${header(kind, i, page)}
+        <div class="ref"><button class="play" id="ref">▶ 参照 R</button><span class="muted small">まず参照 R を最後まで聴いてください(何度でも聴けます)</span></div>
+        <table class="rate mushra">
+          <tr><th>音</th><th>参照 R にどれだけ近いか</th><th>点</th></tr>
+          ${rows}
+        </table>
+        <div class="nav"><button id="next" disabled>次へ</button><span id="hint" class="muted small"></span></div>`);
+      const next = document.getElementById("next"), hint = document.getElementById("hint");
+      const refresh = () => {
+        page.order.forEach((x, j) => {
+          const ok = Core.canRate(page, st, x.file);
+          const y = app.querySelector(`input[type=range][data-j="${j}"]`);
+          y.disabled = !ok;
+          y.closest("td").classList.toggle("disabled", !ok);
+        });
+        const m = Core.missing(page, st);
+        next.disabled = m.length > 0;
+        hint.textContent = m.length ? "残り:" + m.slice(0, 3).join("、") + (m.length > 3 ? " ほか" : "") : "";
+      };
+      wirePage(page, st, refresh);
+      app.querySelectorAll("input[type=range]").forEach((y) => {
+        const x = page.order[Number(y.dataset.j)];
+        y.oninput = () => {
+          st.ratings[x.file] = { score: Number(y.value) };
+          document.getElementById("val" + y.dataset.j).textContent = y.value;
+          refresh();
+        };
+      });
+      refresh();
+      next.onclick = () => {
+        if (!Core.pageComplete(page, st)) return;
+        S.pages.push(Core.pageRecord(page, st, t0, Date.now()));
+        nextAfter(kind, i)();
+      };
     }
 
     // ---------------------------------------------------------------- 画面:アンケート

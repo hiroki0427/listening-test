@@ -33,6 +33,12 @@ table.rate td.q { text-align: left; }
 .ends span { width: 33%; }
 .ends span:first-child { text-align: left; } .ends span:last-child { text-align: right; }
 tr.check td { background: #fff8e6; }
+.word-s { font-size: 1.15rem; font-weight: 700; }
+table.mushra td.slider { width: 70%; }
+table.mushra td.slider input[type=range] { width: 100%; cursor: pointer; }
+table.mushra td.slider .ends { width: 100%; }
+table.mushra td.disabled { opacity: 0.35; }
+table.mushra td.val { width: 48px; font-variant-numeric: tabular-nums; font-weight: 600; }
 .hc-trial { display: flex; align-items: center; gap: 14px; margin: 10px 0; flex-wrap: wrap; }
 .hc-trial .opts button { min-width: 64px; margin-right: 6px; }
 .hc-trial .opts button.chosen { background: #fff; color: var(--accent); font-weight: 700; }
