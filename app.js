@@ -17,6 +17,7 @@
 //   - ページが裏に回ってブラウザが音の仕組み(AudioContext)を止めても、再生を押したときに再開する(別のページから戻ると音が出なかった)
 //   - 基準の音(A・R)の再生ボタンは画面の上に残す(style.css の .ref.sticky)。評価のページで説明をもう一度読める
 //   - 画面の文:「音A」「音B1」「参照音R」「音1」と書く。改行を入れる
+// 2026-12-16(研究室でもらった文面の指摘への対応。docs/decisions.md 3R-24):画面の文だけを直した(アンケートの4問に「答えたくない」を足した)
 
 const Core = (() => {
   function mulberry32(seed) {
@@ -331,8 +332,8 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
           <li><b>必ずヘッドホンを使用してください。</b><br>静かな場所で、パソコンからの参加をお願いします。</li>
           <li><b>Chrome・Edge・Safari などのブラウザで開いてください。</b><br>LINE などのアプリの中で開いた場合は、ブラウザで開き直してください。</li>
           <li>最初に音量を調整していただきます。<br>調整した後は、途中で音量を変えないでください。</li>
-          <li>実験は2つのパートに分かれています。<br>正解はありません。感じたままに答えてください。</li>
-          <li>意味の分からない英単語があれば、辞書などで調べてかまいません。<br>
+          <li>実験は2つのパートに分かれています。また最後にアンケートへのご協力をお願いします。<br>正解はありません。感じたままに答えてください。</li>
+          <li>実験では英単語(形容詞)が出てきます。意味の分からない英単語があれば、辞書などで調べてかまいません。<br>
             そのときは、このページを閉じたり移動したりせず、別のタブやアプリで調べてください。</li>
           <li>回答は研究の目的にだけ使います。<br>名前やメールアドレスなど、個人を特定できる情報は集めません。</li>
           <li>途中でやめたいときは、ページを閉じてください(その場合、回答は送られません)。</li>
@@ -373,7 +374,7 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
       show(`
         <h1>音量の調整</h1>
         <p>ヘッドホンを着けて、コンピュータの音量を最大の 25% くらいにしてから、下のボタンで音を再生してください。<br>
-        聴きやすい大きさになるように、コンピュータの音量を調整してください(何度でも再生できます)。</p>
+        音が大きすぎず、また小さすぎず、聴き取りやすくなるように、コンピュータで音量を調整してください(何度でも再生できます)。</p>
         <p><b>調整した後は、実験の終わりまで音量を変えないでください。</b></p>
         <div class="ref"><button class="play" id="cal">▶ 再生</button></div>
         <div class="nav"><button id="next" disabled>次へ</button></div>`);
@@ -394,8 +395,10 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
         const t = hcTrials[k];
         show(`
           <h1>ヘッドホンの確認(${k + 1} / ${hcTrials.length})</h1>
-          <p>3つの音が順に鳴ります。<b>3つのうち、いちばん小さい(静かな)音</b>はどれですか。</p>
-          <p class="muted small">各問の音は1回しか再生できません。集中して聴いてください。</p>
+          <p>ヘッドホンの確認のため3つの音を聴き比べてもらいます。<br>
+          聴き比べは全部で${hcTrials.length}回(3音×${hcTrials.length}回)行います。</p>
+          <p><b>(${k + 1}回目)</b> 「再生」を押すと3つの音が順に鳴ります。<b>3つのうち、いちばん小さい(静かな)音</b>はどれですか。</p>
+          <p class="muted small">各音は1回ずつしか流れません。集中して聴いてください。</p>
           <div class="hc-trial"><button class="play" id="hcplay">▶ 再生(1回だけ)</button>
             <span class="opts"><button class="secondary" data-a="1" disabled>1つ目</button><button class="secondary" data-a="2" disabled>2つ目</button><button class="secondary" data-a="3" disabled>3つ目</button></span></div>`);
         const pb = document.getElementById("hcplay");
@@ -495,12 +498,12 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
       return `
         <p>各ページでは、まず基準の<b>音A</b>を聴いてください。<br>
         続いて<b>音B1〜B7</b>の7つの音を聴き、それぞれ音Aと比べて答えてください。<br>
-        音Bごとに英単語が1つ示されます(同じ英単語が2回出ることもあります)。</p>
+        音B1〜B7のそれぞれについて、次のように音Aと比較評価する質問文が、英語の形容詞を使って示されます(音B1〜B7で同じ単語が出てくることもあります)。</p>
         <ul><li>「音Aと比べて、音Bはどれだけ <b>〇〇</b> か」<br>−3(かなり逆)〜 0(変わらない)〜 +3(かなり 〇〇)</li></ul>
         ${mainNotes()}
         <ul>
           <li>どの音も、最後まで再生すると答えられるようになります(ボタンに ✓ が付きます)。</li>
-          <li>音は何度でも聴き直せます。音Aの再生ボタンは、下に進んでも画面の上に出たままです。</li>
+          <li>音は何度でも聴き直せます。音Aの再生ボタンは、画面の一番上に配置されたままになっています。</li>
           <li>意味の分からない英単語は、辞書などで調べてかまいません(このページは閉じずに、別のタブやアプリで)。</li>
         </ul>`;
     }
@@ -594,14 +597,14 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
         ${mushraNotes()}
         <ul>
           <li>どの音も、最後まで再生するとスライダーを動かせるようになります(ボタンに ✓ が付きます)。</li>
-          <li>音は何度でも、どの順でも聴けます。参照音Rの再生ボタンは、下に進んでも画面の上に出たままです。</li>
+          <li>音は何度でも、どの順でも聴けます。参照音Rの再生ボタンは、画面の一番上に配置されたままになっています。</li>
         </ul>`;
     }
 
     function renderMushraInstructions() {
       show(`
         <h1>パート2:元の録音との近さ</h1>
-        <p>パート1は以上です。ここからは、やり方が変わります。</p>
+        <p>パート1は以上です。ここからは、別の実験を行います。</p>
         ${mushraHowTo()}
         <p>まず<b>練習を1ページ</b>行います(練習の回答は分析に使いません)。</p>
         <div class="nav"><button id="next">練習をはじめる</button></div>`);
@@ -673,14 +676,15 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
     function renderSurvey() {
       const fam = WORDS.map((w) => `<fieldset><legend>${w}</legend>${radios("know_" + w, ["よく分かった", "なんとなく分かった", "分からなかった"])}</fieldset>`).join("");
       show(`
-        <h1>最後のアンケート</h1>
+        <h1>事後アンケート</h1>
+        <p>実験は以上で終了です。ありがとうございました。最後に以下の各設問に答えてください。</p>
         <div class="survey">
-          <fieldset><legend>楽器の演奏や歌の経験は何年ですか(習っていた期間も含む。なければ 0)</legend><input type="number" id="music_years" min="0" max="80" step="1"></fieldset>
+          <fieldset><legend>楽器の演奏や歌の経験年数について教えてください(習っていた期間も含む。なければ 0)</legend><input type="number" id="music_years" min="0" max="80" step="1"></fieldset>
           <fieldset><legend>主な楽器(任意)</legend><input type="text" id="instrument"></fieldset>
-          <fieldset><legend>シンセサイザー(ソフトウェアを含む)で音を作った経験はありますか</legend>${radios("synth", ["ある", "ない"])}</fieldset>
-          <fieldset><legend>絶対音感がありますか</legend>${radios("absolute_pitch", ["ある", "ない", "わからない"])}</fieldset>
-          <fieldset><legend>音や音程に、色や温度などを感じることがありますか(共感覚)</legend>${radios("synesthesia", ["ある", "ない", "わからない"])}</fieldset>
-          <fieldset><legend>聴覚に問題がありますか</legend>${radios("hearing", ["ある", "ない", "わからない"])}</fieldset>
+          <fieldset><legend>シンセサイザー(ソフトウェアを含む)で音を作った経験はありますか</legend>${radios("synth", ["ある", "ない", "答えたくない"])}</fieldset>
+          <fieldset><legend>絶対音感がありますか</legend>${radios("absolute_pitch", ["ある", "ない", "わからない", "答えたくない"])}</fieldset>
+          <fieldset><legend>音や音程に、色や温度などを感じることがありますか(共感覚)</legend>${radios("synesthesia", ["ある", "ない", "わからない", "答えたくない"])}</fieldset>
+          <fieldset><legend>聴覚に問題がありますか</legend>${radios("hearing", ["ある", "ない", "わからない", "答えたくない"])}</fieldset>
           <fieldset><legend>使ったヘッドホン(機種がわかれば。任意)</legend><input type="text" id="headphone_model"></fieldset>
           <h2>次の英単語の意味は、音の説明として分かりましたか</h2>
           ${fam}

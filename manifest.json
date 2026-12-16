@@ -1,3608 +1,3608 @@
 {
- "version": "b48684ce58",
+ "version": "8bb3ce5e8b",
  "design": "2026-12-11",
- "created_at": "2026-12-14 09:27",
+ "created_at": "2026-12-16 06:42",
  "slots": {
   "1": {
    "main": [
-    "m0472443a",
-    "m1c027b82",
-    "ma99d8b63",
-    "m4f6a42b8",
-    "m5a44d2df",
-    "mde4783a2"
+    "m0c25bb14",
+    "m74ef41e7",
+    "mf09160a4",
+    "m466e6812",
+    "meccaad32",
+    "m3a66a945"
    ],
    "mushra": [
-    "u8259b76a",
-    "u242e5d0b",
-    "ud8c44ec3"
+    "ub1d7340f",
+    "u5c7ca78a",
+    "u6c7b536f"
    ]
   },
   "2": {
    "main": [
-    "m08ccc3c2",
-    "mdff9a7e3",
-    "m71ec5dbc",
-    "ma1eca720",
-    "md2cdd2dc",
-    "m300912a4"
+    "m55edf0c7",
+    "meede9ee5",
+    "ma8a7481d",
+    "m5bbd23b7",
+    "m46c201f6",
+    "m4e7531c9"
    ],
    "mushra": [
-    "uef9c0e24",
-    "u242e5d0b",
-    "u18aa4d3b"
+    "u0f201998",
+    "u5c7ca78a",
+    "u0ad08461"
    ]
   },
   "3": {
    "main": [
-    "md626bed4",
-    "m9e36f313",
-    "mac266818",
-    "m991d4027",
-    "m355e01d8",
-    "m84b14463"
+    "m8868879d",
+    "m3144d97a",
+    "ma678c96e",
+    "m1b2532ee",
+    "m6b1e74ef",
+    "mb384806e"
    ],
    "mushra": [
-    "ua338d06e",
-    "u18aa4d3b",
-    "uf252c907"
+    "u1eea0c52",
+    "u0ad08461",
+    "uaccd76bd"
    ]
   },
   "4": {
    "main": [
-    "m0ea915fc",
-    "mf5c63433",
-    "m74629691",
-    "md841fbbd",
-    "mcf819bca",
-    "m04d0ac49"
+    "maa0f8908",
+    "m5676999d",
+    "m1d4526b3",
+    "me993ec21",
+    "m6859a47e",
+    "m68fbe716"
    ],
    "mushra": [
-    "u38058f6a",
-    "ud0297b4a",
-    "u5dead612"
+    "ub4e42456",
+    "ufcc52a24",
+    "udb362ea2"
    ]
   },
   "5": {
    "main": [
-    "m5b20144e",
-    "m6e65fc22",
-    "m98eee28e",
-    "m7af8c1fd",
-    "m304556c8",
-    "m345e3886"
+    "m8524de5a",
+    "m126cbf7f",
+    "m83fd3825",
+    "m90908335",
+    "m800a97d0",
+    "m303f1c58"
    ],
    "mushra": [
-    "u411c03a5",
-    "ubc1c202d",
-    "u7eac3d62"
+    "ubb73f7cb",
+    "ue884857e",
+    "u591fabf0"
    ]
   },
   "6": {
    "main": [
-    "m57b3b20b",
-    "m15a09e6a",
-    "m5f98117b",
-    "mc4e46cc8",
-    "med92f175",
-    "m0a762380"
+    "m6820c9f7",
+    "mdeae05e4",
+    "m81b6959c",
+    "m985132e1",
+    "mb8568518",
+    "me7400ddd"
    ],
    "mushra": [
-    "u2fb75962",
-    "uc693f858",
-    "u7fabffa0"
+    "u7c7e2d78",
+    "uff54ae1e",
+    "ub47891f4"
    ]
   },
   "7": {
    "main": [
-    "mf513dc7d",
-    "m3fbcbf3d",
-    "m90e7d744",
-    "m41de4922",
-    "m28fd03a5",
-    "m567d90ef"
+    "m7cf90404",
+    "md3f339dd",
+    "mdc534906",
+    "m107d67aa",
+    "m5553f098",
+    "m9dcc275b"
    ],
    "mushra": [
-    "u943f17d9",
-    "u5d4bedaf",
-    "ufd0b25f8"
+    "u5182997a",
+    "u3133dc68",
+    "u2c786150"
    ]
   },
   "8": {
    "main": [
-    "m50d0e12b",
-    "m8d8271e4",
-    "me743dd49",
-    "m1ae58db9",
-    "m30ae8296",
-    "mb0541ee6"
+    "m3998fdb2",
+    "md50bb591",
+    "m0d3aad82",
+    "mf3eca224",
+    "m6d74b838",
+    "m2f64f1bd"
    ],
    "mushra": [
-    "uc6bc0296",
-    "u2fb75962",
-    "u6e3970cf"
+    "ue505c65b",
+    "u7c7e2d78",
+    "uaaaaa6db"
    ]
   },
   "9": {
    "main": [
-    "m60c5420a",
-    "m9a26fdd5",
-    "m3b2cf1dd",
-    "m2575629b",
-    "m2f34d493",
-    "m5f341aba"
+    "mb95dd223",
+    "m6fd6afda",
+    "m836ba32d",
+    "m24863e1e",
+    "maf8303f2",
+    "mc13155e7"
    ],
    "mushra": [
-    "u48445e95",
-    "uc723e897",
-    "u6e3970cf"
+    "u632364f6",
+    "u7b0de86d",
+    "uaaaaa6db"
    ]
   },
   "10": {
    "main": [
-    "m6578c756",
-    "mc68ced5e",
-    "m693aa9db",
-    "md1fe21d1",
-    "m15a6736a",
-    "m2d576741"
+    "m25a21fc2",
+    "me9e450b0",
+    "md01c5946",
+    "m1b46521b",
+    "mf52c79db",
+    "m6d0e8218"
    ],
    "mushra": [
-    "u943f17d9",
-    "ud8c44ec3",
-    "ufd0b25f8"
+    "u5182997a",
+    "u6c7b536f",
+    "u2c786150"
    ]
   },
   "11": {
    "main": [
-    "md0875636",
-    "mb2d4609a",
-    "ma5555b32",
-    "mf45d749f",
-    "m62ce3bc2",
-    "m7b750eed"
+    "m102455e4",
+    "m9f20604c",
+    "m7c455f77",
+    "mcb7d975d",
+    "m2e9dd967",
+    "m75aeceb8"
    ],
    "mushra": [
-    "uc6bc0296",
-    "u48445e95",
-    "u5d4bedaf"
+    "ue505c65b",
+    "u632364f6",
+    "u3133dc68"
    ]
   },
   "12": {
    "main": [
-    "m8d57c291",
-    "m2983a80f",
-    "m84f61931",
-    "mdf13e7c4",
-    "mb3ac5936",
-    "m8e115ebf"
+    "ma68a67f2",
+    "ma33c5a34",
+    "m40db462b",
+    "mb3154c59",
+    "m502b9fbc",
+    "m32a0c4f3"
    ],
    "mushra": [
-    "u16138be7",
-    "uf30fbc1d",
-    "u7fabffa0"
+    "u39b35f04",
+    "u50a75e58",
+    "ub47891f4"
    ]
   },
   "13": {
    "main": [
-    "m14c84365",
-    "m78ea36fa",
-    "mca5d1ed2",
-    "m782e20f8",
-    "me85ab54c",
-    "m2f400a6e"
+    "m2c326414",
+    "m7b96e6c2",
+    "m268dbc57",
+    "m588bec49",
+    "mcff84481",
+    "m1c3da39e"
    ],
    "mushra": [
-    "uef9c0e24",
-    "ud0297b4a",
-    "u5dead612"
+    "u0f201998",
+    "ufcc52a24",
+    "udb362ea2"
    ]
   },
   "14": {
    "main": [
-    "mf0393b9b",
-    "mfe1c829a",
-    "m68e6815b",
-    "mb2f460c9",
-    "mbbe9f547",
-    "m999a640f"
+    "mdf01ead1",
+    "ma5212b99",
+    "m2ba7eb11",
+    "ma0210929",
+    "m5a77dfd9",
+    "mfd148690"
    ],
    "mushra": [
-    "u35028b97",
-    "u16138be7",
-    "u05929b93"
+    "ubd86df9b",
+    "u39b35f04",
+    "u31df3824"
    ]
   },
   "15": {
    "main": [
-    "mc66347e1",
-    "m800ab7f3",
-    "m9f8d6035",
-    "m4c182b2c",
-    "m222a4b7c",
-    "me2aa3461"
+    "m21ec589c",
+    "m17370f1c",
+    "mcdffd517",
+    "ma0a231d4",
+    "mf556db44",
+    "m057ed3c8"
    ],
    "mushra": [
-    "u35028b97",
-    "uf30fbc1d",
-    "uf252c907"
+    "ubd86df9b",
+    "u50a75e58",
+    "uaccd76bd"
    ]
   }
  },
  "main_pages": {
-  "m6578c756": {
-   "ref": "stimuli/677a47f2a843.wav",
+  "m25a21fc2": {
+   "ref": "stimuli/5cb2445acea8.wav",
    "stimuli": [
     {
-     "file": "stimuli/bf82659c453e.wav",
-     "word": "rough"
+     "file": "stimuli/73cc54196413.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/b7b02628c5d7.wav",
-     "word": "harsh"
+     "file": "stimuli/51d2c909db49.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/17366e0522f9.wav",
-     "word": "brilliant"
+     "file": "stimuli/9fb18761cf70.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/25ce132b3b92.wav",
-     "word": "round"
+     "file": "stimuli/04a971ca49d9.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/406872a10c2a.wav",
-     "word": "bright"
+     "file": "stimuli/6f366ec3259f.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/5fa7ab71678a.wav",
-     "word": "soft"
+     "file": "stimuli/192f02e78a44.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/0386b7e2424f.wav",
+     "file": "stimuli/c198fba6d1e6.wav",
      "word": "bright"
     }
    ]
   },
-  "md0875636": {
-   "ref": "stimuli/430d6f38be84.wav",
+  "m102455e4": {
+   "ref": "stimuli/2db19be4758f.wav",
    "stimuli": [
     {
-     "file": "stimuli/d3fc1bc67212.wav",
+     "file": "stimuli/017aed42e5b2.wav",
+     "word": "round"
+    },
+    {
+     "file": "stimuli/8543dda3dc8e.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/ee260c28ced4.wav",
+     "file": "stimuli/7301bfbfe954.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/b7516051c20b.wav",
-     "word": "round"
+     "file": "stimuli/fb70b8418a33.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/d2629565ddbf.wav",
+     "file": "stimuli/0511a1aab2e4.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/e861cb78504f.wav",
+     "file": "stimuli/d447dd5ae780.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/243c9e557104.wav",
+     "file": "stimuli/fe930650e8e4.wav",
      "word": "rough"
-    },
-    {
-     "file": "stimuli/cc20d68ce2d8.wav",
-     "word": "harsh"
     }
    ]
   },
-  "m1c027b82": {
-   "ref": "stimuli/e94035f33a6f.wav",
+  "m74ef41e7": {
+   "ref": "stimuli/3c846c137fa8.wav",
    "stimuli": [
     {
-     "file": "stimuli/7bd25f8d2c55.wav",
+     "file": "stimuli/ffc47dd864b4.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/bad447b6ac18.wav",
-     "word": "soft"
+     "file": "stimuli/1aac18fde294.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/6635e1a40a0c.wav",
-     "word": "harsh"
+     "file": "stimuli/a21102d3eb19.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/4e717f7cfd50.wav",
+     "file": "stimuli/7b4ef1236fb3.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/86e813f84647.wav",
-     "word": "rough"
+     "file": "stimuli/75f388d14367.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/2b2236c720fd.wav",
+     "file": "stimuli/b215297ab87f.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/1ed09f1503f1.wav",
-     "word": "bright"
+     "file": "stimuli/aea76cae15a0.wav",
+     "word": "harsh"
     }
    ]
   },
-  "mc4e46cc8": {
-   "ref": "stimuli/2a52b0d542ce.wav",
+  "m985132e1": {
+   "ref": "stimuli/fc40ea93ae8b.wav",
    "stimuli": [
     {
-     "file": "stimuli/55bb5a55e317.wav",
-     "word": "brilliant"
+     "file": "stimuli/2816c96a87bb.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/52c14e692a49.wav",
-     "word": "harsh"
+     "file": "stimuli/7d4909f75b54.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/db4214e0b8bb.wav",
-     "word": "bright"
+     "file": "stimuli/a14973ef81cd.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/6f38d46d355d.wav",
-     "word": "brilliant"
+     "file": "stimuli/2c9d6950a922.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/851c05e9cac5.wav",
+     "file": "stimuli/8047621ed3c3.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/aff38071075c.wav",
-     "word": "rough"
+     "file": "stimuli/994504ab7b5c.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/ba1fb5413055.wav",
-     "word": "round"
+     "file": "stimuli/f3a261b47af7.wav",
+     "word": "bright"
     }
    ]
   },
-  "m3b2cf1dd": {
-   "ref": "stimuli/1be7f6be6c8a.wav",
+  "m836ba32d": {
+   "ref": "stimuli/af87068cc5a2.wav",
    "stimuli": [
     {
-     "file": "stimuli/7e11f82a887c.wav",
-     "word": "harsh"
-    },
-    {
-     "file": "stimuli/981bc3546354.wav",
-     "word": "round"
+     "file": "stimuli/61f64a0e44d8.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/de3d1c5efcbe.wav",
+     "file": "stimuli/2ce6026293ac.wav",
      "word": "rough"
-    },
-    {
-     "file": "stimuli/45faf669b302.wav",
-     "word": "soft"
     },
     {
-     "file": "stimuli/dd44110dd7d5.wav",
+     "file": "stimuli/6f1bff421206.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/edce6bf650a9.wav",
+     "file": "stimuli/1f0ba2e7cf2c.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/d87beaf51092.wav",
+     "file": "stimuli/0c848de5392a.wav",
+     "word": "harsh"
+    },
+    {
+     "file": "stimuli/4c7f74650931.wav",
      "word": "brilliant"
+    },
+    {
+     "file": "stimuli/5f88f8b1f009.wav",
+     "word": "round"
     }
    ]
   },
-  "ma1eca720": {
-   "ref": "stimuli/e4b4c1cb83c3.wav",
+  "m5bbd23b7": {
+   "ref": "stimuli/15137cdba13d.wav",
    "stimuli": [
     {
-     "file": "stimuli/3177f3174ce6.wav",
-     "word": "soft"
+     "file": "stimuli/0d4d9032c060.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/abc9de85c0a3.wav",
-     "word": "soft"
+     "file": "stimuli/4fdd0a830bc7.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/44ef878b255b.wav",
-     "word": "brilliant"
+     "file": "stimuli/a4775c5aa836.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/0ad182997d28.wav",
+     "file": "stimuli/28669989e729.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/47d124b3b64b.wav",
+     "file": "stimuli/7043315b01f4.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/2c471e33666b.wav",
-     "word": "round"
+     "file": "stimuli/323addce76a4.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/120569da905f.wav",
+     "file": "stimuli/7e86bea285ab.wav",
      "word": "rough"
     }
    ]
   },
-  "m28fd03a5": {
-   "ref": "stimuli/b6dee886dba3.wav",
+  "m5553f098": {
+   "ref": "stimuli/919cc039cac5.wav",
    "stimuli": [
     {
-     "file": "stimuli/c9abf956464d.wav",
-     "word": "round"
+     "file": "stimuli/b47e3e7cd862.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/4dfcaaf95407.wav",
-     "word": "bright"
+     "file": "stimuli/34ab85c06747.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/2d6fea0168f1.wav",
-     "word": "rough"
+     "file": "stimuli/4572fd33d371.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/a9004f6ac572.wav",
-     "word": "soft"
+     "file": "stimuli/c71372a92bc1.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/d2bb38e2325b.wav",
+     "file": "stimuli/ebb3edd7dee9.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/86aa80ab6d21.wav",
+     "file": "stimuli/c5a9267de58c.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/87b31865ae1b.wav",
-     "word": "brilliant"
+     "file": "stimuli/d5a2efa3a363.wav",
+     "word": "round"
     }
    ]
   },
-  "mb0541ee6": {
-   "ref": "stimuli/3e9d6e1e06fc.wav",
+  "m2f64f1bd": {
+   "ref": "stimuli/7542ff9ec8de.wav",
    "stimuli": [
     {
-     "file": "stimuli/b117f8c46b6f.wav",
+     "file": "stimuli/6d8329880f13.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/566ec909ddc0.wav",
-     "word": "rough"
+     "file": "stimuli/6420c43adea0.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/142902e85fc2.wav",
-     "word": "brilliant"
+     "file": "stimuli/bd7a2c021e20.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/e80f1aa69aa9.wav",
-     "word": "round"
+     "file": "stimuli/93dd69a4a223.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/f8b62330fb1c.wav",
-     "word": "soft"
+     "file": "stimuli/0a3f765db766.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/660911fd64b6.wav",
+     "file": "stimuli/380a2d3d85a4.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/465e585aac2a.wav",
-     "word": "harsh"
+     "file": "stimuli/a9622cab8c2c.wav",
+     "word": "brilliant"
     }
    ]
   },
-  "m04d0ac49": {
-   "ref": "stimuli/83de57835bc3.wav",
+  "m68fbe716": {
+   "ref": "stimuli/22da4aba0e47.wav",
    "stimuli": [
     {
-     "file": "stimuli/c71e76ca5146.wav",
-     "word": "bright"
+     "file": "stimuli/ebfdd89fa6e3.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/611fe8e34dc5.wav",
+     "file": "stimuli/822eb57f0a31.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/bcbf6fab6860.wav",
+     "file": "stimuli/1be33f5739c4.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/845068820cec.wav",
-     "word": "round"
+     "file": "stimuli/3386906a7bae.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/4e6ac93c1dfe.wav",
-     "word": "brilliant"
+     "file": "stimuli/f0ade8126ab9.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/dd74b037e3be.wav",
-     "word": "harsh"
+     "file": "stimuli/62e715c47d88.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/e4e6758d61ee.wav",
+     "file": "stimuli/eea284fd7814.wav",
      "word": "rough"
     }
    ]
   },
-  "mf0393b9b": {
-   "ref": "stimuli/4a587108d437.wav",
+  "mdf01ead1": {
+   "ref": "stimuli/c67b91169cda.wav",
    "stimuli": [
     {
-     "file": "stimuli/939102375ce2.wav",
-     "word": "brilliant"
+     "file": "stimuli/be8b103cde79.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/5ac1d231e7fa.wav",
-     "word": "round"
+     "file": "stimuli/a399cf0a83f0.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/5d9970cc4e95.wav",
-     "word": "rough"
+     "file": "stimuli/95177c12c971.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/9b5230f86c81.wav",
-     "word": "bright"
+     "file": "stimuli/741990b78e18.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/360bdb35d275.wav",
-     "word": "soft"
+     "file": "stimuli/8b49f81b7ec3.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/64bdf5f4a4a1.wav",
-     "word": "harsh"
+     "file": "stimuli/ffc0f42b572c.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/618dd08f6b3f.wav",
-     "word": "brilliant"
+     "file": "stimuli/5b89bb8488f1.wav",
+     "word": "round"
     }
    ]
   },
-  "m9e36f313": {
-   "ref": "stimuli/ca622194bfa6.wav",
+  "m3144d97a": {
+   "ref": "stimuli/52e25a737381.wav",
    "stimuli": [
     {
-     "file": "stimuli/f47313b08333.wav",
-     "word": "bright"
+     "file": "stimuli/68ce0e613485.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/d99826fb641c.wav",
+     "file": "stimuli/259a3deb69d3.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/f10a96a5f364.wav",
-     "word": "rough"
+     "file": "stimuli/8e2385391c80.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/63bbcd2c08c9.wav",
-     "word": "harsh"
+     "file": "stimuli/a87f6311166b.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/585de25a6799.wav",
-     "word": "brilliant"
+     "file": "stimuli/2343deefc234.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/918c4f010cbb.wav",
+     "file": "stimuli/a6df135cf5ad.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/66421129ac06.wav",
+     "file": "stimuli/1d441143334c.wav",
      "word": "rough"
     }
    ]
   },
-  "m6e65fc22": {
-   "ref": "stimuli/81e39fbf304a.wav",
+  "m126cbf7f": {
+   "ref": "stimuli/210acd897988.wav",
    "stimuli": [
     {
-     "file": "stimuli/33a4a10899e2.wav",
-     "word": "harsh"
-    },
-    {
-     "file": "stimuli/a514d7b1bdaf.wav",
-     "word": "soft"
+     "file": "stimuli/ace8e72684d6.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/1900af2013c3.wav",
-     "word": "rough"
+     "file": "stimuli/409a37c79629.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/935a5ba8d59e.wav",
+     "file": "stimuli/eeb5659b8d3e.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/f508044fa672.wav",
-     "word": "brilliant"
+     "file": "stimuli/ef87b5b432ae.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/b18aac63f3a2.wav",
+     "file": "stimuli/c9ef7ee2dc33.wav",
      "word": "round"
+    },
+    {
+     "file": "stimuli/57d6037a54a9.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/e8414393aff1.wav",
+     "file": "stimuli/143ef2de491b.wav",
      "word": "soft"
     }
    ]
   },
-  "mca5d1ed2": {
-   "ref": "stimuli/a6eb0fffc42e.wav",
+  "m268dbc57": {
+   "ref": "stimuli/2c59f1a1573b.wav",
    "stimuli": [
     {
-     "file": "stimuli/a182b90564b2.wav",
-     "word": "brilliant"
+     "file": "stimuli/fbb7e072a546.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/efbae9dcca10.wav",
+     "file": "stimuli/e43756d9d7e1.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/180d4dd9d76c.wav",
-     "word": "harsh"
+     "file": "stimuli/91e1ecc7bd51.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/71e7ecbd4574.wav",
-     "word": "round"
+     "file": "stimuli/e93c5e961647.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/f6802f6c3a00.wav",
+     "file": "stimuli/29badbf2e5a6.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/8c30cf887022.wav",
-     "word": "soft"
+     "file": "stimuli/0f87eda73cc4.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/2d03542acbcb.wav",
-     "word": "rough"
+     "file": "stimuli/464eca7a93cd.wav",
+     "word": "brilliant"
     }
    ]
   },
-  "m9f8d6035": {
-   "ref": "stimuli/3cc832c81b67.wav",
+  "mcdffd517": {
+   "ref": "stimuli/ebe081cb46fd.wav",
    "stimuli": [
     {
-     "file": "stimuli/ca53ad0d627a.wav",
-     "word": "soft"
+     "file": "stimuli/73f2080d2537.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/169aeaac319d.wav",
+     "file": "stimuli/834f1cb260ec.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/89b9e7556853.wav",
-     "word": "harsh"
+     "file": "stimuli/621cf188fd05.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/c20cc5fefbfe.wav",
+     "file": "stimuli/1c59173e73da.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/1955931cc35b.wav",
-     "word": "rough"
+     "file": "stimuli/4035b2da855f.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/3fb07f195c00.wav",
+     "file": "stimuli/58c8b84a0bdc.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/61506e8b2850.wav",
-     "word": "brilliant"
+     "file": "stimuli/9c9e6d9878b3.wav",
+     "word": "rough"
     }
    ]
   },
-  "mdf13e7c4": {
-   "ref": "stimuli/df95169ef392.wav",
+  "mb3154c59": {
+   "ref": "stimuli/79bdd7cdcf30.wav",
    "stimuli": [
     {
-     "file": "stimuli/d92074ffaccb.wav",
+     "file": "stimuli/f41e37efd030.wav",
      "word": "round"
-    },
-    {
-     "file": "stimuli/fbd0b86b2595.wav",
-     "word": "harsh"
     },
     {
-     "file": "stimuli/9d411be1f525.wav",
+     "file": "stimuli/780ca3b4eef3.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/ed2b7b648ff6.wav",
-     "word": "brilliant"
+     "file": "stimuli/b6c22c512212.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/0a3e1c4fce82.wav",
+     "file": "stimuli/e26d3f634dc8.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/f27cc700701f.wav",
+     "file": "stimuli/8f1c58f364db.wav",
      "word": "rough"
+    },
+    {
+     "file": "stimuli/9027c57bba10.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/3cee8a7489f8.wav",
+     "file": "stimuli/4bd5c9b5186a.wav",
      "word": "round"
     }
    ]
   },
-  "med92f175": {
-   "ref": "stimuli/776a695d2b62.wav",
+  "mb8568518": {
+   "ref": "stimuli/4579e3a0c323.wav",
    "stimuli": [
     {
-     "file": "stimuli/c25604adaa6b.wav",
-     "word": "round"
+     "file": "stimuli/6d7c32551302.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/74191ca9bbad.wav",
-     "word": "bright"
+     "file": "stimuli/5d3c1678c8d2.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/87fbf059939b.wav",
-     "word": "harsh"
+     "file": "stimuli/4ef0957e44ea.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/9fc849dd395b.wav",
-     "word": "rough"
+     "file": "stimuli/dce5ffee3d54.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/6348bcf00826.wav",
-     "word": "soft"
+     "file": "stimuli/2a5260d0a4d5.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/df14334577dd.wav",
-     "word": "brilliant"
+     "file": "stimuli/93d2f40d574a.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/4d2ce276c5ac.wav",
-     "word": "brilliant"
+     "file": "stimuli/66a180cf8e23.wav",
+     "word": "rough"
     }
    ]
   },
-  "m62ce3bc2": {
-   "ref": "stimuli/04fe6dc9dfa0.wav",
+  "m2e9dd967": {
+   "ref": "stimuli/f7d0a96f8ab4.wav",
    "stimuli": [
     {
-     "file": "stimuli/ca45b74d7189.wav",
-     "word": "brilliant"
-    },
-    {
-     "file": "stimuli/286e06bda91f.wav",
+     "file": "stimuli/a30266ee8e48.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/c446afd5aeb6.wav",
-     "word": "round"
+     "file": "stimuli/0279df37fc7c.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/a4b9c30034ad.wav",
-     "word": "harsh"
+     "file": "stimuli/dc0b1783d27f.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/96786f4cf945.wav",
+     "file": "stimuli/410920be94d6.wav",
      "word": "bright"
+    },
+    {
+     "file": "stimuli/2aa34773e751.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/b8f3de24bd6c.wav",
+     "file": "stimuli/bf50fc68fb34.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/8af601ff903c.wav",
+     "file": "stimuli/236bd6c23afc.wav",
      "word": "soft"
     }
    ]
   },
-  "mde4783a2": {
-   "ref": "stimuli/7dc90e9fb32a.wav",
+  "m3a66a945": {
+   "ref": "stimuli/74d7004613ba.wav",
    "stimuli": [
     {
-     "file": "stimuli/bcc34f7f2e18.wav",
+     "file": "stimuli/5d7db3679d3d.wav",
      "word": "brilliant"
-    },
-    {
-     "file": "stimuli/68f2471b6af0.wav",
-     "word": "bright"
     },
     {
-     "file": "stimuli/590fdc922784.wav",
-     "word": "round"
+     "file": "stimuli/f9b26f0da6a6.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/130ec6ea3d2a.wav",
+     "file": "stimuli/f52f87e2d22f.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/616285dc1185.wav",
-     "word": "rough"
+     "file": "stimuli/94eebd8a8a8b.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/3c9d912f53c2.wav",
+     "file": "stimuli/ed46ae69d651.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/d63248224831.wav",
-     "word": "soft"
+     "file": "stimuli/26b7fa9bdd3c.wav",
+     "word": "round"
+    },
+    {
+     "file": "stimuli/b90d51773500.wav",
+     "word": "rough"
     }
    ]
   },
-  "m5b20144e": {
-   "ref": "stimuli/68ec89939c9f.wav",
+  "m8524de5a": {
+   "ref": "stimuli/dd5bec9852fd.wav",
    "stimuli": [
     {
-     "file": "stimuli/9b5f6e2e4bc9.wav",
-     "word": "bright"
+     "file": "stimuli/44b0fee9ae8a.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/047106ffd341.wav",
-     "word": "round"
+     "file": "stimuli/ba5da7bd6a5b.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/42b2d24aa559.wav",
-     "word": "harsh"
+     "file": "stimuli/445542f58dca.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/21f054275250.wav",
+     "file": "stimuli/2ad5085625f4.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/8a3e51f48ca6.wav",
+     "file": "stimuli/adafd52c01d7.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/96ef324a0862.wav",
-     "word": "rough"
+     "file": "stimuli/1ed900af8423.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/59714760bd5d.wav",
-     "word": "brilliant"
+     "file": "stimuli/da48a92fe4d8.wav",
+     "word": "rough"
     }
    ]
   },
-  "m14c84365": {
-   "ref": "stimuli/a726bf28a38f.wav",
+  "m2c326414": {
+   "ref": "stimuli/4eb03eb6a7e0.wav",
    "stimuli": [
     {
-     "file": "stimuli/c2f05a736032.wav",
+     "file": "stimuli/90a70202e5d1.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/c0b7aa388931.wav",
-     "word": "harsh"
+     "file": "stimuli/0036e7e76bcf.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/249425d02268.wav",
+     "file": "stimuli/2bd7a45b255b.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/90c298657e8f.wav",
+     "file": "stimuli/64e9f776b720.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/636f1bb1c102.wav",
+     "file": "stimuli/b5003f99faea.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/1d6965dce0fc.wav",
-     "word": "bright"
+     "file": "stimuli/c6b79a5ea42e.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/101a0685de3b.wav",
+     "file": "stimuli/49e7854b2913.wav",
      "word": "brilliant"
     }
    ]
   },
-  "mdff9a7e3": {
-   "ref": "stimuli/2add564fce12.wav",
+  "meede9ee5": {
+   "ref": "stimuli/d9ce254d1c73.wav",
    "stimuli": [
     {
-     "file": "stimuli/540babd30f56.wav",
+     "file": "stimuli/61d864673af8.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/690948c22be7.wav",
-     "word": "round"
+     "file": "stimuli/2d1cae102cab.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/205206837496.wav",
-     "word": "bright"
+     "file": "stimuli/de5da9ed3643.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/54e0fc06ecf0.wav",
-     "word": "rough"
+     "file": "stimuli/c4b2f8a2dc08.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/f05a991e9386.wav",
+     "file": "stimuli/65861f0b0c79.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/c4cc83377021.wav",
-     "word": "round"
+     "file": "stimuli/bfab3cd5c4d1.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/d69375556f46.wav",
+     "file": "stimuli/a52dffe58b02.wav",
      "word": "soft"
     }
    ]
   },
-  "md841fbbd": {
-   "ref": "stimuli/d13d11bf86ac.wav",
+  "me993ec21": {
+   "ref": "stimuli/613df767d438.wav",
    "stimuli": [
     {
-     "file": "stimuli/3bd179ce8a71.wav",
+     "file": "stimuli/c25d06505f5e.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/a08978fb5965.wav",
-     "word": "brilliant"
+     "file": "stimuli/e13ab4802a4f.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/a8e049bae116.wav",
+     "file": "stimuli/6b1158025df5.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/00f10def6680.wav",
-     "word": "bright"
+     "file": "stimuli/410dc4628aae.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/1e18fd085863.wav",
-     "word": "round"
+     "file": "stimuli/be6a9b98fb4f.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/7bacf2530a1e.wav",
-     "word": "rough"
+     "file": "stimuli/0ddb06d8ca6e.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/d87173907267.wav",
-     "word": "harsh"
+     "file": "stimuli/3db381ed82e9.wav",
+     "word": "rough"
     }
    ]
   },
-  "m991d4027": {
-   "ref": "stimuli/913f074cb129.wav",
+  "m1b2532ee": {
+   "ref": "stimuli/13c0b93d9238.wav",
    "stimuli": [
-    {
-     "file": "stimuli/04e7fcb5da95.wav",
-     "word": "soft"
-    },
     {
-     "file": "stimuli/c65008595822.wav",
-     "word": "rough"
+     "file": "stimuli/4b7cd794fba9.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/15d5be52b798.wav",
-     "word": "brilliant"
+     "file": "stimuli/a5c8e1d9fc36.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/d0a2d776936e.wav",
+     "file": "stimuli/039bb93edf5f.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/ce53bf5f138a.wav",
+     "file": "stimuli/cea27e0c2f7b.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/0efe686e7861.wav",
+     "file": "stimuli/5f8b01b66c35.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/29d21188b909.wav",
-     "word": "round"
+     "file": "stimuli/9498b93c3b47.wav",
+     "word": "soft"
+    },
+    {
+     "file": "stimuli/5b966550cc32.wav",
+     "word": "rough"
     }
    ]
   },
-  "m41de4922": {
-   "ref": "stimuli/b84e4f150bd8.wav",
+  "m107d67aa": {
+   "ref": "stimuli/52e44b057782.wav",
    "stimuli": [
     {
-     "file": "stimuli/a913bf733c64.wav",
-     "word": "brilliant"
+     "file": "stimuli/c2688a0803d7.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/e14314bc61bc.wav",
-     "word": "soft"
+     "file": "stimuli/527360d68613.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/4801a0d13f8d.wav",
+     "file": "stimuli/0710d6955fd5.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/24300f1bf254.wav",
-     "word": "round"
+     "file": "stimuli/9c9b99ffa0ff.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/a27c0ae4c9d6.wav",
-     "word": "soft"
+     "file": "stimuli/ddbc6005a203.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/693f40986139.wav",
-     "word": "bright"
+     "file": "stimuli/ae15175718ab.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/a8122991e4ad.wav",
-     "word": "harsh"
+     "file": "stimuli/c73090e5df89.wav",
+     "word": "round"
     }
    ]
   },
-  "mbbe9f547": {
-   "ref": "stimuli/d7fb2fcaa016.wav",
+  "m5a77dfd9": {
+   "ref": "stimuli/0f89c29105e5.wav",
    "stimuli": [
     {
-     "file": "stimuli/c5a20d5e1888.wav",
+     "file": "stimuli/65e2507311ac.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/441c5bb81d50.wav",
-     "word": "rough"
+     "file": "stimuli/02c311e66201.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/366cb4aaf1d7.wav",
-     "word": "harsh"
+     "file": "stimuli/cc5ce6d158d1.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/47232bc21209.wav",
+     "file": "stimuli/ac303922edf7.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/f0866cc51a81.wav",
-     "word": "brilliant"
+     "file": "stimuli/a3de833c260d.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/dea5608f953c.wav",
-     "word": "round"
+     "file": "stimuli/c8c4aea1e3e9.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/59e79f048805.wav",
-     "word": "soft"
+     "file": "stimuli/41a0868a771e.wav",
+     "word": "brilliant"
     }
    ]
   },
-  "m5a44d2df": {
-   "ref": "stimuli/d2fd84aba1c1.wav",
+  "meccaad32": {
+   "ref": "stimuli/5c7b3902a043.wav",
    "stimuli": [
     {
-     "file": "stimuli/5c828b24a277.wav",
-     "word": "bright"
+     "file": "stimuli/1fb2949a08c1.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/7c6f371c8fd2.wav",
-     "word": "soft"
+     "file": "stimuli/fe65d0f9d56e.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/618f53ca5af6.wav",
-     "word": "brilliant"
-    },
-    {
-     "file": "stimuli/4e7d1b2560c8.wav",
+     "file": "stimuli/c3fb450d4b9e.wav",
      "word": "harsh"
-    },
-    {
-     "file": "stimuli/8d392fda63df.wav",
-     "word": "rough"
     },
     {
-     "file": "stimuli/93de4a0517d8.wav",
-     "word": "round"
+     "file": "stimuli/9e5dfdf21ab2.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/34f1e2400f1c.wav",
-     "word": "harsh"
-    }
-   ]
-  },
-  "m8e115ebf": {
-   "ref": "stimuli/10bc42a37a2e.wav",
-   "stimuli": [
-    {
-     "file": "stimuli/f235cdbfb452.wav",
+     "file": "stimuli/81b1e1bc8130.wav",
      "word": "bright"
-    },
-    {
-     "file": "stimuli/9be73c7369ce.wav",
-     "word": "round"
-    },
-    {
-     "file": "stimuli/c3767beab5c9.wav",
-     "word": "rough"
     },
     {
-     "file": "stimuli/e98c91be7a6a.wav",
+     "file": "stimuli/b1f1ef6a73be.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/2ae3db45044c.wav",
-     "word": "brilliant"
-    },
-    {
-     "file": "stimuli/5a2c6be80cbd.wav",
+     "file": "stimuli/f11ede08ccb4.wav",
      "word": "soft"
-    },
-    {
-     "file": "stimuli/89a59baefecc.wav",
-     "word": "round"
     }
    ]
   },
-  "m57b3b20b": {
-   "ref": "stimuli/0ce230f791e2.wav",
+  "m32a0c4f3": {
+   "ref": "stimuli/cd26fa3f53c5.wav",
    "stimuli": [
     {
-     "file": "stimuli/fb29231d558c.wav",
-     "word": "brilliant"
+     "file": "stimuli/4e88c7b54e3f.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/19fa70a6f4a6.wav",
+     "file": "stimuli/b0dd6c66b0a3.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/cbed857745ea.wav",
+     "file": "stimuli/dcff2afd7eeb.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/5b19d57a5995.wav",
-     "word": "soft"
+     "file": "stimuli/98e2403e32d3.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/79d1785843f0.wav",
-     "word": "brilliant"
+     "file": "stimuli/01e773c11222.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/21df5f2d69c4.wav",
+     "file": "stimuli/3c587ee173cb.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/2217eaa35f35.wav",
-     "word": "bright"
+     "file": "stimuli/af966208a9b5.wav",
+     "word": "round"
     }
    ]
   },
-  "m9a26fdd5": {
-   "ref": "stimuli/652fcc503887.wav",
+  "m6820c9f7": {
+   "ref": "stimuli/0f96f06ef273.wav",
    "stimuli": [
-    {
-     "file": "stimuli/394cefb7d0c2.wav",
-     "word": "soft"
-    },
-    {
-     "file": "stimuli/9277f12aa52d.wav",
-     "word": "rough"
-    },
     {
-     "file": "stimuli/1a3d6a10e4c4.wav",
+     "file": "stimuli/bf6b27e0e35f.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/1e3dc47a7a40.wav",
-     "word": "round"
+     "file": "stimuli/b54494647172.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/c0464ac6e9be.wav",
+     "file": "stimuli/1a6bc6567bab.wav",
      "word": "bright"
-    },
-    {
-     "file": "stimuli/d8199bec4486.wav",
-     "word": "harsh"
     },
     {
-     "file": "stimuli/0f4d786944ef.wav",
+     "file": "stimuli/f05b66aa76d5.wav",
      "word": "brilliant"
-    }
-   ]
-  },
-  "mc68ced5e": {
-   "ref": "stimuli/8bc3ff40ea89.wav",
-   "stimuli": [
-    {
-     "file": "stimuli/ea5454962a61.wav",
-     "word": "soft"
-    },
-    {
-     "file": "stimuli/f76a27ec7091.wav",
-     "word": "harsh"
-    },
-    {
-     "file": "stimuli/96ccd6ec09fc.wav",
-     "word": "rough"
     },
     {
-     "file": "stimuli/81b652d38092.wav",
+     "file": "stimuli/31b6f51e6da5.wav",
      "word": "round"
-    },
-    {
-     "file": "stimuli/41c22f0f44b3.wav",
-     "word": "bright"
     },
     {
-     "file": "stimuli/c8b05feba363.wav",
+     "file": "stimuli/e8acc50cd6ea.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/0ac30cc234f6.wav",
+     "file": "stimuli/3fc4aad2f062.wav",
      "word": "soft"
     }
    ]
   },
-  "me743dd49": {
-   "ref": "stimuli/0ce388d6233e.wav",
+  "m6fd6afda": {
+   "ref": "stimuli/3b1f0c271d19.wav",
    "stimuli": [
     {
-     "file": "stimuli/262ee65ed57a.wav",
+     "file": "stimuli/6fdae3f0ec9a.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/b533b548cf70.wav",
+     "file": "stimuli/d57b43906f0e.wav",
+     "word": "rough"
+    },
+    {
+     "file": "stimuli/8a0e6df57b72.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/2203f826e204.wav",
+     "file": "stimuli/9bffd19b1041.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/115f8c7ac516.wav",
+     "file": "stimuli/b1633cf701bc.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/bb58448d073c.wav",
-     "word": "bright"
+     "file": "stimuli/205176c7ef35.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/269b69a5c820.wav",
+     "file": "stimuli/c0536c039ee1.wav",
      "word": "rough"
-    },
-    {
-     "file": "stimuli/e24ee1619f21.wav",
-     "word": "round"
     }
    ]
   },
-  "m84f61931": {
-   "ref": "stimuli/8e9a434abd19.wav",
+  "me9e450b0": {
+   "ref": "stimuli/102e27aec6aa.wav",
    "stimuli": [
     {
-     "file": "stimuli/8e99afe16e65.wav",
-     "word": "soft"
+     "file": "stimuli/4b8a96bf056a.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/471e8bf4e06b.wav",
+     "file": "stimuli/9b186941b5d7.wav",
      "word": "rough"
-    },
-    {
-     "file": "stimuli/f973b5b2716c.wav",
-     "word": "harsh"
-    },
-    {
-     "file": "stimuli/7db51aebc68d.wav",
-     "word": "brilliant"
     },
     {
-     "file": "stimuli/9803a6052bf0.wav",
+     "file": "stimuli/eec96cdc6344.wav",
      "word": "bright"
-    },
-    {
-     "file": "stimuli/8e04eaaa3a98.wav",
-     "word": "harsh"
     },
     {
-     "file": "stimuli/d2bc676efd90.wav",
-     "word": "round"
-    }
-   ]
-  },
-  "m4c182b2c": {
-   "ref": "stimuli/c6c0570ebcf0.wav",
-   "stimuli": [
-    {
-     "file": "stimuli/9777f5cd0457.wav",
-     "word": "rough"
+     "file": "stimuli/5f7f8b69d13c.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/7e31a537727e.wav",
+     "file": "stimuli/cae4c6266af5.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/048f83ecc95f.wav",
+     "file": "stimuli/c67af8d530aa.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/015e41d6e36e.wav",
+     "file": "stimuli/ccbe91b07a26.wav",
      "word": "brilliant"
-    },
-    {
-     "file": "stimuli/50567a1dadbf.wav",
-     "word": "round"
-    },
-    {
-     "file": "stimuli/d136ee700965.wav",
-     "word": "bright"
-    },
-    {
-     "file": "stimuli/07687123de81.wav",
-     "word": "round"
     }
    ]
   },
-  "mf45d749f": {
-   "ref": "stimuli/52156dcb9a59.wav",
+  "m0d3aad82": {
+   "ref": "stimuli/6417c2292252.wav",
    "stimuli": [
     {
-     "file": "stimuli/0541a0e3df30.wav",
+     "file": "stimuli/d21fbf962e9d.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/4b358de8969d.wav",
-     "word": "soft"
+     "file": "stimuli/644873120288.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/aa3d681db6d9.wav",
-     "word": "rough"
+     "file": "stimuli/7cb2f1555aeb.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/fc75eca4515a.wav",
-     "word": "round"
+     "file": "stimuli/91c951696e2e.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/c9bd02e5fefd.wav",
-     "word": "bright"
+     "file": "stimuli/a326a9054993.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/378ff96c25e3.wav",
-     "word": "brilliant"
+     "file": "stimuli/8b89dc1ed26b.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/ca8ad4830ba9.wav",
+     "file": "stimuli/be240c60b571.wav",
      "word": "harsh"
     }
    ]
   },
-  "md2cdd2dc": {
-   "ref": "stimuli/4cb9cafebdae.wav",
+  "m40db462b": {
+   "ref": "stimuli/324b8887205c.wav",
    "stimuli": [
     {
-     "file": "stimuli/9fabf6c48148.wav",
+     "file": "stimuli/8e06f72fda1e.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/77d2f7dc640e.wav",
-     "word": "bright"
+     "file": "stimuli/2c5c251a7d90.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/ae3e4601319a.wav",
-     "word": "rough"
+     "file": "stimuli/e13049e53e7f.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/150c8133f226.wav",
-     "word": "rough"
+     "file": "stimuli/d7d33e1c2a3f.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/4751cd267fcb.wav",
-     "word": "soft"
+     "file": "stimuli/b38f71eda0e1.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/b0cd48e2c249.wav",
-     "word": "harsh"
+     "file": "stimuli/1968db6ce082.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/51f5cda9fc86.wav",
-     "word": "round"
+     "file": "stimuli/4864cedbd871.wav",
+     "word": "harsh"
     }
    ]
   },
-  "m567d90ef": {
-   "ref": "stimuli/ddc008029c88.wav",
+  "ma0a231d4": {
+   "ref": "stimuli/202f3a0f81be.wav",
    "stimuli": [
     {
-     "file": "stimuli/971f2f7e1955.wav",
+     "file": "stimuli/15a9fbfedad3.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/93e7fb1db90d.wav",
-     "word": "harsh"
+     "file": "stimuli/80618c342a16.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/049f9e23c9d2.wav",
-     "word": "brilliant"
+     "file": "stimuli/ef4b39f53dfa.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/a37970fe825d.wav",
+     "file": "stimuli/771fe0851fbe.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/03e71c3884fe.wav",
-     "word": "soft"
+     "file": "stimuli/2f372ebd2545.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/b809627326bf.wav",
-     "word": "bright"
+     "file": "stimuli/fec13c7a9fad.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/b2595cef252b.wav",
+     "file": "stimuli/01217111c5ec.wav",
      "word": "soft"
     }
    ]
   },
-  "mc66347e1": {
-   "ref": "stimuli/fdb5b4983fd4.wav",
+  "mcb7d975d": {
+   "ref": "stimuli/fe4ae80f1a1e.wav",
    "stimuli": [
     {
-     "file": "stimuli/656af7ccb3d2.wav",
+     "file": "stimuli/90e0d97f5052.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/437c7fdd88a9.wav",
+     "file": "stimuli/90d7225e8408.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/ef892cc5e4f7.wav",
+     "file": "stimuli/074a4079f687.wav",
      "word": "brilliant"
-    },
-    {
-     "file": "stimuli/d279246455c9.wav",
-     "word": "bright"
     },
     {
-     "file": "stimuli/375146a962e1.wav",
+     "file": "stimuli/013fa808f941.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/e9b43f238475.wav",
+     "file": "stimuli/5ce64e636644.wav",
      "word": "rough"
+    },
+    {
+     "file": "stimuli/4b5843149d6c.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/59e81b6cafee.wav",
+     "file": "stimuli/ba2ad9d16e4e.wav",
      "word": "bright"
     }
    ]
   },
-  "m15a09e6a": {
-   "ref": "stimuli/bbc575b942ec.wav",
+  "m46c201f6": {
+   "ref": "stimuli/8f44e709e0c0.wav",
    "stimuli": [
-    {
-     "file": "stimuli/78dd170404c2.wav",
-     "word": "soft"
-    },
     {
-     "file": "stimuli/2615114e9927.wav",
+     "file": "stimuli/be6b574df6f3.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/fc78aea0c08d.wav",
-     "word": "harsh"
+     "file": "stimuli/ee9c32137ab2.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/c0a950e0fb74.wav",
+     "file": "stimuli/d6d6f99cfa55.wav",
      "word": "rough"
-    },
-    {
-     "file": "stimuli/5ebc9fbd2a75.wav",
-     "word": "harsh"
     },
     {
-     "file": "stimuli/84f18e0fe5e5.wav",
+     "file": "stimuli/3fe98027a4b4.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/9d771bcfee8b.wav",
+     "file": "stimuli/d0e173541050.wav",
      "word": "round"
+    },
+    {
+     "file": "stimuli/78ce04fd02c1.wav",
+     "word": "rough"
+    },
+    {
+     "file": "stimuli/6be8bc389eac.wav",
+     "word": "harsh"
     }
    ]
   },
-  "m3fbcbf3d": {
-   "ref": "stimuli/6b7d90c8f03b.wav",
+  "m9dcc275b": {
+   "ref": "stimuli/1b1ce2d69b7f.wav",
    "stimuli": [
     {
-     "file": "stimuli/53131b6eaa4e.wav",
-     "word": "round"
+     "file": "stimuli/96ca606ac990.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/d1276a2152fe.wav",
-     "word": "brilliant"
+     "file": "stimuli/f41c66203eaf.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/2c509e87ebce.wav",
-     "word": "rough"
+     "file": "stimuli/5cd5b8e74049.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/73ec59525927.wav",
-     "word": "soft"
+     "file": "stimuli/60fadb589edd.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/b8a407980c69.wav",
+     "file": "stimuli/138804bfa2c4.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/91543fa58326.wav",
+     "file": "stimuli/7251e78c6ad6.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/aefa3c128f58.wav",
-     "word": "harsh"
+     "file": "stimuli/c2b994093d83.wav",
+     "word": "rough"
     }
    ]
   },
-  "ma99d8b63": {
-   "ref": "stimuli/fbb397f61c2b.wav",
+  "m21ec589c": {
+   "ref": "stimuli/dd9bad680113.wav",
    "stimuli": [
     {
-     "file": "stimuli/c71e11287bbe.wav",
-     "word": "rough"
+     "file": "stimuli/fe64b171a12f.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/978f837fffb1.wav",
-     "word": "round"
+     "file": "stimuli/e11b5c8703fc.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/7e0814178e52.wav",
-     "word": "brilliant"
+     "file": "stimuli/e182dc811a71.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/dd5af6827345.wav",
-     "word": "bright"
+     "file": "stimuli/a3fd43a5bb15.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/83372305e879.wav",
-     "word": "soft"
+     "file": "stimuli/8cd884320838.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/616ea247e434.wav",
+     "file": "stimuli/79aa2d436f18.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/7aa8b981eac6.wav",
-     "word": "harsh"
+     "file": "stimuli/1b1f53334fe1.wav",
+     "word": "bright"
     }
    ]
   },
-  "m7af8c1fd": {
-   "ref": "stimuli/587100678adb.wav",
+  "mdeae05e4": {
+   "ref": "stimuli/3a02f9853ed4.wav",
    "stimuli": [
     {
-     "file": "stimuli/c1dccdfe4d10.wav",
-     "word": "rough"
+     "file": "stimuli/c3cac2f40937.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/f459b7fa68d2.wav",
-     "word": "rough"
+     "file": "stimuli/ae1a45cbc450.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/9c8c8089c7d7.wav",
+     "file": "stimuli/355032f409c1.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/90ef4f46efd3.wav",
-     "word": "bright"
+     "file": "stimuli/ba7aa7f99b5d.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/6cf84c1673bc.wav",
-     "word": "round"
+     "file": "stimuli/56495e4aed7d.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/fd261e200964.wav",
-     "word": "brilliant"
+     "file": "stimuli/f33bbb1e2f1e.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/967f942834f5.wav",
-     "word": "soft"
+     "file": "stimuli/518964d1d756.wav",
+     "word": "round"
     }
    ]
   },
-  "m2575629b": {
-   "ref": "stimuli/8da003505a93.wav",
+  "md3f339dd": {
+   "ref": "stimuli/90311ebfb45e.wav",
    "stimuli": [
     {
-     "file": "stimuli/6548401509e5.wav",
-     "word": "bright"
+     "file": "stimuli/344ca7f1fd14.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/a3fd009765f7.wav",
+     "file": "stimuli/75083a1a010c.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/c5857078a40b.wav",
+     "file": "stimuli/60e3f88e07d9.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/a62e9bb35410.wav",
+     "file": "stimuli/e4e9c3d854e5.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/f29fbfe1ac06.wav",
-     "word": "soft"
+     "file": "stimuli/1fc571ee3be6.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/baa9d2625f41.wav",
-     "word": "harsh"
+     "file": "stimuli/aa32517ccc46.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/1a58ddf718dd.wav",
-     "word": "rough"
+     "file": "stimuli/86b95c3f8c0b.wav",
+     "word": "harsh"
     }
    ]
   },
-  "m30ae8296": {
-   "ref": "stimuli/af8b4c7c0562.wav",
+  "mf09160a4": {
+   "ref": "stimuli/627ba253651d.wav",
    "stimuli": [
     {
-     "file": "stimuli/b443d9c99fdd.wav",
-     "word": "bright"
+     "file": "stimuli/4e9c40e1e7b1.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/fb004eef82a2.wav",
-     "word": "bright"
+     "file": "stimuli/eee1e24747f7.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/9c985de92632.wav",
-     "word": "soft"
+     "file": "stimuli/26ed9bbd51d5.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/1dbbc7ea1833.wav",
-     "word": "round"
+     "file": "stimuli/e9bf0e25bcea.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/f0e6adbd5c2f.wav",
-     "word": "brilliant"
+     "file": "stimuli/3d541598f00e.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/e081bb283f83.wav",
-     "word": "rough"
+     "file": "stimuli/59ace646b931.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/20e570d41de6.wav",
+     "file": "stimuli/18ff8ba6c384.wav",
      "word": "harsh"
     }
    ]
   },
-  "m84b14463": {
-   "ref": "stimuli/f3b381e1c4b0.wav",
+  "m90908335": {
+   "ref": "stimuli/70ca8d0492e8.wav",
    "stimuli": [
-    {
-     "file": "stimuli/21b6dd955642.wav",
-     "word": "soft"
-    },
     {
-     "file": "stimuli/14d574b0ee35.wav",
+     "file": "stimuli/4e072b34d63e.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/b666317a9d27.wav",
-     "word": "rough"
+     "file": "stimuli/63b802427bd6.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/8d7ee0be8985.wav",
+     "file": "stimuli/3a7d485db783.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/9b9bb2991a86.wav",
-     "word": "bright"
+     "file": "stimuli/4bd06983914e.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/1222b5e2395e.wav",
-     "word": "round"
+     "file": "stimuli/35dc2eafa370.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/52ed17b02487.wav",
-     "word": "harsh"
+     "file": "stimuli/edeba05a5062.wav",
+     "word": "bright"
+    },
+    {
+     "file": "stimuli/14b068ab3aae.wav",
+     "word": "soft"
     }
    ]
   },
-  "m7b750eed": {
-   "ref": "stimuli/f1e43a04a152.wav",
+  "m24863e1e": {
+   "ref": "stimuli/fa22a569464d.wav",
    "stimuli": [
     {
-     "file": "stimuli/8556647fd589.wav",
-     "word": "soft"
+     "file": "stimuli/e6668f81211c.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/a63f00877ff8.wav",
-     "word": "round"
+     "file": "stimuli/7a4ec09acfd9.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/62c5370c1748.wav",
+     "file": "stimuli/a035debc8989.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/f5824d5e072a.wav",
-     "word": "brilliant"
+     "file": "stimuli/74f8ad61929c.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/741bda4c7cac.wav",
-     "word": "bright"
+     "file": "stimuli/3879e3b0f346.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/5bde5ab90b7f.wav",
-     "word": "rough"
+     "file": "stimuli/57f97a0f1704.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/98cb2077e474.wav",
+     "file": "stimuli/f3c594df7e99.wav",
      "word": "harsh"
     }
    ]
   },
-  "m0ea915fc": {
-   "ref": "stimuli/a314fc51a744.wav",
+  "m6d74b838": {
+   "ref": "stimuli/f702be71be64.wav",
    "stimuli": [
     {
-     "file": "stimuli/e77c632d7cb3.wav",
-     "word": "soft"
+     "file": "stimuli/26617dac97ac.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/1e03df212a59.wav",
-     "word": "brilliant"
+     "file": "stimuli/139fea82e73f.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/ff5e05c8c031.wav",
-     "word": "round"
+     "file": "stimuli/84ac6956d020.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/49afd5d66313.wav",
-     "word": "rough"
+     "file": "stimuli/168a5b798caa.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/a8dccf613e94.wav",
-     "word": "harsh"
+     "file": "stimuli/a8e5413554ba.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/da95dbd0bf5e.wav",
-     "word": "brilliant"
+     "file": "stimuli/4243abb38423.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/518baafc325d.wav",
-     "word": "bright"
+     "file": "stimuli/16b9ce73f5ff.wav",
+     "word": "brilliant"
     }
    ]
   },
-  "m50d0e12b": {
-   "ref": "stimuli/09b86feebc37.wav",
+  "mb384806e": {
+   "ref": "stimuli/54310eefda12.wav",
    "stimuli": [
     {
-     "file": "stimuli/7c56d425e223.wav",
-     "word": "brilliant"
+     "file": "stimuli/56271892e988.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/695191636118.wav",
-     "word": "rough"
+     "file": "stimuli/61a231b1e8f5.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/afd56258f320.wav",
-     "word": "bright"
+     "file": "stimuli/c3edefdfb389.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/fc5c6c3155ae.wav",
-     "word": "rough"
+     "file": "stimuli/43be79369adc.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/5a06b59e9d27.wav",
-     "word": "soft"
+     "file": "stimuli/4af5d1a17d94.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/dd50e7ae056f.wav",
-     "word": "round"
+     "file": "stimuli/e75710ac79ca.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/699c950698c9.wav",
-     "word": "harsh"
+     "file": "stimuli/9eebd9815f45.wav",
+     "word": "rough"
     }
    ]
   },
-  "m78ea36fa": {
-   "ref": "stimuli/18ccbaa81f24.wav",
+  "m75aeceb8": {
+   "ref": "stimuli/1c3b2bbdef7b.wav",
    "stimuli": [
-    {
-     "file": "stimuli/fae0200ee426.wav",
-     "word": "soft"
-    },
     {
-     "file": "stimuli/44f329afa204.wav",
+     "file": "stimuli/e2b912feaee1.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/4fb76aa2d642.wav",
-     "word": "soft"
+     "file": "stimuli/adfdfdc2a99c.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/10b5269c2a73.wav",
-     "word": "harsh"
+     "file": "stimuli/66c230a43bff.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/6d89cc9ce599.wav",
-     "word": "bright"
+     "file": "stimuli/ae8f6e0e5e03.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/f78f0b7b6055.wav",
+     "file": "stimuli/294c2fba04b1.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/d35a76b7fcd5.wav",
+     "file": "stimuli/7c94807f58c3.wav",
      "word": "round"
+    },
+    {
+     "file": "stimuli/fe53a9027014.wav",
+     "word": "bright"
     }
    ]
   },
-  "m71ec5dbc": {
-   "ref": "stimuli/f3613e58bd39.wav",
+  "maa0f8908": {
+   "ref": "stimuli/dec2b8a00d1c.wav",
    "stimuli": [
     {
-     "file": "stimuli/b7e63bd2659a.wav",
-     "word": "soft"
+     "file": "stimuli/3b202e41bde3.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/e3f07a0faeff.wav",
+     "file": "stimuli/2b619c601cdc.wav",
      "word": "bright"
-    },
-    {
-     "file": "stimuli/3912f326c4c6.wav",
-     "word": "round"
     },
     {
-     "file": "stimuli/d6d787a998da.wav",
-     "word": "rough"
+     "file": "stimuli/3df78865aab6.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/16f680a2f31a.wav",
-     "word": "bright"
+     "file": "stimuli/aff796f11857.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/7e50b37e200e.wav",
+     "file": "stimuli/ee834f3889c5.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/59d099264d63.wav",
+     "file": "stimuli/0b73a4da3a3d.wav",
      "word": "brilliant"
+    },
+    {
+     "file": "stimuli/9d807c7a3912.wav",
+     "word": "round"
     }
    ]
   },
-  "m68e6815b": {
-   "ref": "stimuli/766a232d0117.wav",
+  "m3998fdb2": {
+   "ref": "stimuli/ec52e979280f.wav",
    "stimuli": [
     {
-     "file": "stimuli/2f51c21610fb.wav",
+     "file": "stimuli/1c8e2eeeaa74.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/1c5326a9d547.wav",
-     "word": "harsh"
+     "file": "stimuli/ce6c36011ff6.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/486379c49d5a.wav",
-     "word": "soft"
+     "file": "stimuli/b86549acbf38.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/7897610fcc11.wav",
-     "word": "bright"
+     "file": "stimuli/b3ddc5a8a0bf.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/f2e3641cb56e.wav",
-     "word": "brilliant"
+     "file": "stimuli/5b21d9c00b49.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/eb739f65ffc7.wav",
-     "word": "harsh"
+     "file": "stimuli/3b7debfbfe8f.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/f0dc8d4f4e31.wav",
+     "file": "stimuli/d0adf2c3c456.wav",
      "word": "round"
     }
    ]
   },
-  "m355e01d8": {
-   "ref": "stimuli/ed84d0e13c6f.wav",
+  "m7b96e6c2": {
+   "ref": "stimuli/6ae714dbf036.wav",
    "stimuli": [
     {
-     "file": "stimuli/9d5af02e9732.wav",
-     "word": "soft"
+     "file": "stimuli/87083d779b12.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/3f59e79bfc96.wav",
-     "word": "bright"
+     "file": "stimuli/f5b2a76c3e40.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/8327bf40bbae.wav",
-     "word": "round"
+     "file": "stimuli/0c0aeda43930.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/80eaaf41a61b.wav",
-     "word": "round"
+     "file": "stimuli/a5d92af16297.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/ee05a0bc3d22.wav",
-     "word": "brilliant"
+     "file": "stimuli/e7f8aeb0d628.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/c7fccb7bd681.wav",
+     "file": "stimuli/25258b2b076e.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/609309bd819a.wav",
-     "word": "rough"
+     "file": "stimuli/4e9e38db7182.wav",
+     "word": "bright"
     }
    ]
   },
-  "mb3ac5936": {
-   "ref": "stimuli/365c023fac7e.wav",
+  "ma8a7481d": {
+   "ref": "stimuli/77499f3c7456.wav",
    "stimuli": [
-    {
-     "file": "stimuli/cd0ad73836be.wav",
-     "word": "rough"
-    },
     {
-     "file": "stimuli/f3a4b3b72146.wav",
+     "file": "stimuli/b40588decd15.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/29fc8b9311cc.wav",
-     "word": "brilliant"
+     "file": "stimuli/da6d34e9b231.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/5e02dfda9f42.wav",
+     "file": "stimuli/ff3ff52d5be3.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/ea8377eacbfe.wav",
-     "word": "bright"
+     "file": "stimuli/bc04d54cb4ee.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/9b886ab8ee60.wav",
-     "word": "harsh"
+     "file": "stimuli/4f395651dd68.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/450a1dd8eadb.wav",
-     "word": "soft"
+     "file": "stimuli/b857b73197f9.wav",
+     "word": "bright"
+    },
+    {
+     "file": "stimuli/768a85479ba6.wav",
+     "word": "bright"
     }
    ]
   },
-  "me85ab54c": {
-   "ref": "stimuli/d0bb23a0741f.wav",
+  "m2ba7eb11": {
+   "ref": "stimuli/560f575d986f.wav",
    "stimuli": [
     {
-     "file": "stimuli/161e5ccae2a8.wav",
+     "file": "stimuli/263d28cd4b26.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/9657fbba65c9.wav",
-     "word": "bright"
+     "file": "stimuli/5a860f5d250e.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/87d171b606db.wav",
-     "word": "rough"
+     "file": "stimuli/b11a6081a5ee.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/775e42f9d9af.wav",
-     "word": "soft"
+     "file": "stimuli/1d4e788bef6e.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/c7bf69f9982d.wav",
-     "word": "brilliant"
+     "file": "stimuli/7a7e98cfd449.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/0ff23f08e740.wav",
+     "file": "stimuli/fdfcf08ad9ba.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/3bc4f808c6d2.wav",
-     "word": "round"
+     "file": "stimuli/dfdd792522d2.wav",
+     "word": "soft"
     }
    ]
   },
-  "m2d576741": {
-   "ref": "stimuli/816bdc2193c1.wav",
+  "m6b1e74ef": {
+   "ref": "stimuli/034a23c870a1.wav",
    "stimuli": [
     {
-     "file": "stimuli/7996020fbb81.wav",
+     "file": "stimuli/a96fc64f3d61.wav",
      "word": "bright"
-    },
-    {
-     "file": "stimuli/7e00e4cae3b7.wav",
-     "word": "harsh"
     },
     {
-     "file": "stimuli/547219c98f3b.wav",
+     "file": "stimuli/adfb73d05fcc.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/a206dc1429eb.wav",
+     "file": "stimuli/08dd853ced9c.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/bef93fc08328.wav",
-     "word": "soft"
+     "file": "stimuli/2b6aaacc3682.wav",
+     "word": "harsh"
+    },
+    {
+     "file": "stimuli/25423f648b1f.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/882cde479427.wav",
+     "file": "stimuli/f58aaa631c0b.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/70121f418005.wav",
-     "word": "rough"
+     "file": "stimuli/73225b3b797e.wav",
+     "word": "round"
     }
    ]
   },
-  "md626bed4": {
-   "ref": "stimuli/9e796935110f.wav",
+  "m502b9fbc": {
+   "ref": "stimuli/07384f54ecf0.wav",
    "stimuli": [
     {
-     "file": "stimuli/836fca28c00e.wav",
-     "word": "harsh"
+     "file": "stimuli/f69fb3928e50.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/eebce047b56f.wav",
+     "file": "stimuli/53d79c59d7e2.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/c804823b1779.wav",
-     "word": "brilliant"
+     "file": "stimuli/7b31d1c444d6.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/5fb03300254d.wav",
-     "word": "soft"
+     "file": "stimuli/7a4c6c42b5e8.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/5e80106ba562.wav",
+     "file": "stimuli/d9ea5881b259.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/c9a2dc47c3aa.wav",
-     "word": "bright"
+     "file": "stimuli/1c0507c6486a.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/ebdc3ffac9e2.wav",
-     "word": "rough"
+     "file": "stimuli/9e5c5a97d7bd.wav",
+     "word": "harsh"
     }
    ]
   },
-  "m2983a80f": {
-   "ref": "stimuli/67f02a745a71.wav",
+  "mcff84481": {
+   "ref": "stimuli/a20ba33ab3bc.wav",
    "stimuli": [
     {
-     "file": "stimuli/e804cc252ea9.wav",
-     "word": "soft"
+     "file": "stimuli/cc119d315fdf.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/0e8b691a1dfe.wav",
-     "word": "bright"
+     "file": "stimuli/4aede0ad33fd.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/fd44eb0af8c9.wav",
-     "word": "harsh"
+     "file": "stimuli/6e6f57d6e2ef.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/0868891f0238.wav",
-     "word": "round"
+     "file": "stimuli/d7620083edb2.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/c8f48f5396c0.wav",
-     "word": "harsh"
+     "file": "stimuli/51d1cfc99526.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/8d996da3c49f.wav",
+     "file": "stimuli/7de11917d747.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/4f841c14df4b.wav",
-     "word": "brilliant"
+     "file": "stimuli/f41b041f6508.wav",
+     "word": "rough"
     }
    ]
   },
-  "m800ab7f3": {
-   "ref": "stimuli/84bfd6420ac7.wav",
+  "m6d0e8218": {
+   "ref": "stimuli/db73b389de78.wav",
    "stimuli": [
     {
-     "file": "stimuli/0c00154dec54.wav",
-     "word": "harsh"
+     "file": "stimuli/eae3fb0786e7.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/14a4168868f7.wav",
-     "word": "brilliant"
+     "file": "stimuli/0271c28cf22f.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/23e077ea5593.wav",
+     "file": "stimuli/999318fb4244.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/45a480571759.wav",
-     "word": "soft"
+     "file": "stimuli/53df9413024e.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/e9ed67983ea6.wav",
-     "word": "round"
+     "file": "stimuli/e7cdc085a057.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/ee6a376aa587.wav",
-     "word": "bright"
+     "file": "stimuli/2e9289806cac.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/5436a36f05ab.wav",
-     "word": "rough"
+     "file": "stimuli/e3d5c0116260.wav",
+     "word": "brilliant"
     }
    ]
   },
-  "mfe1c829a": {
-   "ref": "stimuli/27ee3f5ee363.wav",
+  "m8868879d": {
+   "ref": "stimuli/befb5fa46faf.wav",
    "stimuli": [
-    {
-     "file": "stimuli/ad213aab1cd0.wav",
-     "word": "round"
-    },
     {
-     "file": "stimuli/f8f39faa7c57.wav",
-     "word": "bright"
+     "file": "stimuli/034fc2042dbd.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/49197447d282.wav",
+     "file": "stimuli/6d506e9748b4.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/5ea557562423.wav",
+     "file": "stimuli/2e7426a85f10.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/6b84343dd9c3.wav",
-     "word": "soft"
+     "file": "stimuli/627b192bfb0a.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/05fea3cb5703.wav",
-     "word": "brilliant"
+     "file": "stimuli/f596831a6eae.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/484656b409ae.wav",
-     "word": "brilliant"
+     "file": "stimuli/138eaa20e5ab.wav",
+     "word": "bright"
+    },
+    {
+     "file": "stimuli/3b16e916d3f7.wav",
+     "word": "soft"
     }
    ]
   },
-  "mb2d4609a": {
-   "ref": "stimuli/c8e54bae17d4.wav",
+  "ma33c5a34": {
+   "ref": "stimuli/dd04cab32c99.wav",
    "stimuli": [
     {
-     "file": "stimuli/e78a3b58f3bf.wav",
-     "word": "soft"
+     "file": "stimuli/823a6d2fb997.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/07785b597f48.wav",
+     "file": "stimuli/5ee63a37e656.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/f49931c6b00f.wav",
-     "word": "brilliant"
+     "file": "stimuli/5968c0c9e834.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/4f41cc6b5a22.wav",
-     "word": "round"
+     "file": "stimuli/4c1c467be593.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/22b931bb32a9.wav",
-     "word": "bright"
+     "file": "stimuli/8fa208c4f8de.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/6197031d950f.wav",
-     "word": "rough"
+     "file": "stimuli/5c553aaa2d8b.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/5fe5b4236dd0.wav",
-     "word": "harsh"
+     "file": "stimuli/341d058d88f6.wav",
+     "word": "bright"
     }
    ]
   },
-  "mb2f460c9": {
-   "ref": "stimuli/ae9446490262.wav",
+  "m17370f1c": {
+   "ref": "stimuli/d00399eac151.wav",
    "stimuli": [
     {
-     "file": "stimuli/6632a34528ab.wav",
-     "word": "soft"
+     "file": "stimuli/724d716e9725.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/bedf52210aae.wav",
-     "word": "rough"
+     "file": "stimuli/67a6475a6035.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/da3b3cd8f7fd.wav",
-     "word": "brilliant"
+     "file": "stimuli/ac81833c7164.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/676feb0a0e02.wav",
-     "word": "bright"
+     "file": "stimuli/8efd4c81da7f.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/d0dacc1cd094.wav",
-     "word": "soft"
+     "file": "stimuli/c83f86ea20a4.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/9f8368832359.wav",
-     "word": "harsh"
+     "file": "stimuli/2bcb09f96d4f.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/eff70ed83d55.wav",
+     "file": "stimuli/fe4494d89c26.wav",
      "word": "round"
     }
    ]
   },
-  "m15a6736a": {
-   "ref": "stimuli/39f2630abd41.wav",
+  "ma5212b99": {
+   "ref": "stimuli/91ec6928a01d.wav",
    "stimuli": [
-    {
-     "file": "stimuli/acdc95baa6f1.wav",
-     "word": "bright"
-    },
     {
-     "file": "stimuli/5ecbab709685.wav",
-     "word": "rough"
+     "file": "stimuli/dba229c24ba7.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/f53d2bbbe9f9.wav",
+     "file": "stimuli/b2ba3bef50ee.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/e2cb7a5e7016.wav",
+     "file": "stimuli/b41919ec63f4.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/4c050688c906.wav",
+     "file": "stimuli/155e7ef56d8e.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/217c3d845bab.wav",
-     "word": "soft"
+     "file": "stimuli/33e45e0564ce.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/97e430084485.wav",
-     "word": "harsh"
+     "file": "stimuli/7bcc6d6c1d0f.wav",
+     "word": "brilliant"
+    },
+    {
+     "file": "stimuli/d86d1591af8c.wav",
+     "word": "rough"
     }
    ]
   },
-  "mcf819bca": {
-   "ref": "stimuli/31592cb22397.wav",
+  "m9f20604c": {
+   "ref": "stimuli/80cd8ff82426.wav",
    "stimuli": [
     {
-     "file": "stimuli/16946c5c6f66.wav",
-     "word": "harsh"
+     "file": "stimuli/dedac3498eac.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/2c9a38c4ff00.wav",
-     "word": "bright"
+     "file": "stimuli/2fd23edb9e4b.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/eeb33bdbcbf2.wav",
+     "file": "stimuli/f3c37fdf95e9.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/bfe1e52f06ad.wav",
+     "file": "stimuli/aa967afc3d69.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/b834bb52f9a6.wav",
-     "word": "soft"
+     "file": "stimuli/82b37c80dc34.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/5ad20e806388.wav",
-     "word": "brilliant"
+     "file": "stimuli/aca57b0437ef.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/37ac01510c9c.wav",
+     "file": "stimuli/815649971b5f.wav",
      "word": "rough"
     }
    ]
   },
-  "m2f400a6e": {
-   "ref": "stimuli/6703218d2fbf.wav",
+  "ma0210929": {
+   "ref": "stimuli/8718600e15ed.wav",
    "stimuli": [
     {
-     "file": "stimuli/4dad19362442.wav",
-     "word": "bright"
+     "file": "stimuli/d69767064e15.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/c7435d01c67b.wav",
-     "word": "rough"
+     "file": "stimuli/1816c290778f.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/30a20dbca519.wav",
-     "word": "harsh"
+     "file": "stimuli/ea504c30286c.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/b46b387db2f0.wav",
-     "word": "soft"
+     "file": "stimuli/19348b8a8d8e.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/a6b7bcd568f8.wav",
-     "word": "round"
+     "file": "stimuli/06d10bc8485b.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/62b499a809f9.wav",
-     "word": "brilliant"
+     "file": "stimuli/d3c5e526ca4d.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/5ad33130e647.wav",
+     "file": "stimuli/9d8bbdcf98d7.wav",
      "word": "round"
     }
    ]
   },
-  "m60c5420a": {
-   "ref": "stimuli/73029f07d5db.wav",
+  "mf52c79db": {
+   "ref": "stimuli/1051df2622dd.wav",
    "stimuli": [
     {
-     "file": "stimuli/693f492b734b.wav",
-     "word": "brilliant"
+     "file": "stimuli/8bc24c3d7524.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/25a46df25076.wav",
-     "word": "brilliant"
+     "file": "stimuli/da4d137c3bc5.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/56403fecb3b4.wav",
-     "word": "round"
+     "file": "stimuli/5f508c629f18.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/ebe02801777b.wav",
+     "file": "stimuli/e71c35f97a11.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/5be3c0642d8c.wav",
-     "word": "rough"
+     "file": "stimuli/bb9f6befbfe3.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/1b0925355f93.wav",
-     "word": "harsh"
+     "file": "stimuli/1916c016d44a.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/b4d481b47796.wav",
-     "word": "soft"
+     "file": "stimuli/e578abcae8df.wav",
+     "word": "brilliant"
     }
    ]
   },
-  "mf5c63433": {
-   "ref": "stimuli/2b09dbe5043b.wav",
+  "m6859a47e": {
+   "ref": "stimuli/abf74e58ee58.wav",
    "stimuli": [
     {
-     "file": "stimuli/72cb9c38db08.wav",
-     "word": "harsh"
+     "file": "stimuli/c1331a5426bf.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/69562a267328.wav",
-     "word": "soft"
+     "file": "stimuli/9cb519eb9e4f.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/b29f4d751629.wav",
-     "word": "rough"
+     "file": "stimuli/94c7e29b2dfa.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/8c0e094ba919.wav",
-     "word": "rough"
+     "file": "stimuli/4be141829ae9.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/95bd3d9e1b61.wav",
-     "word": "brilliant"
+     "file": "stimuli/ea87109af8af.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/a81e31f56949.wav",
-     "word": "round"
+     "file": "stimuli/e09ed9718a12.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/fd6352a8b3cc.wav",
-     "word": "bright"
+     "file": "stimuli/dac9f5956978.wav",
+     "word": "round"
     }
    ]
   },
-  "m5f98117b": {
-   "ref": "stimuli/2998efa31d8b.wav",
+  "m1c3da39e": {
+   "ref": "stimuli/64820167a9a5.wav",
    "stimuli": [
-    {
-     "file": "stimuli/2d7320bf5af1.wav",
-     "word": "bright"
-    },
     {
-     "file": "stimuli/58368f9ce206.wav",
-     "word": "brilliant"
+     "file": "stimuli/f4ebc5559948.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/defcfcb8e982.wav",
+     "file": "stimuli/3bd8603e3a61.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/b6cc9b5279a0.wav",
+     "file": "stimuli/2a586af35e66.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/b0eea8b3106c.wav",
+     "file": "stimuli/ae2f4b57f4ba.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/d1578ccc8231.wav",
-     "word": "soft"
+     "file": "stimuli/950197e6ec5e.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/14db7952f763.wav",
-     "word": "harsh"
+     "file": "stimuli/a7f4e9115b4c.wav",
+     "word": "bright"
+    },
+    {
+     "file": "stimuli/5a5d680db5e5.wav",
+     "word": "brilliant"
     }
    ]
   },
-  "m98eee28e": {
-   "ref": "stimuli/d5f26559aa80.wav",
+  "mb95dd223": {
+   "ref": "stimuli/a1227705c976.wav",
    "stimuli": [
     {
-     "file": "stimuli/92bf8e3ea3bd.wav",
-     "word": "brilliant"
+     "file": "stimuli/7ee4e85067a2.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/8b2c3592c948.wav",
-     "word": "harsh"
+     "file": "stimuli/8ec2652b0e50.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/480cf6ec1446.wav",
-     "word": "round"
+     "file": "stimuli/7764a3b2e744.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/b5b6223209cc.wav",
-     "word": "bright"
+     "file": "stimuli/5f3982bfdfd9.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/b1a858af6282.wav",
+     "file": "stimuli/e77bf0cc455f.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/d587ce5d63e2.wav",
+     "file": "stimuli/48ac16803ee6.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/b95f9081cb9f.wav",
-     "word": "rough"
+     "file": "stimuli/03e2e563cb8a.wav",
+     "word": "round"
     }
    ]
   },
-  "m90e7d744": {
-   "ref": "stimuli/3bbf2120fe5d.wav",
+  "m5676999d": {
+   "ref": "stimuli/54e46023664b.wav",
    "stimuli": [
     {
-     "file": "stimuli/28301b80a836.wav",
-     "word": "harsh"
+     "file": "stimuli/5e869fb279f7.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/f246392dca11.wav",
-     "word": "bright"
+     "file": "stimuli/ecf3bdbb1a4d.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/ffe8c3cfe022.wav",
-     "word": "harsh"
+     "file": "stimuli/bed15e8c5e77.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/fe70f4245183.wav",
-     "word": "rough"
+     "file": "stimuli/207fe4b27ab0.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/e216df7eeec9.wav",
-     "word": "soft"
+     "file": "stimuli/2d3a8f5732a2.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/449f5c4898c1.wav",
-     "word": "round"
+     "file": "stimuli/d74282d3f4ab.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/8f9ca2236e98.wav",
-     "word": "brilliant"
+     "file": "stimuli/5df498b11806.wav",
+     "word": "rough"
     }
    ]
   },
-  "m1ae58db9": {
-   "ref": "stimuli/b2097284dfac.wav",
+  "m81b6959c": {
+   "ref": "stimuli/7d63a2ec574c.wav",
    "stimuli": [
-    {
-     "file": "stimuli/b5d6ef3f80fe.wav",
-     "word": "round"
-    },
     {
-     "file": "stimuli/1f7425c15429.wav",
-     "word": "brilliant"
+     "file": "stimuli/fbb94389ad12.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/94b0c208d05b.wav",
-     "word": "harsh"
+     "file": "stimuli/3fcae3de3c6d.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/be8449731a16.wav",
-     "word": "rough"
+     "file": "stimuli/c243f953c622.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/855a92fec0e8.wav",
-     "word": "round"
+     "file": "stimuli/bbf4142549aa.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/54ec3d4a6f48.wav",
-     "word": "soft"
+     "file": "stimuli/e16f1e5a605e.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/615a6cd6b76e.wav",
+     "file": "stimuli/5546a7048a8f.wav",
      "word": "bright"
+    },
+    {
+     "file": "stimuli/73c20627018a.wav",
+     "word": "harsh"
     }
    ]
   },
-  "m4f6a42b8": {
-   "ref": "stimuli/ab6c8d6be8a6.wav",
+  "m83fd3825": {
+   "ref": "stimuli/1481d131041a.wav",
    "stimuli": [
-    {
-     "file": "stimuli/9b487b41edca.wav",
-     "word": "brilliant"
-    },
     {
-     "file": "stimuli/3fa4d2502c47.wav",
-     "word": "harsh"
+     "file": "stimuli/7394ebee690b.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/ce8f74eb6d4e.wav",
-     "word": "round"
+     "file": "stimuli/b06ec29c7c16.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/58297393e894.wav",
+     "file": "stimuli/d7aa08668d1a.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/1e31d20cf0be.wav",
-     "word": "soft"
+     "file": "stimuli/c53ca154d345.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/5b59b19c51c4.wav",
+     "file": "stimuli/f3ccd8742c24.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/b51dd4e37c3c.wav",
+     "file": "stimuli/3612b302b59d.wav",
      "word": "rough"
+    },
+    {
+     "file": "stimuli/eb1c162809e9.wav",
+     "word": "round"
     }
    ]
   },
-  "m5f341aba": {
-   "ref": "stimuli/50ac1a8de1e3.wav",
+  "mdc534906": {
+   "ref": "stimuli/4dfd6c0ca882.wav",
    "stimuli": [
     {
-     "file": "stimuli/73724b972f9e.wav",
-     "word": "round"
+     "file": "stimuli/0cc17dd5c1a2.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/baa1a523d542.wav",
+     "file": "stimuli/ed97ef309e63.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/91c7f194290b.wav",
-     "word": "bright"
+     "file": "stimuli/f02726f9331e.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/ebb0fd367be0.wav",
+     "file": "stimuli/3baf3a4b1895.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/6ee8c291601d.wav",
+     "file": "stimuli/15927beb15e4.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/817c040000ca.wav",
-     "word": "rough"
+     "file": "stimuli/3602d561c6df.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/d5d9805ec061.wav",
-     "word": "brilliant"
+     "file": "stimuli/69582d6c77ff.wav",
+     "word": "bright"
     }
    ]
   },
-  "m300912a4": {
-   "ref": "stimuli/c6fc567c0b37.wav",
+  "mf3eca224": {
+   "ref": "stimuli/f480db226679.wav",
    "stimuli": [
     {
-     "file": "stimuli/686d7f40511f.wav",
+     "file": "stimuli/e79e97e89148.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/b3edd28fb352.wav",
+     "file": "stimuli/1ca8e34ebe3a.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/64190b2a898a.wav",
-     "word": "brilliant"
+     "file": "stimuli/2022981bef5d.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/ddeb6e79a699.wav",
-     "word": "soft"
+     "file": "stimuli/05e23c44e23f.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/fb6357e940c4.wav",
-     "word": "rough"
+     "file": "stimuli/fe584c463d98.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/6a6ef4f388ac.wav",
+     "file": "stimuli/b5ce94e4eb0b.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/ccad0cf1d023.wav",
-     "word": "harsh"
+     "file": "stimuli/be25dcbc373d.wav",
+     "word": "round"
     }
    ]
   },
-  "m8d57c291": {
-   "ref": "stimuli/ff242d054796.wav",
+  "m466e6812": {
+   "ref": "stimuli/7377811481ee.wav",
    "stimuli": [
     {
-     "file": "stimuli/10a16e7f2dd3.wav",
-     "word": "bright"
+     "file": "stimuli/7b41e2180b98.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/5ab506652616.wav",
-     "word": "soft"
+     "file": "stimuli/3028b0e4c460.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/df789b4048a8.wav",
-     "word": "rough"
+     "file": "stimuli/079d64e1cb4a.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/d0956d2bbf6d.wav",
+     "file": "stimuli/2cb1b47444d0.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/7841100676d2.wav",
-     "word": "harsh"
+     "file": "stimuli/8c316093f75d.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/ab8ab83112ce.wav",
-     "word": "round"
+     "file": "stimuli/242630e35160.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/f6ba9be8f6b7.wav",
+     "file": "stimuli/03c9e49f5e21.wav",
      "word": "bright"
     }
    ]
   },
-  "m08ccc3c2": {
-   "ref": "stimuli/97de500a7591.wav",
+  "mc13155e7": {
+   "ref": "stimuli/7208f996fd4d.wav",
    "stimuli": [
+    {
+     "file": "stimuli/70d7186a8562.wav",
+     "word": "brilliant"
+    },
     {
-     "file": "stimuli/e7ebceaf6ff3.wav",
+     "file": "stimuli/2b28bb2a8840.wav",
+     "word": "soft"
+    },
+    {
+     "file": "stimuli/73b4e811b40e.wav",
+     "word": "bright"
+    },
+    {
+     "file": "stimuli/01a31004cad1.wav",
+     "word": "rough"
+    },
+    {
+     "file": "stimuli/26683c4e1a4d.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/1175229119de.wav",
+     "file": "stimuli/1e105fd29b00.wav",
      "word": "rough"
     },
+    {
+     "file": "stimuli/44d5075326e6.wav",
+     "word": "harsh"
+    }
+   ]
+  },
+  "m4e7531c9": {
+   "ref": "stimuli/fb419b1a44f0.wav",
+   "stimuli": [
     {
-     "file": "stimuli/519f041a99a1.wav",
+     "file": "stimuli/e8abda425620.wav",
      "word": "bright"
+    },
+    {
+     "file": "stimuli/2286f94584d6.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/293bcc3c634f.wav",
+     "file": "stimuli/dae2ce007c50.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/a1c6e271da6c.wav",
+     "file": "stimuli/4d52bfd757c0.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/9d045331d6ca.wav",
-     "word": "harsh"
+     "file": "stimuli/ad6a758e2e12.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/be0f01a8a475.wav",
+     "file": "stimuli/8d196c163b65.wav",
      "word": "harsh"
+    },
+    {
+     "file": "stimuli/1de1438811b3.wav",
+     "word": "round"
     }
    ]
   },
-  "m8d8271e4": {
-   "ref": "stimuli/6de01bc270cd.wav",
+  "ma68a67f2": {
+   "ref": "stimuli/2aee440b9a6b.wav",
    "stimuli": [
     {
-     "file": "stimuli/a89b334f7ee3.wav",
+     "file": "stimuli/2548085b971f.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/e5f8a4d92d26.wav",
+     "file": "stimuli/0e85412b47df.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/dcb177989740.wav",
-     "word": "round"
+     "file": "stimuli/47da21748081.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/04c2536daba1.wav",
-     "word": "brilliant"
+     "file": "stimuli/1f09a0fa409d.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/5a34109e4c63.wav",
+     "file": "stimuli/da26e6316cb0.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/ae8a5dc63030.wav",
-     "word": "round"
+     "file": "stimuli/3eb119568f16.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/a883e5f85e66.wav",
-     "word": "bright"
+     "file": "stimuli/c601df4d0462.wav",
+     "word": "round"
     }
    ]
   },
-  "m693aa9db": {
-   "ref": "stimuli/d1b793965f9f.wav",
+  "m55edf0c7": {
+   "ref": "stimuli/7f8ace62ce16.wav",
    "stimuli": [
     {
-     "file": "stimuli/079cb0a9588e.wav",
+     "file": "stimuli/6b0dcaa4761f.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/03313f47fe2a.wav",
-     "word": "rough"
+     "file": "stimuli/7ae32d51abe1.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/898dbb88da0c.wav",
-     "word": "brilliant"
+     "file": "stimuli/e2501b8ba533.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/156f9eb49ce4.wav",
-     "word": "round"
+     "file": "stimuli/e68c21f0ed99.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/e3db9a67a223.wav",
-     "word": "soft"
+     "file": "stimuli/8e8c4efa14e8.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/be80a23bb5b3.wav",
-     "word": "harsh"
+     "file": "stimuli/b9b6bb1629dc.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/e8e1faa2ecde.wav",
-     "word": "bright"
+     "file": "stimuli/60012add7559.wav",
+     "word": "harsh"
     }
    ]
   },
-  "m782e20f8": {
-   "ref": "stimuli/c8e17493f350.wav",
+  "md50bb591": {
+   "ref": "stimuli/2c06a893b83c.wav",
    "stimuli": [
     {
-     "file": "stimuli/436fd6bc0b34.wav",
-     "word": "soft"
+     "file": "stimuli/c7f13b9ed48a.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/2537de2d6e8f.wav",
-     "word": "harsh"
+     "file": "stimuli/fd0ffc84fcc7.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/4ff410ed70b5.wav",
+     "file": "stimuli/dc68d4b01bb2.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/40dd683d502f.wav",
-     "word": "brilliant"
+     "file": "stimuli/07be28ea8a93.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/69ad5d5a2495.wav",
+     "file": "stimuli/a2218023748b.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/a6d4020db932.wav",
-     "word": "rough"
+     "file": "stimuli/3f5d95528a01.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/c1f89bbc3a90.wav",
-     "word": "bright"
+     "file": "stimuli/a7d735fda1b5.wav",
+     "word": "round"
     }
    ]
   },
-  "m304556c8": {
-   "ref": "stimuli/7ce02df3ca87.wav",
+  "md01c5946": {
+   "ref": "stimuli/ac176d4dd7e8.wav",
    "stimuli": [
     {
-     "file": "stimuli/5d12247cdc3d.wav",
-     "word": "rough"
+     "file": "stimuli/5b2cba122c5b.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/a96d7b08edf4.wav",
-     "word": "harsh"
+     "file": "stimuli/97f4e62d934c.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/f3eadadfe461.wav",
-     "word": "round"
+     "file": "stimuli/795e279319fc.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/ce8d2c46212c.wav",
+     "file": "stimuli/082853eac3bc.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/2a38cc105f98.wav",
-     "word": "soft"
+     "file": "stimuli/c5ee113f78a9.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/4c39c9012d9d.wav",
+     "file": "stimuli/bdc3b8e80c2a.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/f2046f9d9b75.wav",
+     "file": "stimuli/431a158a2d99.wav",
      "word": "brilliant"
     }
    ]
   },
-  "m2f34d493": {
-   "ref": "stimuli/71be7f4b6476.wav",
+  "m588bec49": {
+   "ref": "stimuli/4584ee1607a5.wav",
    "stimuli": [
     {
-     "file": "stimuli/8af794c219ce.wav",
-     "word": "soft"
+     "file": "stimuli/7d38d239cc61.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/fdb687709161.wav",
-     "word": "brilliant"
+     "file": "stimuli/74863ba1b6ac.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/db181f03c289.wav",
-     "word": "bright"
+     "file": "stimuli/d72b612373e7.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/4633b1974617.wav",
-     "word": "rough"
+     "file": "stimuli/1eb3f20601aa.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/0bbfbf456f0a.wav",
-     "word": "harsh"
+     "file": "stimuli/0f9e3f7e855f.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/c48cd069732f.wav",
-     "word": "bright"
+     "file": "stimuli/bd195a40b609.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/c83cc8d350b5.wav",
+     "file": "stimuli/b8259afce128.wav",
      "word": "round"
     }
    ]
   },
-  "me2aa3461": {
-   "ref": "stimuli/6bc4f6d4b672.wav",
+  "m800a97d0": {
+   "ref": "stimuli/88bf98ff4cfa.wav",
    "stimuli": [
     {
-     "file": "stimuli/da678eca72ee.wav",
-     "word": "soft"
+     "file": "stimuli/f5d70938c9b0.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/8b09728fda33.wav",
-     "word": "round"
+     "file": "stimuli/be552df1048b.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/a46862dee543.wav",
+     "file": "stimuli/33f0973330c0.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/5f85dd982c73.wav",
-     "word": "bright"
+     "file": "stimuli/d4fc9b53b389.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/8fd17397cf02.wav",
-     "word": "harsh"
+     "file": "stimuli/292d128f8234.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/c11ffcc74a78.wav",
+     "file": "stimuli/c04fc16020ee.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/f57e3b40cd7b.wav",
-     "word": "brilliant"
+     "file": "stimuli/96d49593c409.wav",
+     "word": "soft"
     }
    ]
   },
-  "m0a762380": {
-   "ref": "stimuli/c5b997cd6ba9.wav",
+  "maf8303f2": {
+   "ref": "stimuli/2287924813e1.wav",
    "stimuli": [
     {
-     "file": "stimuli/7ac490344424.wav",
-     "word": "brilliant"
+     "file": "stimuli/ad6a5b4d17c1.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/bbd0aaa489d4.wav",
-     "word": "round"
+     "file": "stimuli/b066f264c09f.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/a892387fbc08.wav",
+     "file": "stimuli/f18876530597.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/b08bd2a3131f.wav",
+     "file": "stimuli/da0a442df610.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/6d4c1d0bdf71.wav",
-     "word": "harsh"
+     "file": "stimuli/409e70a74bc6.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/40eb00439e89.wav",
-     "word": "round"
+     "file": "stimuli/b296a933f81c.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/030ce1307b62.wav",
+     "file": "stimuli/e355d08a8489.wav",
      "word": "rough"
     }
    ]
   },
-  "mf513dc7d": {
-   "ref": "stimuli/6c36df026cbc.wav",
+  "m057ed3c8": {
+   "ref": "stimuli/efba87993d85.wav",
    "stimuli": [
     {
-     "file": "stimuli/517d4e2072a4.wav",
+     "file": "stimuli/f863bea229da.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/0d40f6ba01b9.wav",
+     "file": "stimuli/ba98b640ad5c.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/b824433556a3.wav",
-     "word": "bright"
+     "file": "stimuli/8075631e218c.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/4c307c8c2d11.wav",
-     "word": "brilliant"
+     "file": "stimuli/cf44e23706c7.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/a26d65bdbaf2.wav",
-     "word": "brilliant"
+     "file": "stimuli/7fa9058dd54b.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/33a2be9436c9.wav",
+     "file": "stimuli/a8ecfb2a5469.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/ccc2e0a36ed6.wav",
+     "file": "stimuli/036d544abf3b.wav",
      "word": "rough"
     }
    ]
   },
-  "m0472443a": {
-   "ref": "stimuli/f447ea47e72d.wav",
+  "me7400ddd": {
+   "ref": "stimuli/910fff53cec3.wav",
    "stimuli": [
     {
-     "file": "stimuli/335c360cdb90.wav",
+     "file": "stimuli/178e2a3a6af1.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/bb3dc0f2b1e0.wav",
-     "word": "harsh"
+     "file": "stimuli/4eccf55ba27b.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/8471bf019823.wav",
-     "word": "rough"
+     "file": "stimuli/d27c0ba0705f.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/f5e0523cccf3.wav",
+     "file": "stimuli/bd735c5568e4.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/4c9872f55561.wav",
-     "word": "soft"
+     "file": "stimuli/10ae55c3106b.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/34e0c9f05375.wav",
-     "word": "brilliant"
+     "file": "stimuli/8e16222a7cce.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/cc65dd16bf26.wav",
+     "file": "stimuli/ded2b583c4ab.wav",
      "word": "bright"
     }
    ]
   },
-  "m74629691": {
-   "ref": "stimuli/a5890ae3432d.wav",
+  "m7cf90404": {
+   "ref": "stimuli/562ff39a3f0d.wav",
    "stimuli": [
     {
-     "file": "stimuli/f24d9cc0b14c.wav",
+     "file": "stimuli/401fbb131861.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/a65f5b66d9ca.wav",
+     "file": "stimuli/36410ceccc4a.wav",
      "word": "brilliant"
-    },
-    {
-     "file": "stimuli/25bfa771e68d.wav",
-     "word": "harsh"
     },
     {
-     "file": "stimuli/01fcdc1c31df.wav",
+     "file": "stimuli/cf8a483a58bb.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/ea55e385e36e.wav",
+     "file": "stimuli/c6eb875b3787.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/28eee938e246.wav",
-     "word": "soft"
+     "file": "stimuli/8128ec96530c.wav",
+     "word": "harsh"
+    },
+    {
+     "file": "stimuli/163d3dd82241.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/84142f3528d5.wav",
+     "file": "stimuli/ff64de3b2509.wav",
      "word": "bright"
     }
    ]
   },
-  "mac266818": {
-   "ref": "stimuli/71638a070609.wav",
+  "m0c25bb14": {
+   "ref": "stimuli/285b33d0c558.wav",
    "stimuli": [
     {
-     "file": "stimuli/b9b8729914e0.wav",
-     "word": "brilliant"
+     "file": "stimuli/838beaf126a0.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/c2979fa310b0.wav",
-     "word": "rough"
+     "file": "stimuli/22a51fa6f044.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/a593f04d8df8.wav",
-     "word": "round"
+     "file": "stimuli/0b75d7bde8e0.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/b5fc9f667dfe.wav",
-     "word": "soft"
+     "file": "stimuli/d9b815e74f66.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/001b14c4c14b.wav",
-     "word": "bright"
+     "file": "stimuli/2caeb6cd0600.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/9372f9abb3df.wav",
-     "word": "bright"
+     "file": "stimuli/84e3c31a3af4.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/46419cc26ffb.wav",
-     "word": "harsh"
+     "file": "stimuli/05371e26e6c2.wav",
+     "word": "brilliant"
     }
    ]
   },
-  "md1fe21d1": {
-   "ref": "stimuli/a6dbeaf19b48.wav",
+  "m1d4526b3": {
+   "ref": "stimuli/84d8ca87b3eb.wav",
    "stimuli": [
     {
-     "file": "stimuli/e090525e6d4d.wav",
-     "word": "rough"
+     "file": "stimuli/0651f38fbc0d.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/5e487b6ce371.wav",
-     "word": "bright"
+     "file": "stimuli/86803cb3c639.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/ff40e925350b.wav",
-     "word": "round"
+     "file": "stimuli/906399eefa91.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/2dedd743502e.wav",
+     "file": "stimuli/66d63b9715e4.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/3eabbee1ac29.wav",
+     "file": "stimuli/58eb7b37d433.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/0199bc80f818.wav",
-     "word": "brilliant"
+     "file": "stimuli/05e1479d38a7.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/c910b8e80215.wav",
-     "word": "harsh"
+     "file": "stimuli/1b379624b998.wav",
+     "word": "soft"
     }
    ]
   },
-  "ma5555b32": {
-   "ref": "stimuli/cb77f91dbc59.wav",
+  "ma678c96e": {
+   "ref": "stimuli/e86c83c8c0e1.wav",
    "stimuli": [
     {
-     "file": "stimuli/495d15cf9580.wav",
-     "word": "soft"
+     "file": "stimuli/f9cde451caf4.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/d105347f8f9f.wav",
+     "file": "stimuli/52c53a1e4bc4.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/41dc76b1aef5.wav",
-     "word": "brilliant"
+     "file": "stimuli/4b75f9e943fc.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/c349372e17c6.wav",
-     "word": "round"
+     "file": "stimuli/98bb83901b84.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/5fe18c5da4f8.wav",
+     "file": "stimuli/d67f2643c2de.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/419946b14884.wav",
-     "word": "rough"
+     "file": "stimuli/9867c546efb1.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/37bd2f1e8afa.wav",
-     "word": "round"
+     "file": "stimuli/ac678aa73f93.wav",
+     "word": "brilliant"
     }
    ]
   },
-  "m222a4b7c": {
-   "ref": "stimuli/11d858827bb5.wav",
+  "m1b46521b": {
+   "ref": "stimuli/d8b349de8f19.wav",
    "stimuli": [
     {
-     "file": "stimuli/d13f8451ba73.wav",
-     "word": "brilliant"
+     "file": "stimuli/29cac43b78af.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/5633bf643eb2.wav",
+     "file": "stimuli/78d6c07309ff.wav",
      "word": "soft"
+    },
+    {
+     "file": "stimuli/fb0b4af9bba9.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/3041cb6c923b.wav",
+     "file": "stimuli/c46b99ec44c7.wav",
+     "word": "bright"
+    },
+    {
+     "file": "stimuli/0f1713486dcc.wav",
      "word": "brilliant"
     },
     {
-     "file": "stimuli/a6f2ea0e31bd.wav",
+     "file": "stimuli/c8b9f850a935.wav",
      "word": "harsh"
+    },
+    {
+     "file": "stimuli/65766e8644f9.wav",
+     "word": "round"
+    }
+   ]
+  },
+  "m7c455f77": {
+   "ref": "stimuli/69935afe8519.wav",
+   "stimuli": [
+    {
+     "file": "stimuli/e08e68b509a0.wav",
+     "word": "round"
     },
     {
-     "file": "stimuli/fafc0aab19ea.wav",
+     "file": "stimuli/1bf6d2b7f70c.wav",
+     "word": "soft"
+    },
+    {
+     "file": "stimuli/c714f2eccd62.wav",
      "word": "bright"
+    },
+    {
+     "file": "stimuli/5d97218bd9cb.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/3617e89c5acb.wav",
+     "file": "stimuli/a0fbd51de502.wav",
      "word": "rough"
+    },
+    {
+     "file": "stimuli/773ba5165584.wav",
+     "word": "harsh"
     },
     {
-     "file": "stimuli/83950ad1c89b.wav",
+     "file": "stimuli/46c9afde555e.wav",
      "word": "round"
     }
    ]
   },
-  "m999a640f": {
-   "ref": "stimuli/1d34743c7c7e.wav",
+  "mf556db44": {
+   "ref": "stimuli/6120c72550c6.wav",
    "stimuli": [
+    {
+     "file": "stimuli/feb485c66444.wav",
+     "word": "brilliant"
+    },
     {
-     "file": "stimuli/44a73364ac5d.wav",
+     "file": "stimuli/9cead52c36a7.wav",
+     "word": "round"
+    },
+    {
+     "file": "stimuli/be60e2e5d5cc.wav",
+     "word": "rough"
+    },
+    {
+     "file": "stimuli/1e17607becfe.wav",
      "word": "harsh"
+    },
+    {
+     "file": "stimuli/b9ebd4d39941.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/27035f272bf1.wav",
+     "file": "stimuli/5dbf6021ddaf.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/6e5c61a06dc1.wav",
+     "file": "stimuli/80826023e7ed.wav",
      "word": "bright"
+    }
+   ]
+  },
+  "mfd148690": {
+   "ref": "stimuli/3a4db52acb19.wav",
+   "stimuli": [
+    {
+     "file": "stimuli/1d41f15c7c63.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/c50bdc2b46bc.wav",
-     "word": "round"
+     "file": "stimuli/bc6ded99e564.wav",
+     "word": "bright"
     },
     {
-     "file": "stimuli/b490b144c835.wav",
-     "word": "rough"
+     "file": "stimuli/4199619d2614.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/a0c80185c897.wav",
+     "file": "stimuli/f6ae16d320da.wav",
      "word": "rough"
     },
     {
-     "file": "stimuli/fe09e11406e1.wav",
-     "word": "brilliant"
+     "file": "stimuli/b998ecbd3633.wav",
+     "word": "soft"
+    },
+    {
+     "file": "stimuli/4696887a5c3f.wav",
+     "word": "harsh"
+    },
+    {
+     "file": "stimuli/f9236c27afd4.wav",
+     "word": "round"
     }
    ]
   },
-  "m345e3886": {
-   "ref": "stimuli/99057110faa4.wav",
+  "m303f1c58": {
+   "ref": "stimuli/b7a14e76f701.wav",
    "stimuli": [
     {
-     "file": "stimuli/dc4b95c44ed5.wav",
-     "word": "brilliant"
+     "file": "stimuli/d3c6852eabbd.wav",
+     "word": "soft"
     },
     {
-     "file": "stimuli/ffe204b4dad0.wav",
+     "file": "stimuli/f84d05683744.wav",
      "word": "soft"
     },
     {
-     "file": "stimuli/8a0a8315b374.wav",
+     "file": "stimuli/70a6a459db4d.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/aefbf7133d23.wav",
-     "word": "rough"
+     "file": "stimuli/d669fa6dd2e9.wav",
+     "word": "brilliant"
     },
     {
-     "file": "stimuli/08261fd5b00b.wav",
+     "file": "stimuli/ca5c0c6167f5.wav",
      "word": "bright"
     },
     {
-     "file": "stimuli/036b90d517df.wav",
+     "file": "stimuli/9c0aa9aba785.wav",
      "word": "harsh"
     },
     {
-     "file": "stimuli/51b480ab6578.wav",
-     "word": "soft"
+     "file": "stimuli/80957fc40e40.wav",
+     "word": "rough"
     }
    ]
   }
  },
  "mushra_pages": {
-  "uc6bc0296": {
-   "ref": "stimuli/05cd1fb898f9.wav",
+  "ue505c65b": {
+   "ref": "stimuli/c1f386b43a28.wav",
    "stimuli": [
-    "stimuli/84aab184257b.wav",
-    "stimuli/677a47f2a843.wav",
-    "stimuli/0767513681ce.wav",
-    "stimuli/ff242d054796.wav",
-    "stimuli/9e796935110f.wav",
-    "stimuli/68ec89939c9f.wav",
-    "stimuli/85a911e2b8e7.wav",
-    "stimuli/fdb5b4983fd4.wav"
+    "stimuli/baeb9f2c1869.wav",
+    "stimuli/dd9bad680113.wav",
+    "stimuli/dd5bec9852fd.wav",
+    "stimuli/befb5fa46faf.wav",
+    "stimuli/5cb2445acea8.wav",
+    "stimuli/c70a1bb89b4d.wav",
+    "stimuli/367801fca9e2.wav",
+    "stimuli/2aee440b9a6b.wav"
    ]
   },
-  "u8259b76a": {
-   "ref": "stimuli/05cd1fb898f9.wav",
+  "ub1d7340f": {
+   "ref": "stimuli/c1f386b43a28.wav",
    "stimuli": [
-    "stimuli/73029f07d5db.wav",
-    "stimuli/a314fc51a744.wav",
-    "stimuli/0767513681ce.wav",
-    "stimuli/84aab184257b.wav",
-    "stimuli/85a911e2b8e7.wav",
-    "stimuli/6c36df026cbc.wav",
-    "stimuli/0ce230f791e2.wav",
-    "stimuli/4a587108d437.wav"
+    "stimuli/0f96f06ef273.wav",
+    "stimuli/baeb9f2c1869.wav",
+    "stimuli/367801fca9e2.wav",
+    "stimuli/562ff39a3f0d.wav",
+    "stimuli/dec2b8a00d1c.wav",
+    "stimuli/c67b91169cda.wav",
+    "stimuli/a1227705c976.wav",
+    "stimuli/c70a1bb89b4d.wav"
    ]
   },
-  "uef9c0e24": {
-   "ref": "stimuli/05cd1fb898f9.wav",
+  "u0f201998": {
+   "ref": "stimuli/c1f386b43a28.wav",
    "stimuli": [
-    "stimuli/5d44b5be9937.wav",
-    "stimuli/68b69c5c6122.wav",
-    "stimuli/84aab184257b.wav",
-    "stimuli/42b16f9d7177.wav",
-    "stimuli/ae5566d4c6a0.wav",
-    "stimuli/0767513681ce.wav",
-    "stimuli/85a911e2b8e7.wav",
-    "stimuli/43f36819fb30.wav"
+    "stimuli/367801fca9e2.wav",
+    "stimuli/3f697f093af2.wav",
+    "stimuli/44933499287c.wav",
+    "stimuli/85198dba08c4.wav",
+    "stimuli/c70a1bb89b4d.wav",
+    "stimuli/a26c9a9ccb83.wav",
+    "stimuli/baeb9f2c1869.wav",
+    "stimuli/e0362bdeec1a.wav"
    ]
   },
-  "u943f17d9": {
-   "ref": "stimuli/5ae7ada00a57.wav",
+  "u5182997a": {
+   "ref": "stimuli/6e7569e72172.wav",
    "stimuli": [
-    "stimuli/f3eb77c8d4e9.wav",
-    "stimuli/557c07554b9c.wav",
-    "stimuli/c0cd3cc4fa8b.wav",
-    "stimuli/b3a9885ff441.wav",
-    "stimuli/c86d55660a5c.wav",
-    "stimuli/060a96337819.wav",
-    "stimuli/38cf6afc91c5.wav",
-    "stimuli/edcfe4575933.wav"
+    "stimuli/e6f5a11c7bd1.wav",
+    "stimuli/9009753f1b50.wav",
+    "stimuli/8407cfd51487.wav",
+    "stimuli/554fe04c0c09.wav",
+    "stimuli/49c87ac06ee0.wav",
+    "stimuli/94d21c32d995.wav",
+    "stimuli/5c281c18c7d1.wav",
+    "stimuli/55f679b69f3a.wav"
    ]
   },
-  "u411c03a5": {
-   "ref": "stimuli/5ae7ada00a57.wav",
+  "ubb73f7cb": {
+   "ref": "stimuli/6e7569e72172.wav",
    "stimuli": [
-    "stimuli/a726bf28a38f.wav",
-    "stimuli/f3eb77c8d4e9.wav",
-    "stimuli/c0cd3cc4fa8b.wav",
-    "stimuli/b3a9885ff441.wav",
-    "stimuli/67f02a745a71.wav",
-    "stimuli/bbc575b942ec.wav",
-    "stimuli/97de500a7591.wav",
-    "stimuli/430d6f38be84.wav"
+    "stimuli/55f679b69f3a.wav",
+    "stimuli/e6f5a11c7bd1.wav",
+    "stimuli/2db19be4758f.wav",
+    "stimuli/3a02f9853ed4.wav",
+    "stimuli/49c87ac06ee0.wav",
+    "stimuli/7f8ace62ce16.wav",
+    "stimuli/dd04cab32c99.wav",
+    "stimuli/4eb03eb6a7e0.wav"
    ]
   },
-  "u35028b97": {
-   "ref": "stimuli/5ae7ada00a57.wav",
+  "ubd86df9b": {
+   "ref": "stimuli/6e7569e72172.wav",
    "stimuli": [
-    "stimuli/652fcc503887.wav",
-    "stimuli/b3a9885ff441.wav",
-    "stimuli/c0cd3cc4fa8b.wav",
-    "stimuli/09b86feebc37.wav",
-    "stimuli/f3eb77c8d4e9.wav",
-    "stimuli/ca622194bfa6.wav",
-    "stimuli/f447ea47e72d.wav",
-    "stimuli/2b09dbe5043b.wav"
+    "stimuli/55f679b69f3a.wav",
+    "stimuli/285b33d0c558.wav",
+    "stimuli/49c87ac06ee0.wav",
+    "stimuli/ec52e979280f.wav",
+    "stimuli/e6f5a11c7bd1.wav",
+    "stimuli/54e46023664b.wav",
+    "stimuli/52e25a737381.wav",
+    "stimuli/3b1f0c271d19.wav"
    ]
   },
-  "u16138be7": {
-   "ref": "stimuli/360efdd5507a.wav",
+  "u39b35f04": {
+   "ref": "stimuli/09b472d5d814.wav",
    "stimuli": [
-    "stimuli/0d8e2f203cfc.wav",
-    "stimuli/a5890ae3432d.wav",
-    "stimuli/64916fe79867.wav",
-    "stimuli/81e39fbf304a.wav",
-    "stimuli/8bc3ff40ea89.wav",
-    "stimuli/fe0e41e20bff.wav",
-    "stimuli/2998efa31d8b.wav",
-    "stimuli/18ccbaa81f24.wav"
+    "stimuli/210acd897988.wav",
+    "stimuli/6ae714dbf036.wav",
+    "stimuli/102e27aec6aa.wav",
+    "stimuli/207d0eee566d.wav",
+    "stimuli/84d8ca87b3eb.wav",
+    "stimuli/124c0060e4b3.wav",
+    "stimuli/094e23daca12.wav",
+    "stimuli/7d63a2ec574c.wav"
    ]
   },
-  "u48445e95": {
-   "ref": "stimuli/360efdd5507a.wav",
+  "u632364f6": {
+   "ref": "stimuli/09b472d5d814.wav",
    "stimuli": [
-    "stimuli/c208a65e0e99.wav",
-    "stimuli/a4fdb47cf5f8.wav",
-    "stimuli/75e72df2a7ea.wav",
-    "stimuli/5608d7a221a2.wav",
-    "stimuli/64916fe79867.wav",
-    "stimuli/0d8e2f203cfc.wav",
-    "stimuli/fe0e41e20bff.wav",
-    "stimuli/8bf591ef2e6c.wav"
+    "stimuli/89c6bd705524.wav",
+    "stimuli/207d0eee566d.wav",
+    "stimuli/124c0060e4b3.wav",
+    "stimuli/094e23daca12.wav",
+    "stimuli/e0240e306cc9.wav",
+    "stimuli/1ac4578c1527.wav",
+    "stimuli/6b6680236aa3.wav",
+    "stimuli/ef2b120614a8.wav"
    ]
   },
-  "ua338d06e": {
-   "ref": "stimuli/360efdd5507a.wav",
+  "u1eea0c52": {
+   "ref": "stimuli/09b472d5d814.wav",
    "stimuli": [
-    "stimuli/6b7d90c8f03b.wav",
-    "stimuli/6de01bc270cd.wav",
-    "stimuli/0d8e2f203cfc.wav",
-    "stimuli/64916fe79867.wav",
-    "stimuli/e94035f33a6f.wav",
-    "stimuli/84bfd6420ac7.wav",
-    "stimuli/2add564fce12.wav",
-    "stimuli/fe0e41e20bff.wav"
+    "stimuli/094e23daca12.wav",
+    "stimuli/124c0060e4b3.wav",
+    "stimuli/2c06a893b83c.wav",
+    "stimuli/90311ebfb45e.wav",
+    "stimuli/d00399eac151.wav",
+    "stimuli/207d0eee566d.wav",
+    "stimuli/d9ce254d1c73.wav",
+    "stimuli/3c846c137fa8.wav"
    ]
   },
-  "uc723e897": {
-   "ref": "stimuli/7ee6135f0aa2.wav",
+  "u7b0de86d": {
+   "ref": "stimuli/0103c68a8b54.wav",
    "stimuli": [
-    "stimuli/2a52b0d542ce.wav",
-    "stimuli/fd98ba330505.wav",
-    "stimuli/27ee3f5ee363.wav",
-    "stimuli/d13d11bf86ac.wav",
-    "stimuli/fbb397f61c2b.wav",
-    "stimuli/cb7d51e65af9.wav",
-    "stimuli/bc300f5560e1.wav",
-    "stimuli/d1b793965f9f.wav"
+    "stimuli/2261d2d009fc.wav",
+    "stimuli/91ec6928a01d.wav",
+    "stimuli/7872d1ad2fd4.wav",
+    "stimuli/627ba253651d.wav",
+    "stimuli/fc40ea93ae8b.wav",
+    "stimuli/613df767d438.wav",
+    "stimuli/ac176d4dd7e8.wav",
+    "stimuli/8f923e0d19dd.wav"
    ]
   },
-  "uf30fbc1d": {
-   "ref": "stimuli/7ee6135f0aa2.wav",
+  "u50a75e58": {
+   "ref": "stimuli/0103c68a8b54.wav",
    "stimuli": [
-    "stimuli/fd98ba330505.wav",
-    "stimuli/d5f26559aa80.wav",
-    "stimuli/cb7d51e65af9.wav",
-    "stimuli/71638a070609.wav",
-    "stimuli/0ce388d6233e.wav",
-    "stimuli/f3613e58bd39.wav",
-    "stimuli/a6eb0fffc42e.wav",
-    "stimuli/bc300f5560e1.wav"
+    "stimuli/1481d131041a.wav",
+    "stimuli/7872d1ad2fd4.wav",
+    "stimuli/8f923e0d19dd.wav",
+    "stimuli/6417c2292252.wav",
+    "stimuli/77499f3c7456.wav",
+    "stimuli/e86c83c8c0e1.wav",
+    "stimuli/2c59f1a1573b.wav",
+    "stimuli/2261d2d009fc.wav"
    ]
   },
-  "u5d4bedaf": {
-   "ref": "stimuli/7ee6135f0aa2.wav",
+  "u3133dc68": {
+   "ref": "stimuli/0103c68a8b54.wav",
    "stimuli": [
-    "stimuli/cb7d51e65af9.wav",
-    "stimuli/44fbf39803e7.wav",
-    "stimuli/b74f90787af8.wav",
-    "stimuli/aa5e182b0751.wav",
-    "stimuli/bc300f5560e1.wav",
-    "stimuli/fd98ba330505.wav",
-    "stimuli/2efa2058c368.wav",
-    "stimuli/20f15f6063c8.wav"
+    "stimuli/2261d2d009fc.wav",
+    "stimuli/711509e4c5fd.wav",
+    "stimuli/7872d1ad2fd4.wav",
+    "stimuli/18f65efd69f3.wav",
+    "stimuli/3451c345507f.wav",
+    "stimuli/8f923e0d19dd.wav",
+    "stimuli/b9736a6058fa.wav",
+    "stimuli/53953f904f49.wav"
    ]
   },
-  "u242e5d0b": {
-   "ref": "stimuli/ce0a6bba6ab8.wav",
+  "u5c7ca78a": {
+   "ref": "stimuli/c8d1db0e0f8f.wav",
    "stimuli": [
-    "stimuli/12a9df0f652e.wav",
-    "stimuli/320e62f00522.wav",
-    "stimuli/5f6081e187de.wav",
-    "stimuli/bb187e3e23ec.wav",
-    "stimuli/7e9e16676759.wav",
-    "stimuli/8914c4d3829a.wav",
-    "stimuli/f4de59b3fe45.wav",
-    "stimuli/6524adb0fb61.wav"
+    "stimuli/85d6f9c9aa64.wav",
+    "stimuli/f057eb55cf30.wav",
+    "stimuli/d0443ad04766.wav",
+    "stimuli/cdc462499669.wav",
+    "stimuli/ae9d4bceb8b8.wav",
+    "stimuli/d7cabffe789c.wav",
+    "stimuli/7c6e49d8d1da.wav",
+    "stimuli/9b96426462e2.wav"
    ]
   },
-  "u2fb75962": {
-   "ref": "stimuli/ce0a6bba6ab8.wav",
+  "u7c7e2d78": {
+   "ref": "stimuli/c8d1db0e0f8f.wav",
    "stimuli": [
-    "stimuli/7e9e16676759.wav",
-    "stimuli/320e62f00522.wav",
-    "stimuli/1be7f6be6c8a.wav",
-    "stimuli/587100678adb.wav",
-    "stimuli/c8e54bae17d4.wav",
-    "stimuli/c8e17493f350.wav",
-    "stimuli/bb187e3e23ec.wav",
-    "stimuli/913f074cb129.wav"
+    "stimuli/13c0b93d9238.wav",
+    "stimuli/4584ee1607a5.wav",
+    "stimuli/7c6e49d8d1da.wav",
+    "stimuli/80cd8ff82426.wav",
+    "stimuli/d7cabffe789c.wav",
+    "stimuli/af87068cc5a2.wav",
+    "stimuli/70ca8d0492e8.wav",
+    "stimuli/cdc462499669.wav"
    ]
   },
-  "u38058f6a": {
-   "ref": "stimuli/ce0a6bba6ab8.wav",
+  "ub4e42456": {
+   "ref": "stimuli/c8d1db0e0f8f.wav",
    "stimuli": [
-    "stimuli/766a232d0117.wav",
-    "stimuli/3cc832c81b67.wav",
-    "stimuli/bb187e3e23ec.wav",
-    "stimuli/320e62f00522.wav",
-    "stimuli/3bbf2120fe5d.wav",
-    "stimuli/7e9e16676759.wav",
-    "stimuli/a6dbeaf19b48.wav",
-    "stimuli/8e9a434abd19.wav"
+    "stimuli/7c6e49d8d1da.wav",
+    "stimuli/d7cabffe789c.wav",
+    "stimuli/cdc462499669.wav",
+    "stimuli/ebe081cb46fd.wav",
+    "stimuli/560f575d986f.wav",
+    "stimuli/4dfd6c0ca882.wav",
+    "stimuli/324b8887205c.wav",
+    "stimuli/d8b349de8f19.wav"
    ]
   },
-  "uc693f858": {
-   "ref": "stimuli/2833ad32c7b9.wav",
+  "uff54ae1e": {
+   "ref": "stimuli/e89247d616a4.wav",
    "stimuli": [
-    "stimuli/c6c0570ebcf0.wav",
-    "stimuli/ed84d0e13c6f.wav",
-    "stimuli/cb77f91dbc59.wav",
-    "stimuli/edb5267a333e.wav",
-    "stimuli/1755e0748f04.wav",
-    "stimuli/df95169ef392.wav",
-    "stimuli/d7d9d8d6664d.wav",
-    "stimuli/b2097284dfac.wav"
+    "stimuli/219bbdb2d06a.wav",
+    "stimuli/88c5a4d23e33.wav",
+    "stimuli/202f3a0f81be.wav",
+    "stimuli/f480db226679.wav",
+    "stimuli/79bdd7cdcf30.wav",
+    "stimuli/159083cd3fd4.wav",
+    "stimuli/69935afe8519.wav",
+    "stimuli/034a23c870a1.wav"
    ]
   },
-  "ud0297b4a": {
-   "ref": "stimuli/2833ad32c7b9.wav",
+  "ufcc52a24": {
+   "ref": "stimuli/e89247d616a4.wav",
    "stimuli": [
-    "stimuli/1755e0748f04.wav",
-    "stimuli/a620c684cb6f.wav",
-    "stimuli/ed731654d803.wav",
-    "stimuli/01032ab923df.wav",
-    "stimuli/edb5267a333e.wav",
-    "stimuli/acabc6fe8e0c.wav",
-    "stimuli/d7d9d8d6664d.wav",
-    "stimuli/310a2fb6f7a4.wav"
+    "stimuli/159083cd3fd4.wav",
+    "stimuli/219bbdb2d06a.wav",
+    "stimuli/4d45deadddd4.wav",
+    "stimuli/0c3a8c228610.wav",
+    "stimuli/5643ff654933.wav",
+    "stimuli/233dc2b075f2.wav",
+    "stimuli/88c5a4d23e33.wav",
+    "stimuli/bb1a1aa08cc8.wav"
    ]
   },
-  "ud8c44ec3": {
-   "ref": "stimuli/2833ad32c7b9.wav",
+  "u6c7b536f": {
+   "ref": "stimuli/e89247d616a4.wav",
    "stimuli": [
-    "stimuli/8da003505a93.wav",
-    "stimuli/b84e4f150bd8.wav",
-    "stimuli/7ce02df3ca87.wav",
-    "stimuli/d7d9d8d6664d.wav",
-    "stimuli/edb5267a333e.wav",
-    "stimuli/ae9446490262.wav",
-    "stimuli/e4b4c1cb83c3.wav",
-    "stimuli/1755e0748f04.wav"
+    "stimuli/219bbdb2d06a.wav",
+    "stimuli/88c5a4d23e33.wav",
+    "stimuli/159083cd3fd4.wav",
+    "stimuli/52e44b057782.wav",
+    "stimuli/88bf98ff4cfa.wav",
+    "stimuli/15137cdba13d.wav",
+    "stimuli/fa22a569464d.wav",
+    "stimuli/8718600e15ed.wav"
    ]
   },
-  "u5dead612": {
-   "ref": "stimuli/8aa3eb11ae10.wav",
+  "udb362ea2": {
+   "ref": "stimuli/648acc9bfe30.wav",
    "stimuli": [
-    "stimuli/39f2630abd41.wav",
-    "stimuli/71be7f4b6476.wav",
-    "stimuli/b6dee886dba3.wav",
-    "stimuli/042481d6800b.wav",
-    "stimuli/fe0a73813108.wav",
-    "stimuli/af8b4c7c0562.wav",
-    "stimuli/d8034ad6ee29.wav",
-    "stimuli/d7fb2fcaa016.wav"
+    "stimuli/919cc039cac5.wav",
+    "stimuli/0f89c29105e5.wav",
+    "stimuli/f702be71be64.wav",
+    "stimuli/0354daa997d0.wav",
+    "stimuli/e5d3def247af.wav",
+    "stimuli/2287924813e1.wav",
+    "stimuli/1051df2622dd.wav",
+    "stimuli/9f8f3889ffc8.wav"
    ]
   },
-  "u18aa4d3b": {
-   "ref": "stimuli/8aa3eb11ae10.wav",
+  "u0ad08461": {
+   "ref": "stimuli/648acc9bfe30.wav",
    "stimuli": [
-    "stimuli/52156dcb9a59.wav",
-    "stimuli/776a695d2b62.wav",
-    "stimuli/365c023fac7e.wav",
-    "stimuli/fe0a73813108.wav",
-    "stimuli/d8034ad6ee29.wav",
-    "stimuli/ab6c8d6be8a6.wav",
-    "stimuli/11d858827bb5.wav",
-    "stimuli/042481d6800b.wav"
+    "stimuli/6120c72550c6.wav",
+    "stimuli/7377811481ee.wav",
+    "stimuli/fe4ae80f1a1e.wav",
+    "stimuli/e5d3def247af.wav",
+    "stimuli/07384f54ecf0.wav",
+    "stimuli/9f8f3889ffc8.wav",
+    "stimuli/4579e3a0c323.wav",
+    "stimuli/0354daa997d0.wav"
    ]
   },
-  "ubc1c202d": {
-   "ref": "stimuli/8aa3eb11ae10.wav",
+  "ue884857e": {
+   "ref": "stimuli/648acc9bfe30.wav",
    "stimuli": [
-    "stimuli/bd51cfd94074.wav",
-    "stimuli/38d1209b392f.wav",
-    "stimuli/042481d6800b.wav",
-    "stimuli/d8034ad6ee29.wav",
-    "stimuli/fe0a73813108.wav",
-    "stimuli/ec66670d9e90.wav",
-    "stimuli/654093ff3470.wav",
-    "stimuli/88b22e6a1dde.wav"
+    "stimuli/138ec41efccd.wav",
+    "stimuli/db9ff706013c.wav",
+    "stimuli/cec5bcae6745.wav",
+    "stimuli/bf5a3857c705.wav",
+    "stimuli/0354daa997d0.wav",
+    "stimuli/e5d3def247af.wav",
+    "stimuli/c10d10005e39.wav",
+    "stimuli/9f8f3889ffc8.wav"
    ]
   },
-  "u7eac3d62": {
-   "ref": "stimuli/a6a077641f3b.wav",
+  "u591fabf0": {
+   "ref": "stimuli/30377b21bf53.wav",
    "stimuli": [
-    "stimuli/11750bb0366e.wav",
-    "stimuli/9f858516c728.wav",
-    "stimuli/343bff8e9f40.wav",
-    "stimuli/19f1bdcdd19f.wav",
-    "stimuli/0bf0069a3f4b.wav",
-    "stimuli/4a1b4e6cef68.wav",
-    "stimuli/3f2c81e71913.wav",
-    "stimuli/74748a15c0de.wav"
+    "stimuli/d85f965266cd.wav",
+    "stimuli/7b4240ccf550.wav",
+    "stimuli/644bfdeb2a2c.wav",
+    "stimuli/5dca419ab652.wav",
+    "stimuli/ce56972d9d04.wav",
+    "stimuli/4b8ecbef071a.wav",
+    "stimuli/3e3dc0d08f90.wav",
+    "stimuli/3de6a5637fad.wav"
    ]
   },
-  "ufd0b25f8": {
-   "ref": "stimuli/a6a077641f3b.wav",
+  "u2c786150": {
+   "ref": "stimuli/30377b21bf53.wav",
    "stimuli": [
-    "stimuli/f3b381e1c4b0.wav",
-    "stimuli/3e9d6e1e06fc.wav",
-    "stimuli/3f2c81e71913.wav",
-    "stimuli/74748a15c0de.wav",
-    "stimuli/9f858516c728.wav",
-    "stimuli/6bc4f6d4b672.wav",
-    "stimuli/d2fd84aba1c1.wav",
-    "stimuli/31592cb22397.wav"
+    "stimuli/644bfdeb2a2c.wav",
+    "stimuli/5c7b3902a043.wav",
+    "stimuli/7542ff9ec8de.wav",
+    "stimuli/54310eefda12.wav",
+    "stimuli/3de6a5637fad.wav",
+    "stimuli/abf74e58ee58.wav",
+    "stimuli/efba87993d85.wav",
+    "stimuli/3e3dc0d08f90.wav"
    ]
   },
-  "u7fabffa0": {
-   "ref": "stimuli/a6a077641f3b.wav",
+  "ub47891f4": {
+   "ref": "stimuli/30377b21bf53.wav",
    "stimuli": [
-    "stimuli/9f858516c728.wav",
-    "stimuli/d0bb23a0741f.wav",
-    "stimuli/3f2c81e71913.wav",
-    "stimuli/1d34743c7c7e.wav",
-    "stimuli/4cb9cafebdae.wav",
-    "stimuli/74748a15c0de.wav",
-    "stimuli/50ac1a8de1e3.wav",
-    "stimuli/04fe6dc9dfa0.wav"
+    "stimuli/8f44e709e0c0.wav",
+    "stimuli/3de6a5637fad.wav",
+    "stimuli/a20ba33ab3bc.wav",
+    "stimuli/3e3dc0d08f90.wav",
+    "stimuli/644bfdeb2a2c.wav",
+    "stimuli/f7d0a96f8ab4.wav",
+    "stimuli/7208f996fd4d.wav",
+    "stimuli/3a4db52acb19.wav"
    ]
   },
-  "uf252c907": {
-   "ref": "stimuli/4be8362c72cb.wav",
+  "uaccd76bd": {
+   "ref": "stimuli/5d3cc96761e0.wav",
    "stimuli": [
-    "stimuli/7dc90e9fb32a.wav",
-    "stimuli/04e0771d9ce8.wav",
-    "stimuli/816bdc2193c1.wav",
-    "stimuli/c6fc567c0b37.wav",
-    "stimuli/99057110faa4.wav",
-    "stimuli/22e99f420a0e.wav",
-    "stimuli/642828ca9ace.wav",
-    "stimuli/ddc008029c88.wav"
+    "stimuli/c0f32e131a3a.wav",
+    "stimuli/dbb92543b6ce.wav",
+    "stimuli/f127d778cb3a.wav",
+    "stimuli/1b1ce2d69b7f.wav",
+    "stimuli/74d7004613ba.wav",
+    "stimuli/fb419b1a44f0.wav",
+    "stimuli/b7a14e76f701.wav",
+    "stimuli/db73b389de78.wav"
    ]
   },
-  "u05929b93": {
-   "ref": "stimuli/4be8362c72cb.wav",
+  "u31df3824": {
+   "ref": "stimuli/5d3cc96761e0.wav",
    "stimuli": [
-    "stimuli/04e0771d9ce8.wav",
-    "stimuli/22e99f420a0e.wav",
-    "stimuli/dd9e32914dd6.wav",
-    "stimuli/599136255eec.wav",
-    "stimuli/36b137ded8cf.wav",
-    "stimuli/0cabe93d7c40.wav",
-    "stimuli/642828ca9ace.wav",
-    "stimuli/eb6ce4091384.wav"
+    "stimuli/dbb92543b6ce.wav",
+    "stimuli/5f3de24820e8.wav",
+    "stimuli/7a422514ba28.wav",
+    "stimuli/f127d778cb3a.wav",
+    "stimuli/47ef60d93894.wav",
+    "stimuli/6afba75a2bd6.wav",
+    "stimuli/c0f32e131a3a.wav",
+    "stimuli/dbc06e5cca73.wav"
    ]
   },
-  "u6e3970cf": {
-   "ref": "stimuli/4be8362c72cb.wav",
+  "uaaaaa6db": {
+   "ref": "stimuli/5d3cc96761e0.wav",
    "stimuli": [
-    "stimuli/642828ca9ace.wav",
-    "stimuli/04e0771d9ce8.wav",
-    "stimuli/6703218d2fbf.wav",
-    "stimuli/22e99f420a0e.wav",
-    "stimuli/83de57835bc3.wav",
-    "stimuli/c5b997cd6ba9.wav",
-    "stimuli/10bc42a37a2e.wav",
-    "stimuli/f1e43a04a152.wav"
+    "stimuli/cd26fa3f53c5.wav",
+    "stimuli/c0f32e131a3a.wav",
+    "stimuli/f127d778cb3a.wav",
+    "stimuli/910fff53cec3.wav",
+    "stimuli/64820167a9a5.wav",
+    "stimuli/dbb92543b6ce.wav",
+    "stimuli/22da4aba0e47.wav",
+    "stimuli/1c3b2bbdef7b.wav"
    ]
   }
  },
  "practice": {
   "main": {
-   "ref": "stimuli/2458869ec254.wav",
+   "ref": "stimuli/7df5b8be5ad4.wav",
    "stimuli": [
     {
-     "file": "stimuli/d05c3d90b716.wav",
-     "word": "bright"
+     "file": "stimuli/87a73fb881f3.wav",
+     "word": "rough"
     },
     {
-     "file": "stimuli/ee3bf7972adc.wav",
-     "word": "bright"
-    },
-    {
-     "file": "stimuli/9f21a4911cef.wav",
-     "word": "soft"
-    },
-    {
-     "file": "stimuli/b31bd1c7ef27.wav",
-     "word": "harsh"
-    },
-    {
-     "file": "stimuli/b73a7ff6aee6.wav",
-     "word": "brilliant"
-    },
-    {
-     "file": "stimuli/dccb4d5c094e.wav",
+     "file": "stimuli/83f67520b76b.wav",
      "word": "round"
     },
     {
-     "file": "stimuli/0e91ae4e87e2.wav",
-     "word": "rough"
+     "file": "stimuli/d2b64efe8397.wav",
+     "word": "bright"
+    },
+    {
+     "file": "stimuli/969f0ef19108.wav",
+     "word": "brilliant"
+    },
+    {
+     "file": "stimuli/0a354dfe2f43.wav",
+     "word": "soft"
+    },
+    {
+     "file": "stimuli/642b90930274.wav",
+     "word": "bright"
+    },
+    {
+     "file": "stimuli/5a99a3626195.wav",
+     "word": "harsh"
     }
    ]
   },
   "mushra": {
-   "ref": "stimuli/442c3c717022.wav",
+   "ref": "stimuli/2b1123a77746.wav",
    "stimuli": [
-    "stimuli/a07923808991.wav",
-    "stimuli/dc244349eb73.wav",
-    "stimuli/8676f219dc40.wav",
-    "stimuli/59757b0b7095.wav",
-    "stimuli/b266183f76fd.wav",
-    "stimuli/8deb1f4233f9.wav",
-    "stimuli/29ea4ba94c2b.wav",
-    "stimuli/ac0cb816c018.wav"
+    "stimuli/03663d90bc52.wav",
+    "stimuli/195a9c7dc36a.wav",
+    "stimuli/89588059e595.wav",
+    "stimuli/54bcf7ff411d.wav",
+    "stimuli/3a77e8d6b360.wav",
+    "stimuli/0ea13fc024dd.wav",
+    "stimuli/6318677c7b17.wav",
+    "stimuli/45dd428b1527.wav"
    ]
   }
  },
- "calibration": "stimuli/2458869ec254.wav",
+ "calibration": "stimuli/7df5b8be5ad4.wav",
  "n_slots": 15,
  "n_main_stimuli": 7,
  "n_mushra_stimuli": 8
